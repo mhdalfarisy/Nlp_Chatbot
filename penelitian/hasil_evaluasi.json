@@ -1,0 +1,26 @@
+{
+  "jumlah_dokumen": 6,
+  "ringkasan": {
+    "bert2bert": {
+      "rouge1": 0.335,
+      "rouge2": 0.2012,
+      "rougeL": 0.2913,
+      "detik_per_dokumen": 6.19,
+      "rata_panjang_kata": 29.5
+    },
+    "t5-base": {
+      "rouge1": 0.376,
+      "rouge2": 0.2383,
+      "rougeL": 0.3383,
+      "detik_per_dokumen": 12.69,
+      "rata_panjang_kata": 35.8
+    }
+  },
+  "terjemahan": {
+    "bleu": 11.82,
+    "chrf": 42.38
+  },
+  "klasifikasi": {
+    "akurasi_top1": 0.6667
+  }
+}

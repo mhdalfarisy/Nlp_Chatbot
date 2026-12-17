@@ -1,0 +1,13 @@
+# MineBrief ID - dependensi
+# Catatan: transformers di-pin ke <5 karena pipeline("summarization")
+# sudah tidak didukung di v5.
+transformers>=4.38,<5.0.0
+torch>=2.0.0
+sentencepiece>=0.1.99
+sacremoses>=0.0.53
+gradio>=4.0.0
+evaluate>=0.4.0
+rouge-score>=0.1.2
+sacrebleu>=2.3.0
+datasets>=2.14.0
+pandas>=2.0.0

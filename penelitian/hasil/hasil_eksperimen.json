@@ -1,0 +1,449 @@
+{
+  "klasifikasi": {
+    "tabel": [
+      {
+        "Metode": "TF-IDF + LogReg (baseline)",
+        "Data latih": 24,
+        "Akurasi": 0.917,
+        "Macro-F1": 0.919,
+        "Waktu (detik)": 0.7,
+        "Produksi": 1.0,
+        "K3": 0.86,
+        "Harga & Pasar": 1.0,
+        "Regulasi": 1.0,
+        "Lingkungan-Sosial": 0.86,
+        "Korporasi": 0.8
+      },
+      {
+        "Metode": "Embedding multilingual + LogReg (few-shot)",
+        "Data latih": 24,
+        "Akurasi": 0.958,
+        "Macro-F1": 0.958,
+        "Waktu (detik)": 24.2,
+        "Produksi": 0.86,
+        "K3": 1.0,
+        "Harga & Pasar": 0.89,
+        "Regulasi": 1.0,
+        "Lingkungan-Sosial": 1.0,
+        "Korporasi": 1.0
+      },
+      {
+        "Metode": "Zero-shot mDeBERTa-v3 (tanpa data latih)",
+        "Data latih": 0,
+        "Akurasi": 0.667,
+        "Macro-F1": 0.601,
+        "Waktu (detik)": 728.6,
+        "Produksi": 0.57,
+        "K3": 0.89,
+        "Harga & Pasar": 0.89,
+        "Regulasi": 0.86,
+        "Lingkungan-Sosial": 0.0,
+        "Korporasi": 0.4
+      },
+      {
+        "Metode": "IndoBERT fine-tune (few-shot)",
+        "Data latih": 24,
+        "Akurasi": 0.875,
+        "Macro-F1": 0.883,
+        "Waktu (detik)": 372.4,
+        "Produksi": 1.0,
+        "K3": 0.86,
+        "Harga & Pasar": 0.86,
+        "Regulasi": 1.0,
+        "Lingkungan-Sosial": 0.86,
+        "Korporasi": 0.73
+      }
+    ],
+    "terbaik": "Embedding multilingual + LogReg (few-shot)",
+    "n_latih": 24,
+    "n_uji": 24,
+    "salah": [
+      {
+        "Judul": "Produksi emas triwulan ketiga turun akibat perbaikan pabrik",
+        "Label benar": "Produksi",
+        "Prediksi": "Harga & Pasar"
+      }
+    ],
+    "gambar": "hasil/eksperimen1_klasifikasi.png"
+  },
+  "ringkasan": {
+    "tabel": [
+      {
+        "Model": "Lead-1 (kalimat pertama, baseline)",
+        "ROUGE-1": 0.5064,
+        "ROUGE-2": 0.3369,
+        "ROUGE-L": 0.4463,
+        "Detik/dokumen": 0.0,
+        "Rata-rata kata": 20.8
+      },
+      {
+        "Model": "bert2bert",
+        "ROUGE-1": 0.5539,
+        "ROUGE-2": 0.3778,
+        "ROUGE-L": 0.4548,
+        "Detik/dokumen": 5.41,
+        "Rata-rata kata": 26.8
+      },
+      {
+        "Model": "t5-base",
+        "ROUGE-1": 0.5229,
+        "ROUGE-2": 0.3175,
+        "ROUGE-L": 0.4518,
+        "Detik/dokumen": 9.43,
+        "Rata-rata kata": 36.0
+      }
+    ],
+    "n": 12,
+    "contoh_dokumen": "Produksi konsentrat Bukit Seruni naik 18 persen",
+    "acuan": "Produksi konsentrat PT Tambang Seruni Raya pada semester pertama naik 18 persen menjadi 214.000 ton berkat bijih berkadar tinggi, dengan recovery rate emas 82 persen.",
+    "contoh": {
+      "Lead-1 (kalimat pertama, baseline)": "PT Tambang Seruni Raya mencatat produksi konsentrat tembaga-emas sebesar 214.000 ton kering sepanjang semester pertama, naik 18 persen dibandingkan periode yang sama tahun lalu.",
+      "bert2bert": "pt tambang seruni raya mencatat produksi konsentrat tembaga - emas sebesar 214. 000 ton kering sepanjang semester pertama, naik 18 persen dibandingkan periode yang sama tahun lalu.",
+      "t5-base": "PT Tambang Seruni Raya mencatat produksi konsentrat tembaga- emas sebesar 214. 000 ton kering sepanjang semester pertama, naik 18 persen dibandingkan periode yang sama tahun lalu. Kenaikan ditopang oleh masuknya bijih berkadar tinggi dari fase penambangan baru di lubang utara."
+    }
+  },
+  "qa_pdf": {
+    "tabel": [
+      {
+        "Metode": "Tanpa retrieval (seluruh dokumen, sliding window)",
+        "Akurasi jawaban": 0.438,
+        "Akurasi halaman": 0.75,
+        "Detik/pertanyaan": 48.73
+      },
+      {
+        "Metode": "Dengan retrieval (top-3 passage, embedding multilingual)",
+        "Akurasi jawaban": 0.625,
+        "Akurasi halaman": 0.875,
+        "Detik/pertanyaan": 2.37
+      }
+    ],
+    "n": 16,
+    "halaman": 15,
+    "pdf": "AMMAN 9M 2026 Earnings Results (Press Release)",
+    "rinci": [
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa laba bersih AMMAN pada 9M 2026?",
+        "Jawaban": "87% YoY to 580,713 dmt,",
+        "Halaman": 1,
+        "Halaman acuan": "1, 2, 3, 4, 11, 13, 14",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa penjualan bersih AMMAN selama sembilan bulan pertama 2026?",
+        "Jawaban": "3,237,686",
+        "Halaman": 13,
+        "Halaman acuan": "1, 2, 3, 4",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa EBITDA yang dicatat AMMAN pada 9M 2026?",
+        "Jawaban": "US$1,833 million,",
+        "Halaman": 1,
+        "Halaman acuan": "1, 2, 3, 4",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa ons emas yang diproduksi AMMAN pada 9M 2026?",
+        "Jawaban": "580,713 dmt,",
+        "Halaman": 1,
+        "Halaman acuan": "1, 3, 4, 7",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa ton katoda tembaga yang diproduksi?",
+        "Jawaban": "41,052",
+        "Halaman": 3,
+        "Halaman acuan": "1, 2, 3, 4, 7",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa ons emas murni (refined gold) yang dihasilkan?",
+        "Jawaban": "579,000 oz",
+        "Halaman": 9,
+        "Halaman acuan": "1, 2, 3, 4, 7",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa nilai rencana pembelian kembali saham (buyback)?",
+        "Jawaban": "IDR1.0tn",
+        "Halaman": 1,
+        "Halaman acuan": "1, 3, 6, 10, 11, 12, 13, 14, 15",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa rasio net debt terhadap EBITDA?",
+        "Jawaban": "1.9x",
+        "Halaman": 1,
+        "Halaman acuan": "1, 2, 5, 10, 15",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa biaya penambangan per ton (unit mining cost)?",
+        "Jawaban": "US$2.45/t to US$3.06/t,",
+        "Halaman": 4,
+        "Halaman acuan": "4",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa biaya pengolahan per ton (unit processing cost)?",
+        "Jawaban": "US$4.85/t",
+        "Halaman": 4,
+        "Halaman acuan": "3, 4, 15",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa asumsi harga emas yang dipakai untuk estimasi cadangan?",
+        "Jawaban": "US$2,500/oz",
+        "Halaman": 6,
+        "Halaman acuan": "6",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Kapan target keputusan investasi final proyek Elang?",
+        "Jawaban": "2027.",
+        "Halaman": 6,
+        "Halaman acuan": "1, 6, 7",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa kapasitas pembangkit listrik combined cycle?",
+        "Jawaban": "855,894",
+        "Halaman": 14,
+        "Halaman acuan": "9",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa panduan produksi emas 2026 setelah direvisi?",
+        "Jawaban": "October 30, 2026",
+        "Halaman": 1,
+        "Halaman acuan": "3, 7",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa belanja modal (capex) AMMAN pada 9M 2026?",
+        "Jawaban": "Nine-Month Key Highlights",
+        "Halaman": 1,
+        "Halaman acuan": "1, 3, 4",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Tanpa retrieval",
+        "Pertanyaan": "Berapa kapasitas input tahunan smelter?",
+        "Jawaban": "900,000 dry metric tons of \nconcentrate,",
+        "Halaman": 9,
+        "Halaman acuan": "7, 9",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa laba bersih AMMAN pada 9M 2026?",
+        "Jawaban": "supportive metal prices.",
+        "Halaman": 2,
+        "Halaman acuan": "1, 2, 3, 4, 11, 13, 14",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa penjualan bersih AMMAN selama sembilan bulan pertama 2026?",
+        "Jawaban": "3,237,686",
+        "Halaman": 13,
+        "Halaman acuan": "1, 2, 3, 4",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa EBITDA yang dicatat AMMAN pada 9M 2026?",
+        "Jawaban": "US$1,833 million,",
+        "Halaman": 2,
+        "Halaman acuan": "1, 2, 3, 4",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa ons emas yang diproduksi AMMAN pada 9M 2026?",
+        "Jawaban": "580,713 dmt,",
+        "Halaman": 1,
+        "Halaman acuan": "1, 3, 4, 7",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa ton katoda tembaga yang diproduksi?",
+        "Jawaban": "102,783 - 130,000",
+        "Halaman": 7,
+        "Halaman acuan": "1, 2, 3, 4, 7",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa ons emas murni (refined gold) yang dihasilkan?",
+        "Jawaban": "296,897 oz,",
+        "Halaman": 1,
+        "Halaman acuan": "1, 2, 3, 4, 7",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa nilai rencana pembelian kembali saham (buyback)?",
+        "Jawaban": "(48,429)",
+        "Halaman": 15,
+        "Halaman acuan": "1, 3, 6, 10, 11, 12, 13, 14, 15",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa rasio net debt terhadap EBITDA?",
+        "Jawaban": "1.9x",
+        "Halaman": 1,
+        "Halaman acuan": "1, 2, 5, 10, 15",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa biaya penambangan per ton (unit mining cost)?",
+        "Jawaban": "US$2.45/t to US$3.06/t,",
+        "Halaman": 4,
+        "Halaman acuan": "4",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa biaya pengolahan per ton (unit processing cost)?",
+        "Jawaban": "US$4.85/t",
+        "Halaman": 4,
+        "Halaman acuan": "3, 4, 15",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa asumsi harga emas yang dipakai untuk estimasi cadangan?",
+        "Jawaban": "US$2,500/oz",
+        "Halaman": 6,
+        "Halaman acuan": "6",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Kapan target keputusan investasi final proyek Elang?",
+        "Jawaban": "2027.",
+        "Halaman": 6,
+        "Halaman acuan": "1, 6, 7",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa kapasitas pembangkit listrik combined cycle?",
+        "Jawaban": "900,000 dry metric tons of concentrate,",
+        "Halaman": 9,
+        "Halaman acuan": "9",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa panduan produksi emas 2026 setelah direvisi?",
+        "Jawaban": "October 30, 2026",
+        "Halaman": 1,
+        "Halaman acuan": "3, 7",
+        "Benar": "tidak"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa belanja modal (capex) AMMAN pada 9M 2026?",
+        "Jawaban": "US$170 million",
+        "Halaman": 4,
+        "Halaman acuan": "1, 3, 4",
+        "Benar": "ya"
+      },
+      {
+        "Metode": "Dengan retrieval",
+        "Pertanyaan": "Berapa kapasitas input tahunan smelter?",
+        "Jawaban": "900,000 dry metric tons of concentrate,",
+        "Halaman": 9,
+        "Halaman acuan": "7, 9",
+        "Benar": "ya"
+      }
+    ]
+  },
+  "glosarium": {
+    "tabel": [
+      {
+        "Metode": "Tanpa glosarium",
+        "Istilah benar": 10,
+        "Total istilah": 27,
+        "Akurasi istilah": 0.37
+      },
+      {
+        "Metode": "Dengan glosarium",
+        "Istilah benar": 22,
+        "Total istilah": 27,
+        "Akurasi istilah": 0.815
+      }
+    ],
+    "n_kalimat": 20,
+    "contoh": [
+      {
+        "Kalimat": "Material longsor menutup jalur akses tambang pada dini hari.",
+        "Istilah wajib": "landslide, early morning",
+        "Tanpa glosarium": "The materials slide shut down the access path of the mine in the early morning.",
+        "Dengan glosarium": "Material landslide shuts down mine access routes on early morning.",
+        "Skor dasar": "1/2",
+        "Skor glosarium": "2/2"
+      },
+      {
+        "Kalimat": "Tingkat perolehan emas di pabrik pengolahan mencapai 82 persen.",
+        "Istilah wajib": "recovery rate",
+        "Tanpa glosarium": "The gold yield rate at the processing plant is up to 82 percent.",
+        "Dengan glosarium": "Recovery gold rate at the processing plant is up to 82 percent.",
+        "Skor dasar": "0/1",
+        "Skor glosarium": "0/1"
+      },
+      {
+        "Kalimat": "Biaya tunai per ons emas turun menjadi 780 dolar AS.",
+        "Istilah wajib": "cash cost",
+        "Tanpa glosarium": "Cash per ounce of gold costs dropped to $780.",
+        "Dengan glosarium": "Cash cost per ounce of gold drops to $780.",
+        "Skor dasar": "0/1",
+        "Skor glosarium": "1/1"
+      },
+      {
+        "Kalimat": "Nisbah pengupasan turun dari 4,2 menjadi 3,1 pada triwulan kedua.",
+        "Istilah wajib": "stripping ratio",
+        "Tanpa glosarium": "The peeling powder went down from 4.2 to 3.1 in the second quarter.",
+        "Dengan glosarium": "Stripping ratio down from 4.2 to 3.1 in the second quarter.",
+        "Skor dasar": "0/1",
+        "Skor glosarium": "1/1"
+      },
+      {
+        "Kalimat": "Volume batuan penutup yang dipindahkan berkurang 22 persen.",
+        "Istilah wajib": "overburden",
+        "Tanpa glosarium": "The volume of the cover rock that was moved was reduced by 22 percent.",
+        "Dengan glosarium": "Transferred overburden volume is 22 percent less.",
+        "Skor dasar": "0/1",
+        "Skor glosarium": "1/1"
+      },
+      {
+        "Kalimat": "Dinding lereng di lubang tambang runtuh dan menimpa jalan angkut.",
+        "Istilah wajib": "pit wall, mine pit, haul road",
+        "Tanpa glosarium": "The slope wall in the mine pit collapsed and hit the transport road.",
+        "Dengan glosarium": "The pit wall in the mine pit collapsed and hit haul road.",
+        "Skor dasar": "1/3",
+        "Skor glosarium": "3/3"
+      }
+    ]
+  }
+}
