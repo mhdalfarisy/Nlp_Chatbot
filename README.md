@@ -9,12 +9,25 @@ Chatbot untuk bertanya, meringkas, menerjemahkan, mengklasifikasi, dan memeriksa
 
 ## Hasil penelitian
 
-| Eksperimen | Metode terbaik | Hasil |
+| Eksperimen | Skor tertinggi | Hasil |
 |---|---|---|
 | Klasifikasi 6 kategori | Embedding multilingual + Logistic Regression | Macro-F1 0,958 |
 | Ringkasan | bert2bert | ROUGE-L 0,455 |
 | Tanya jawab laporan PDF | XLM-RoBERTa QA dengan pencarian | 62,5% jawaban benar |
 | Terjemahan istilah tambang | opus-mt dengan glosarium | 81,5% istilah tepat |
+
+Data ujinya kecil (24 berita, 12 ringkasan, 16 soal, dan 27 istilah). Rentang kepercayaan, analisis kesalahan, dan kesimpulannya ada di halaman Hasil Uji.
+
+## Halaman website
+
+| Halaman | Isi |
+|---|---|
+| Home | Latar belakang, rumusan masalah, jurnal pendukung, temuan, tujuan, dan manfaat |
+| Teori NLP | Token, embedding, Transformer, dan cara kerja tiap tugas, dengan contoh keluaran asli model |
+| Data & Metode | Korpus uji, rancangan eksperimen, pengaturan model, dan rumus metrik |
+| Chatbot | Tanya jawab, ringkasan, terjemahan, klasifikasi, radar risiko, dan angka kunci |
+| Hasil Uji | Empat eksperimen, analisis kesalahan, kesimpulan, dan saran |
+| Arsitektur | Alur satu pesan, percobaan router, dan daftar model |
 
 ## Model di website
 

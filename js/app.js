@@ -6,9 +6,13 @@ import { ChatView } from './chat.js'
 import { Icon } from './components.js'
 import { ResultsView } from './hasiluji.js'
 import { HomeView } from './home.js'
+import { MethodView } from './metode.js'
+import { TheoryView } from './teori.js'
 
 const PAGES = [
   { hash: '#home', label: 'Home', view: HomeView },
+  { hash: '#teori', label: 'Teori NLP', view: TheoryView },
+  { hash: '#metode', label: 'Data & Metode', view: MethodView },
   { hash: '#chatbot', label: 'Chatbot', view: ChatView },
   { hash: '#hasil', label: 'Hasil Uji', view: ResultsView },
   { hash: '#arsitektur', label: 'Arsitektur', view: ArchitectureView },
