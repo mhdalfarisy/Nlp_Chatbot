@@ -2,7 +2,7 @@
 // Angka dan teks diambil dari halaman lain, jadi slide selalu sama dengan isi website.
 
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from '../vendor/vue.js'
-import { ANSWERS, CATEGORIES, CONFUSION, F1, NEXT, QA_ERRORS, RANGES, SUMMARY_SAMPLE, TERM_ERRORS } from './analisis.js'
+import { ANSWERS, CATEGORIES, CONFUSION, F1, LIMITS, NEXT, QA_ERRORS, RANGES, SUMMARY_SAMPLE, TERM_ERRORS } from './analisis.js'
 import * as arsi from './arsitektur.js'
 import { Icon, decimal, percent } from './components.js'
 import { CLASSIFY, GLOSSARY_RESULT, QA, SUMMARY, TRANSLATIONS } from './data.js'
@@ -11,13 +11,27 @@ import * as metode from './metode.js'
 import { DOMAIN_REFS, METHOD_REFS } from './pustaka.js'
 import { TOOLS } from './router.js'
 import * as teori from './teori.js'
-import { SITE } from './uji-website.js'
+import { SITE, SITE_NOTE } from './uji-website.js'
 
-// Urutan slide. [kunci, bab, judul]
-const LIST = [
-  ['sampul', 'UAS Natural Language Processing', 'Judul'], ['agenda', 'Agenda', 'Isi presentasi'],
-  ['bab1', 'Bab I', 'Pendahuluan'], ['latar', 'Pendahuluan · Latar belakang', 'Informasi tambang datang cepat dan dari banyak arah'],
-  ['rumusan', 'Pendahuluan · Rumusan masalah', 'Lima pertanyaan penelitian'], ['jurnal', 'Pendahuluan · Penelitian terdahulu', 'Jurnal yang mendasari penelitian ini'],
+// Urutan slide. [kunci, bab, judul]. MAIN dibawakan dalam 10 menit, BACKUP dibuka saat tanya jawab.
+const MAIN = [
+  ['sampul', 'UAS Natural Language Processing', 'Judul'],
+  ['latar', 'Latar belakang', 'Informasi tambang datang cepat dan dari banyak arah'],
+  ['rumusan', 'Rumusan masalah', 'Lima pertanyaan penelitian'],
+  ['rancangan', 'Metode', 'Empat eksperimen dan pembandingnya'],
+  ['e1', 'Hasil · RQ1 klasifikasi', 'Embedding paling tinggi dengan empat contoh per kategori'],
+  ['e2', 'Hasil · RQ2 ringkasan', 'bert2bert sedikit lebih tinggi dari kalimat pertama'],
+  ['e3', 'Hasil · RQ3 tanya jawab PDF', 'Mencari bagian relevan dulu: lebih cepat dan cenderung lebih tepat'],
+  ['e4', 'Hasil · RQ4 glosarium', '29 istilah menggandakan ketepatan terjemahan'],
+  ['tahap', 'Sistem · RQ5 chatbot', 'Dari pertanyaan sampai jawaban'],
+  ['demo', 'Sistem · Demo', 'Mari coba langsung'],
+  ['batas', 'Keterbatasan', 'Yang perlu diingat saat membaca hasil ini'],
+  ['simpulan', 'Kesimpulan', 'Jawaban untuk rumusan masalah'],
+  ['terima', 'Penutup', 'Terima kasih'],
+]
+const BACKUP = [
+  ['cadangan', 'Cadangan', 'Slide cadangan untuk tanya jawab'],
+  ['bab1', 'Bab I', 'Pendahuluan'], ['jurnal', 'Pendahuluan · Penelitian terdahulu', 'Jurnal yang mendasari penelitian ini'],
   ['temuan', 'Pendahuluan · Temuan utama', 'Apa yang didapat dari pengujian?'], ['tujuan', 'Pendahuluan · Tujuan penelitian', 'Apa yang ingin dicapai?'],
   ['manfaat', 'Pendahuluan · Manfaat penelitian', 'Siapa yang terbantu?'],
   ['bab2', 'Bab II', 'Teori NLP'], ['alurTeori', 'Teori · Gambaran besar', 'Empat langkah dari teks ke jawaban'],
@@ -29,37 +43,37 @@ const LIST = [
   ['istilah', 'Teori · Kamus istilah', 'Istilah yang sering muncul'],
   ['bab3', 'Bab III', 'Data & Metode'], ['alurMetode', 'Metode · Alur penelitian', 'Lima langkah penelitian'],
   ['korpus', 'Data · MineBrief-Bench', '48 berita, enam kategori'], ['pendukung', 'Data · Data pendukung', 'Untuk ringkasan, istilah, dan tanya jawab'],
-  ['rancangan', 'Metode · Rancangan eksperimen', 'Empat eksperimen dan pembandingnya'], ['pengaturan', 'Metode · Pengaturan model', 'Pengaturan tiap metode'],
-  ['rumus', 'Metode · Rumus metrik', 'Cara menghitung tiap skor, dengan angka penelitian ini'],
-  ['bab4', 'Bab IV', 'Hasil Uji'], ['e1', 'Hasil · Eksperimen 1 klasifikasi', 'Embedding paling tinggi dengan empat contoh per kategori'],
-  ['e1Detail', 'Hasil · Eksperimen 1 klasifikasi', 'F1 tiap kategori dan confusion matrix'], ['e2', 'Hasil · Eksperimen 2 ringkasan', 'bert2bert sedikit lebih tinggi dari kalimat pertama'],
-  ['e3', 'Hasil · Eksperimen 3 tanya jawab PDF', 'Mencari bagian relevan dulu: lebih tepat dan lebih cepat'], ['e3Salah', 'Hasil · Eksperimen 3 analisis kesalahan', 'Enam soal yang dinilai salah'],
-  ['e4', 'Hasil · Eksperimen 4 glosarium', '29 istilah menggandakan ketepatan terjemahan'], ['e4Salah', 'Hasil · Eksperimen 4 analisis kesalahan', 'Istilah yang masih gagal walaupun ada glosarium'],
+  ['pengaturan', 'Metode · Pengaturan model', 'Pengaturan tiap metode'], ['rumus', 'Metode · Rumus metrik', 'Cara menghitung tiap skor, dengan angka penelitian ini'],
+  ['bab4', 'Bab IV', 'Rincian Hasil Uji'], ['e1Detail', 'Hasil · Eksperimen 1 klasifikasi', 'F1 tiap kategori dan confusion matrix'],
+  ['e3Salah', 'Hasil · Eksperimen 3 analisis kesalahan', 'Enam soal yang dinilai salah'], ['e4Salah', 'Hasil · Eksperimen 4 analisis kesalahan', 'Istilah yang masih gagal walaupun ada glosarium'],
   ['rentang', 'Hasil · Ketelitian hasil', 'Seberapa yakin kita dengan angka ini?'], ['versiWeb', 'Hasil · Versi website', 'Model dikecilkan agar bisa jalan di browser'],
-  ['batas', 'Hasil · Keterbatasan', 'Yang perlu diingat saat membaca hasil ini'], ['simpulan', 'Bab V · Kesimpulan', 'Jawaban untuk rumusan masalah'], ['saran', 'Bab V · Saran', 'Langkah penelitian berikutnya'],
-  ['bab5', 'Implementasi', 'Chatbot & Arsitektur'], ['chatbot', 'Website · Halaman Chatbot', 'Tanya berita atau laporan PDF dengan kalimat biasa'],
+  ['saran', 'Saran', 'Langkah penelitian berikutnya'],
+  ['bab5', 'Bab V', 'Chatbot & Arsitektur'], ['chatbot', 'Website · Halaman Chatbot', 'Tanya berita atau laporan PDF dengan kalimat biasa'],
   ['contohTanya', 'Website · Contoh nyata', 'Tanya jawab: jawaban beserta kalimat sumbernya'], ['contohTerjemah', 'Website · Contoh nyata', 'Perintah berantai: ringkas lalu terjemahkan'],
-  ['tahap', 'Arsitektur · Alur satu pesan', 'Dari pertanyaan sampai jawaban'], ['router', 'Arsitektur · Router intent', 'Router memilih alat sesuai perintah'],
-  ['model', 'Arsitektur · Model di browser', 'Model yang dipakai di website'], ['demo', 'Website · Demo', 'Mari coba langsung'],
-  ['terima', 'Penutup', 'Terima kasih'], ['pustaka1', 'Sumber rujukan (1 dari 2)', 'Daftar pustaka'], ['pustaka2', 'Sumber rujukan (2 dari 2)', 'Daftar pustaka'],
+  ['router', 'Arsitektur · Router intent', 'Router memilih alat sesuai perintah'], ['model', 'Arsitektur · Model di browser', 'Model yang dipakai di website'],
+  ['pustaka1', 'Sumber rujukan (1 dari 2)', 'Daftar pustaka'], ['pustaka2', 'Sumber rujukan (2 dari 2)', 'Daftar pustaka'],
 ]
-const SLIDES = LIST.map(([key, chapter, title], n) => ({ key, chapter, title, n }))
+const SLIDES = [...MAIN, ...BACKUP].map(([key, chapter, title], n) => ({ key, chapter, title, n }))
+const indexOf = (key) => SLIDES.findIndex((s) => s.key === key)
 
 const DIVIDERS = {
-  bab1: ['01', 'Pendahuluan', 'Mengapa berita dan laporan tambang perlu asisten, penelitian terdahulu, lima pertanyaan penelitian, tujuan, dan manfaat.'],
+  bab1: ['01', 'Pendahuluan', 'Penelitian terdahulu, temuan utama, tujuan, dan manfaat.'],
   bab2: ['02', 'Teori NLP', 'Token, embedding, Transformer, lalu cara kerja klasifikasi, tanya jawab, ringkasan, dan terjemahan. Angka contohnya keluaran asli model website.'],
-  bab3: ['03', 'Data & Metode', 'MineBrief-Bench: 48 berita berlabel, data pendukung, rancangan empat eksperimen, pengaturan model, dan rumus metrik.'],
-  bab4: ['04', 'Hasil Uji', 'Hasil empat eksperimen, pemeriksaan jawaban yang salah, ketelitian hasil, versi website, kesimpulan, dan saran.'],
-  bab5: ['05', 'Chatbot & Arsitektur', 'Chatbot yang sudah berjalan di browser: contoh jawaban nyata, alur satu pesan, router, dan model yang dipakai.'],
+  bab3: ['03', 'Data & Metode', 'MineBrief-Bench: 48 berita berlabel, data pendukung, pengaturan model, dan rumus metrik.'],
+  bab4: ['04', 'Rincian Hasil Uji', 'F1 tiap kategori, pemeriksaan jawaban yang salah, ketelitian hasil, versi website, dan saran.'],
+  bab5: ['05', 'Chatbot & Arsitektur', 'Contoh jawaban nyata dari chatbot, router, dan model yang dipakai di browser.'],
 }
-const AGENDA = [
-  ['Pendahuluan', 'Latar belakang, penelitian terdahulu, rumusan masalah, tujuan.'],
-  ['Teori NLP', 'Token, embedding, attention, klasifikasi, tanya jawab, ringkasan, terjemahan.'],
-  ['Data & Metode', 'Korpus MineBrief-Bench, rancangan eksperimen, pengaturan, rumus metrik.'],
-  ['Hasil Uji', 'Empat eksperimen, analisis kesalahan, ketelitian, kesimpulan, saran.'],
-  ['Chatbot & Arsitektur', 'Contoh jawaban nyata, alur satu pesan, router, model di browser.'],
-  ['Demo', 'Mencoba chatbot langsung dari slide.'],
+// Kartu di slide cadangan. [slide tujuan, judul, isi]
+const TOPICS = [
+  ...Object.entries(DIVIDERS).map(([key, d]) => [key, d[1], d[2]]),
+  ['pustaka1', 'Daftar pustaka', 'Jurnal, makalah model, serta sumber berita dan data perusahaan.'],
 ]
+// Kelompok di menu pilihan slide.
+const GROUPS = [
+  ['Presentasi 10 menit', 0],
+  ['Cadangan', MAIN.length],
+  ...TOPICS.map((t) => ['Cadangan · ' + t[1], indexOf(t[0])]),
+].map(([label, from], i, all) => ({ label, slides: SLIDES.slice(from, all[i + 1]?.[1]) }))
 
 const bar = (name, value, text) => ({ name, value, text })
 const BARS = {
@@ -77,13 +91,14 @@ const ROUTER_EXAMPLE = ['ringkas', 'terjemah'].map((k) => TOOLS[k])
 
 export const SlideShow = {
   components: { Icon },
-  emits: ['close', 'go'],
+  emits: ['close'],
   setup(_, { emit }) {
     const at = ref(0)
     const scale = ref(1)
     const root = ref(null)
     const full = ref(false)
     const slide = computed(() => SLIDES[at.value])
+    const label = computed(() => at.value < MAIN.length ? `${at.value + 1} / ${MAIN.length}` : `Cadangan ${at.value + 1 - MAIN.length} / ${BACKUP.length}`)
     const go = (n) => { at.value = Math.max(0, Math.min(SLIDES.length - 1, n)) }
     const fit = () => { scale.value = Math.min(innerWidth / 1280, (innerHeight - 52) / 720) }
     const close = () => { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); emit('close') }
@@ -91,14 +106,14 @@ export const SlideShow = {
       if (document.fullscreenElement) document.exitFullscreen().catch(() => {})
       else root.value?.requestFullscreen?.().catch(() => {})
     }
-    const open = (hash) => { close(); emit('go', hash) }
 
     const onKey = (e) => {
+      if (e.key === 'Enter' && e.target?.closest?.('.deck__body a, .deck__body button')) return
       if (e.altKey || e.ctrlKey || e.metaKey || e.target?.tagName === 'SELECT') return
       const keys = { ArrowRight: 1, ArrowDown: 1, PageDown: 1, ' ': 1, Enter: 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1, Backspace: -1 }
       if (e.key in keys) { e.preventDefault(); go(at.value + keys[e.key]) }
       else if (e.key === 'Home') { e.preventDefault(); go(0) }
-      else if (e.key === 'End') { e.preventDefault(); go(SLIDES.length - 1) }
+      else if (e.key === 'End') { e.preventDefault(); go(MAIN.length - 1) }
       else if (e.key === 'f' || e.key === 'F') toggleFull()
       else if (e.key === 'Escape' && !document.fullscreenElement) close()
     }
@@ -130,15 +145,15 @@ export const SlideShow = {
     })
 
     return {
-      SLIDES, DIVIDERS, AGENDA, BARS, PAPER_LINKS, ROUTER_EXAMPLE, home, teori, metode, arsi, CLASSIFY, SUMMARY, QA, TRANSLATIONS,
-      ANSWERS, CATEGORIES, CONFUSION, F1, NEXT, QA_ERRORS, RANGES, SUMMARY_SAMPLE, TERM_ERRORS, SITE, TOOLS,
-      at, slide, scale, root, full, go, close, toggleFull, open, touchStart, touchEnd, decimal, percent,
+      SLIDES, MAIN, GROUPS, TOPICS, indexOf, DIVIDERS, BARS, PAPER_LINKS, ROUTER_EXAMPLE, home, teori, metode, arsi, CLASSIFY, SUMMARY, QA, TRANSLATIONS,
+      ANSWERS, CATEGORIES, CONFUSION, F1, LIMITS, NEXT, QA_ERRORS, RANGES, SUMMARY_SAMPLE, TERM_ERRORS, SITE, SITE_NOTE, TOOLS,
+      at, slide, label, scale, root, full, go, close, toggleFull, touchStart, touchEnd, decimal, percent,
     }
   },
   template: `
     <div ref="root" class="deck" tabindex="-1" role="dialog" aria-modal="true" aria-label="Presentasi" @touchstart.passive="touchStart" @touchend="touchEnd">
       <div class="deck__room">
-        <article class="deck__slide" :style="{ transform: 'translate(-50%, -50%) scale(' + scale + ')' }" :aria-label="'Slide ' + (at + 1) + ' dari ' + SLIDES.length + ': ' + slide.title">
+        <article class="deck__slide" :style="{ transform: 'translate(-50%, -50%) scale(' + scale + ')' }" :aria-label="'Slide ' + label + ': ' + slide.title">
           <transition name="deck" mode="out-in"><div :key="at" class="deck__body" :class="'deck__body--' + slide.key">
 
             <template v-if="slide.key === 'sampul'">
@@ -164,7 +179,7 @@ export const SlideShow = {
             <template v-else>
               <header><span class="eyebrow">{{ slide.chapter }}</span><h2>{{ slide.title }}</h2></header>
 
-              <div v-if="slide.key === 'agenda'" class="deck__cards deck__cards--3"><div v-for="(a, i) in AGENDA" :key="a[0]" class="deck__box deck__agenda"><b class="deck__big">{{ String(i + 1).padStart(2, '0') }}</b><h3>{{ a[0] }}</h3><p>{{ a[1] }}</p></div></div>
+              <div v-if="slide.key === 'cadangan'" class="deck__cards deck__cards--3 deck__topics"><button v-for="t in TOPICS" :key="t[0]" type="button" class="deck__box" @click="go(indexOf(t[0]))"><h3>{{ t[1] }}</h3><p>{{ t[2] }}</p><span>Buka →</span></button></div>
 
               <div v-else-if="slide.key === 'latar'" class="deck__two">
                 <ul class="deck__points deck__points--s">
@@ -283,6 +298,7 @@ export const SlideShow = {
               <template v-else-if="slide.key === 'rancangan'">
                 <table class="deck__table deck__table--grid"><thead><tr><th scope="col">Eksperimen</th><th scope="col">Data</th><th scope="col">Yang dibandingkan</th><th scope="col">Metrik</th></tr></thead>
                   <tbody><tr v-for="d in metode.DESIGN" :key="d[0]"><th scope="row">{{ d[0] }}</th><td>{{ d[1] }}</td><td>{{ d[2] }}</td><td class="is-yellow">{{ d[3] }}</td></tr></tbody></table>
+                <p class="deck__note"><b>Ke-48 beritanya sintetis:</b> ditulis khusus untuk penelitian, nama perusahaan dan angkanya fiktif. Laporan PDF-nya asli, yaitu rilis kinerja AMMAN 9M 2026.</p>
                 <p class="deck__plain is-soft">Semua eksperimen dijalankan di Google Colab dengan CPU. Kode dan notebooknya ada di folder penelitian pada repo GitHub.</p>
               </template>
 
@@ -296,7 +312,7 @@ export const SlideShow = {
                 <div class="deck__box"><h3>Macro-F1 pada 24 berita uji</h3><div v-for="(b, i) in BARS.e1" :key="b.name" class="deck__hbar" :class="{ 'is-best': !i }"><span>{{ b.name }}</span><i><b :style="{ width: b.value * 100 + '%' }"></b></i><em>{{ b.text }}</em></div></div>
                 <div class="deck__stack"><table class="deck__table deck__table--grid"><thead><tr><th scope="col">Metode</th><th scope="col" class="num">Akurasi</th><th scope="col" class="num">Waktu CPU</th></tr></thead>
                   <tbody><tr v-for="(c, i) in CLASSIFY" :key="c.name" :class="{ 'is-pick': !i }"><th scope="row">{{ c.name }}</th><td class="num">{{ percent(c.acc, 1) }}</td><td class="num">{{ decimal(c.sec, 1) }} dtk</td></tr></tbody></table>
-                  <p class="deck__note">Embedding terlatih + pengklasifikasi sederhana mendapat skor tertinggi. IndoBERT lebih rendah, kemungkinan karena 24 contoh terlalu sedikit untuk melatih ulang model besar.</p></div>
+                  <p class="deck__note">Embedding terlatih + pengklasifikasi sederhana mendapat skor tertinggi, tetapi selisihnya dengan TF-IDF hanya <b>satu berita</b>. IndoBERT lebih rendah, kemungkinan karena 24 contoh terlalu sedikit untuk melatih ulang model besar.</p></div>
               </div>
 
               <div v-else-if="slide.key === 'e1Detail'" class="deck__two deck__two--even">
@@ -325,7 +341,8 @@ export const SlideShow = {
                   <table class="deck__table deck__table--grid"><thead><tr><th scope="col">Metode</th><th scope="col" class="num">Halaman benar</th><th scope="col" class="num">Waktu per soal</th></tr></thead>
                     <tbody><tr v-for="(q, i) in QA" :key="q.name" :class="{ 'is-pick': !i }"><th scope="row">{{ q.name }}</th><td class="num">{{ percent(q.page, 1) }}</td><td class="num">{{ decimal(q.sec, 1) }} dtk</td></tr></tbody></table></div>
                 <div class="deck__stack"><p class="deck__note">Pertanyaan berbahasa Indonesia bisa menemukan bagian laporan yang <b>berbahasa Inggris</b>, dan waktunya sekitar <b>20 kali lebih singkat</b> karena model hanya membaca tiga potongan.</p>
-                  <p class="deck__note"><b>Penilaian otomatisnya terlalu ketat.</b> Diperiksa manual, cara dengan pencarian benar <b>11 dari 16</b> dan tanpa pencarian <b>9 dari 16</b>. Jadi selisih sebenarnya lebih kecil daripada skor otomatis.</p></div>
+                  <p class="deck__note"><b>Penilaian otomatisnya terlalu ketat.</b> Diperiksa manual, cara dengan pencarian benar <b>11 dari 16</b> dan tanpa pencarian <b>9 dari 16</b>. Jadi selisih sebenarnya lebih kecil daripada skor otomatis.</p>
+                  <p class="deck__note"><b>Kenaikan ketepatannya belum terbukti.</b> Dengan 16 soal, uji McNemar memberi p = 0,25.</p></div>
               </div>
 
               <table v-else-if="slide.key === 'e3Salah'" class="deck__table deck__table--compact deck__table--grid"><thead><tr><th scope="col">Yang ditanya</th><th scope="col">Jawaban model</th><th scope="col">Seharusnya</th><th scope="col">Sebabnya</th></tr></thead>
@@ -348,19 +365,19 @@ export const SlideShow = {
                   <div v-for="r in RANGES" :key="r[0]" class="deck__range"><span>{{ r[0] }}<small>{{ r[1] }} benar</small></span><i><u :style="{ left: r[3] + '%', width: r[4] - r[3] + '%' }"></u><b :style="{ left: r[2] + '%' }"></b></i><em>{{ decimal(r[3], 0) }}–{{ decimal(r[4], 0) }}%</em></div></div>
                 <ul class="deck__points deck__points--s"><li><b>Klasifikasi:</b> embedding dan TF-IDF belum bisa dibedakan (selisih satu berita, p = 1). Embedding jelas di atas zero-shot (p paling besar 0,04).</li>
                   <li><b>Tanya jawab:</b> tiga soal membaik dan tidak ada yang memburuk, tetapi 16 soal belum cukup untuk membuktikannya (p = 0,25).</li>
-                  <li><b>Glosarium:</b> 10 kalimat membaik, 10 tetap, tidak ada yang memburuk. Perbedaannya nyata (p = 0,002).</li></ul>
+                  <li><b>Glosarium:</b> 10 kalimat membaik, 10 tetap, tidak ada yang memburuk. Perbedaannya nyata untuk istilah di glosarium (p = 0,002).</li></ul>
+                <small>Uji McNemar eksak untuk klasifikasi dan tanya jawab, uji tanda untuk glosarium. Nilai p di bawah 0,05 biasanya dianggap nyata.</small>
               </template>
 
               <template v-else-if="slide.key === 'versiWeb'">
                 <p class="deck__lead">Kosakata model dipangkas ke bahasa Indonesia dan Inggris, lalu bobotnya disimpan dalam 8 bit. Model tanya jawab menyusut dari <b>1.110 MB menjadi 115 MB</b>, model pencarian dari <b>471 MB menjadi 36 MB</b>.</p>
                 <table class="deck__table deck__table--grid"><thead><tr><th scope="col">Pengujian</th><th scope="col" class="num">Model asli</th><th scope="col" class="num">Versi website</th></tr></thead>
                   <tbody><tr v-for="s in SITE" :key="s[0]"><th scope="row">{{ s[0] }}</th><td class="num">{{ s[1] }}</td><td class="num deck__val">{{ s[2] }}</td></tr></tbody></table>
+                <p class="deck__note">{{ SITE_NOTE }}</p>
                 <small>Ringkasan di website memilih kalimat inti, sedangkan model asli (bert2bert) menulis kalimat baru. Batas keyakinan disetel dengan soal berita yang sama, jadi dua baris terakhir bisa lebih baik daripada pemakaian nyata.</small>
               </template>
 
-              <div v-else-if="slide.key === 'batas'" class="deck__box deck__box--wide"><ul class="deck__marks deck__marks--bad">
-                <li>Data ujinya kecil dan beritanya dibuat khusus untuk penelitian. Nama perusahaan dan angkanya fiktif.</li><li>Tanya jawab hanya mengambil kalimat yang ada di dokumen, tidak menyimpulkan sendiri.</li>
-                <li>Tabel keuangan di PDF belum dibaca sebagai tabel.</li><li>Radar risiko berdasarkan kata kunci, jadi bisa salah membaca konteks.</li><li>Tanya jawab baru diuji pada satu laporan dari satu perusahaan.</li></ul></div>
+              <div v-else-if="slide.key === 'batas'" class="deck__box deck__box--wide"><ul class="deck__marks deck__marks--bad"><li v-for="l in LIMITS" :key="l">{{ l }}</li></ul></div>
 
               <ol v-else-if="slide.key === 'simpulan'" class="deck__rq deck__rq--answers"><li v-for="a in ANSWERS" :key="a[0]" class="deck__box"><b>{{ a[0].split(' · ')[0] }}</b><div><h3>{{ a[0].split(' · ')[1] }}</h3><p>{{ a[2] }}</p></div></li></ol>
 
@@ -409,21 +426,21 @@ export const SlideShow = {
               </template>
 
               <div v-else-if="slide.key === 'demo'" class="deck__cards deck__cards--2 deck__demo">
-                <button type="button" class="deck__box" @click="open('#chatbot')"><icon name="chat"/><h3>Chatbot</h3><p>Tanya 54 berita contoh atau unggah laporan PDF. Coba juga perintah berantai seperti “ringkas lalu terjemahkan”.</p><span>Buka halaman Chatbot →</span></button>
-                <button type="button" class="deck__box" @click="open('#arsitektur')"><icon name="search"/><h3>Coba router</h3><p>Tulis perintah apa saja dan lihat alat yang dipilih router beserta urutannya.</p><span>Buka halaman Arsitektur →</span></button>
+                <a class="deck__box" href="#chatbot" target="minebrief-demo"><icon name="chat"/><h3>Chatbot</h3><p>Tanya 54 berita contoh atau unggah laporan PDF. Coba juga perintah berantai seperti “ringkas lalu terjemahkan”.</p><span>Buka Chatbot di tab lain →</span></a>
+                <a class="deck__box" href="#arsitektur" target="minebrief-demo"><icon name="search"/><h3>Coba router</h3><p>Tulis perintah apa saja dan lihat alat yang dipilih router beserta urutannya.</p><span>Buka Arsitektur di tab lain →</span></a>
               </div>
 
               <div v-else-if="slide.key.startsWith('pustaka')" class="deck__refs"><ul v-for="(col, c) in [PAPER_LINKS[+slide.key.slice(-1) - 1].slice(0, Math.ceil(PAPER_LINKS[+slide.key.slice(-1) - 1].length / 2)), PAPER_LINKS[+slide.key.slice(-1) - 1].slice(Math.ceil(PAPER_LINKS[+slide.key.slice(-1) - 1].length / 2))]" :key="c"><li v-for="p in col" :key="p[0]">{{ p[0] }} <span v-if="p[1]">{{ p[1] }}</span></li></ul></div>
             </template>
 
           </div></transition>
-          <footer class="deck__foot"><span>Muhammad Al farisy · MineBrief ID</span><span>{{ at + 1 }} / {{ SLIDES.length }}</span></footer>
+          <footer class="deck__foot"><span>Muhammad Al farisy · MineBrief ID</span><span>{{ label }}</span></footer>
         </article>
       </div>
       <nav class="deck__bar-nav" aria-label="Kontrol presentasi">
         <button type="button" class="deck__btn" @click="close" aria-label="Tutup presentasi" title="Tutup (Esc)"><icon name="close"/><span>Tutup</span></button>
-        <div class="deck__progress" aria-hidden="true"><i :style="{ width: (at + 1) / SLIDES.length * 100 + '%' }"></i></div>
-        <select class="deck__jump" :value="at" @change="go(+$event.target.value)" aria-label="Pilih slide"><option v-for="s in SLIDES" :key="s.n" :value="s.n">{{ s.n + 1 }}. {{ s.title }}</option></select>
+        <div class="deck__progress" aria-hidden="true"><i :style="{ width: Math.min(1, (at + 1) / MAIN.length) * 100 + '%' }"></i></div>
+        <select class="deck__jump" :value="at" @change="go(+$event.target.value)" aria-label="Pilih slide"><optgroup v-for="g in GROUPS" :key="g.label" :label="g.label"><option v-for="s in g.slides" :key="s.n" :value="s.n">{{ s.n + 1 }}. {{ s.title }}</option></optgroup></select>
         <button type="button" class="deck__btn" :disabled="at === 0" @click="go(at - 1)" aria-label="Slide sebelumnya" title="Sebelumnya (←)"><span aria-hidden="true">←</span></button>
         <button type="button" class="deck__btn" :disabled="at === SLIDES.length - 1" @click="go(at + 1)" aria-label="Slide berikutnya" title="Berikutnya (→ atau spasi)"><span aria-hidden="true">→</span></button>
         <button type="button" class="deck__btn" @click="toggleFull" :aria-label="full ? 'Keluar layar penuh' : 'Layar penuh'" title="Layar penuh (F)"><icon name="full"/></button>

@@ -534,7 +534,6 @@ a.btn { text-decoration: none; }
 .deck__divider b { font: 700 110px/1 var(--head); color: var(--yellow); }
 .deck__divider h1 { font-size: 60px; }
 .deck__divider p { max-width: 900px; font-size: 22px; color: var(--soft); }
-.deck__agenda { min-height: 220px; }
 .deck__cover { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 44px; align-items: center; }
 .deck__cover > div { display: grid; gap: 22px; }
 .deck__cover p { font-size: 20px; color: var(--soft); }
@@ -657,11 +656,12 @@ a.btn { text-decoration: none; }
 .deck__refs ul { display: grid; align-content: start; gap: 10px; }
 .deck__refs li { font-size: 14px; line-height: 1.4; color: var(--soft); }
 .deck__refs span { color: var(--yellow-2); word-break: break-all; }
-.deck__demo button { text-align: left; color: inherit; font: inherit; cursor: pointer; padding: 28px; }
-.deck__demo button:hover { border-color: var(--yellow); }
+.deck__demo > a, .deck__topics > button { text-align: left; text-decoration: none; color: inherit; font: inherit; cursor: pointer; padding: 28px; }
+.deck__topics > button { min-height: 220px; }
+.deck__demo > a:hover, .deck__topics > button:hover { border-color: var(--yellow); }
 .deck__demo .icon { width: 40px; height: 40px; color: var(--yellow); }
 .deck__demo h3 { font-size: 26px; }
-.deck__demo span { font-weight: 600; color: var(--yellow-2); }
+.deck__demo span, .deck__topics span { font-weight: 600; color: var(--yellow-2); }
 .deck__figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .deck__figures b { display: block; font: 700 44px/1.1 var(--head); }
 .deck__figures span { color: var(--soft); font-size: 17px; }
@@ -743,3 +743,7 @@ a.btn { text-decoration: none; }
 .deck__body--saran .deck__num--big { gap: 24px; }
 .deck__body--saran .deck__num--big li { font-size: 21px; }
 .deck__body--batas .deck__marks li { font-size: 21px !important; }
+.deck__body--simpulan .deck__rq { gap: 8px; }
+.deck__body--simpulan .deck__rq .deck__box { padding: 10px 20px; }
+.deck__body.deck__body--versiWeb { gap: 14px; }
+.deck .deck__body--versiWeb .deck__table th, .deck .deck__body--versiWeb .deck__table td { padding: 8px 12px; }

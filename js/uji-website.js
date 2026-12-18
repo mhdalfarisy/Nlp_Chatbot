@@ -8,3 +8,4 @@ export const SITE = [
   ['Jawaban berita contoh benar (24 soal)', 'Tidak diuji', '91,7%'],
   ['Soal tanpa jawaban yang ditolak (8 soal)', 'Tidak diuji', '100%'],
 ]
+export const SITE_NOTE = 'Jawaban laporan PDF yang benar turun dari 10 menjadi 8 dari 16 soal. Kemungkinan karena modelnya dikecilkan, tetapi penyebabnya belum diuji terpisah. Sebagai gantinya, dokumen tidak perlu dikirim ke server.'

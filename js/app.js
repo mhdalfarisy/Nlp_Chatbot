@@ -34,14 +34,13 @@ const App = {
       if (location.hash === DECK) history.replaceState(null, '', location.pathname + location.search + page.value)
       nextTick(() => opener?.focus())
     }
-    const visit = (hash) => { if (location.hash === hash) scrollTo(0, 0); else location.hash = hash }
     addEventListener('hashchange', async () => {
       if (location.hash === DECK) { showing.value = true; return }
       page.value = find().hash
       await nextTick()
       scrollTo(0, 0)
     })
-    return { PAGES, page, showing, present, stop, visit, views: Object.fromEntries(PAGES.map((p) => [p.hash, p.view])) }
+    return { PAGES, page, showing, present, stop, views: Object.fromEntries(PAGES.map((p) => [p.hash, p.view])) }
   },
   template: `
     <header class="top"><div class="wrap">
@@ -49,7 +48,7 @@ const App = {
       <div class="top__end"><nav aria-label="Menu utama"><a v-for="p in PAGES" :key="p.hash" :href="p.hash" :aria-current="p.hash === page ? 'page' : null">{{ p.label }}</a></nav>
         <button type="button" class="btn btn--deck" @click="present" title="Buka slide presentasi layar penuh"><icon name="play"/>Presentasi</button></div>
     </div></header>
-    <slide-show v-if="showing" @close="stop" @go="visit"/>
+    <slide-show v-if="showing" @close="stop"/>
     <main class="wrap">
       <keep-alive><component :is="views[page]" :key="page"/></keep-alive>
       <footer><span>© 2026 Muhammad Al farisy · S-2 Magister Teknik Informatika Universitas Pamulang</span><span>Model berjalan di browser Anda. Jawaban bisa keliru, jadi periksa kembali sumbernya.</span></footer>

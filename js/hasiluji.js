@@ -1,9 +1,9 @@
 // Halaman Hasil Uji: empat eksperimen dari notebook, analisis kesalahan, kesimpulan, dan pengujian model versi website.
 
-import { ANSWERS, CATEGORIES, CONFUSION, F1, NEXT, QA_ERRORS, RANGES, SUMMARY_SAMPLE, TERM_ERRORS } from './analisis.js'
+import { ANSWERS, CATEGORIES, CONFUSION, F1, LIMITS, NEXT, QA_ERRORS, RANGES, SUMMARY_SAMPLE, TERM_ERRORS } from './analisis.js'
 import { Hero, decimal, percent } from './components.js'
 import { CLASSIFY, GLOSSARY_RESULT, QA, SUMMARY, TRANSLATIONS } from './data.js'
-import { SITE } from './uji-website.js'
+import { SITE, SITE_NOTE } from './uji-website.js'
 
 const Bars = {
   props: { items: Array },
@@ -13,8 +13,8 @@ const Bars = {
 export const ResultsView = {
   components: { Bars, Hero },
   setup: () => ({
-    ANSWERS, CATEGORIES, CONFUSION, F1, NEXT, QA_ERRORS, RANGES, SUMMARY_SAMPLE, TERM_ERRORS,
-    CLASSIFY, SUMMARY, QA, TRANSLATIONS, SITE, decimal, percent,
+    ANSWERS, CATEGORIES, CONFUSION, F1, LIMITS, NEXT, QA_ERRORS, RANGES, SUMMARY_SAMPLE, TERM_ERRORS,
+    CLASSIFY, SUMMARY, QA, TRANSLATIONS, SITE, SITE_NOTE, decimal, percent,
     classify: CLASSIFY.map((c) => ({ name: c.name, value: c.f1, text: decimal(c.f1, 3) })),
     summary: SUMMARY.map((s) => ({ name: s.name, value: s.rl, text: decimal(s.rl, 3) })),
     answers: QA.map((q) => ({ name: q.name, value: q.answer, text: percent(q.answer, 1) })),
@@ -73,10 +73,11 @@ export const ResultsView = {
       <p class="finding">Kosakata model dipangkas ke bahasa Indonesia dan Inggris, lalu bobotnya disimpan dalam 8 bit. Model tanya jawab menyusut dari <b>1.110 MB menjadi 115 MB</b>, dan model pencarian dari <b>471 MB menjadi 36 MB</b>.</p>
       <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Pengujian</th><th scope="col" class="num">Model asli</th><th scope="col" class="num">Versi website</th></tr></thead>
         <tbody><tr v-for="s in SITE" :key="s[0]"><th scope="row">{{ s[0] }}</th><td class="num">{{ s[1] }}</td><td class="num">{{ s[2] }}</td></tr></tbody></table></div>
+      <p class="finding">{{ SITE_NOTE }}</p>
       <p class="muted">Ringkasan di website memilih kalimat inti dari dokumen, sedangkan model asli (bert2bert) menulis kalimat baru. Batas keyakinan jawaban disetel dengan soal berita yang sama, jadi dua baris terakhir bisa lebih baik daripada pemakaian nyata.</p></section>
 
     <section class="card card--stack lesson"><header><span class="eyebrow">Keterbatasan</span><h2 class="big">Yang perlu diingat saat membaca hasil ini</h2></header>
-      <ul class="points"><li>Data ujinya kecil dan beritanya dibuat khusus untuk penelitian. Nama perusahaan dan angkanya fiktif.</li><li>Tanya jawab hanya mengambil kalimat yang ada di dokumen, tidak menyimpulkan sendiri.</li><li>Tabel keuangan di PDF belum dibaca sebagai tabel.</li><li>Radar risiko berdasarkan kata kunci, jadi bisa salah membaca konteks.</li><li>Tanya jawab baru diuji pada satu laporan dari satu perusahaan.</li></ul></section>
+      <ul class="points"><li v-for="l in LIMITS" :key="l">{{ l }}</li></ul></section>
 
     <section class="block" aria-labelledby="kesimpulan"><header class="block__head"><div><span class="eyebrow">Kesimpulan</span><h2 id="kesimpulan" class="big">Jawaban untuk rumusan masalah</h2></div><a href="#home">Lihat rumusan masalah</a></header>
       <ul class="papers answers"><li v-for="a in ANSWERS" :key="a[0]"><span><b>{{ a[0] }}</b><small>{{ a[1] }}</small></span><p>{{ a[2] }}</p></li></ul></section>

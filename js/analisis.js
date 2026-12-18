@@ -51,13 +51,22 @@ export const ANSWERS = [
   ['RQ1 · Klasifikasi', 'Metode apa yang paling cocok saat data berlabel sangat sedikit?', 'Embedding multilingual + Logistic Regression mendapat Macro-F1 tertinggi (0,958) dengan empat contoh per kategori. Bedanya dengan TF-IDF hanya satu berita, jadi keduanya layak dipakai. Nilai tambah embedding adalah bisa lintas bahasa.'],
   ['RQ2 · Ringkasan', 'Seberapa baik model ringkasan umum untuk berita tambang?', 'bert2bert mendapat skor tertinggi, tetapi hampir sama dengan mengambil kalimat pertama (ROUGE-L 0,455 dan 0,446). Untuk berita pendek, cara sederhana sudah cukup.'],
   ['RQ3 · Tanya jawab', 'Apakah pencarian bagian relevan membuat jawaban lebih tepat?', 'Jawaban benar naik dari 7 menjadi 10 dari 16 soal, dan waktunya turun dari 48,7 menjadi 2,4 detik. Percepatannya jelas, sedangkan kenaikan ketepatannya masih perlu dibuktikan dengan soal yang lebih banyak.'],
-  ['RQ4 · Glosarium', 'Apakah glosarium memperbaiki terjemahan istilah tambang?', 'Ya. Istilah tepat naik dari 10 menjadi 22 dari 27. Sepuluh dari 20 kalimat membaik dan tidak ada yang memburuk.'],
-  ['RQ5 · Sistem', 'Bagaimana menggabungkan semuanya menjadi sistem yang bisa dipakai?', 'Dengan chatbot yang memilih alat sesuai perintah. Semua modelnya berjalan di browser, jadi dokumen tidak dikirim ke server.'],
+  ['RQ4 · Glosarium', 'Apakah glosarium memperbaiki terjemahan istilah tambang?', 'Ya, untuk istilah yang ada di glosarium. Istilah tepat naik dari 10 menjadi 22 dari 27, dan tidak ada kalimat yang memburuk. Istilah di luar glosarium belum diuji.'],
+  ['RQ5 · Sistem', 'Bagaimana menggabungkan semuanya menjadi sistem yang bisa dipakai?', 'Dengan chatbot yang memilih alat sesuai perintah. Semua modelnya berjalan di browser, jadi dokumen tidak dikirim ke server. Ketepatan router dan kegunaannya bagi pengguna belum diuji.'],
+]
+export const LIMITS = [
+  'Data ujinya kecil dan beritanya dibuat khusus untuk penelitian. Nama perusahaan dan angkanya fiktif.',
+  'Tanya jawab baru diuji pada satu laporan dari satu perusahaan.',
+  'Tanya jawab hanya mengambil kalimat yang ada di dokumen, tidak menyimpulkan sendiri.',
+  'Tabel keuangan di PDF belum dibaca sebagai tabel.',
+  'Model versi website dikecilkan. Jawaban laporan PDF yang benar turun dari 62,5% menjadi 50% (16 soal).',
+  'Ketepatan router memilih alat dan kegunaan chatbot bagi pengguna belum diuji.',
+  'Radar risiko berdasarkan kata kunci, jadi bisa salah membaca konteks.',
 ]
 export const NEXT = [
   'Mengganti berita sintetis dengan 200 lebih berita tambang asli, dilabeli minimal dua orang, lalu mengukur kesepakatan mereka.',
   'Menambah soal laporan PDF dari beberapa perusahaan, dan memeriksa jawabannya secara manual.',
   'Membaca tabel keuangan sebagai tabel, karena sebagian jawaban salah berasal dari sana.',
   'Menguji glosarium dengan istilah yang belum ada di daftar, dan menilai kelancaran kalimatnya.',
-  'Meminta praktisi tambang menilai kegunaan chatbot secara langsung.',
+  'Menguji ketepatan router dengan 100 perintah bebas, dan meminta praktisi tambang menilai kegunaan chatbot.',
 ]

@@ -29,7 +29,7 @@ Data ujinya kecil (24 berita, 12 ringkasan, 16 soal, dan 27 istilah). Rentang ke
 | Hasil Uji | Empat eksperimen, analisis kesalahan, kesimpulan, dan saran |
 | Arsitektur | Alur satu pesan, percobaan router, dan daftar model |
 
-Tombol **Presentasi** di kepala halaman (atau alamat `#presentasi`) membuka 53 slide layar penuh dengan urutan yang sama (`js/presentasi.js`). Angka di slide diambil dari halaman lain, jadi selalu sama dengan isi website. Tangkapan layar chatbot ada di `img/presentasi`. Kontrol: panah kiri dan kanan, spasi, Page Up dan Page Down (cocok untuk clicker), Home dan End, F untuk layar penuh, Esc untuk keluar.
+Tombol **Presentasi** di kepala halaman (atau alamat `#presentasi`) membuka slide layar penuh (`js/presentasi.js`): 13 slide untuk presentasi 10 menit, lalu 40 slide cadangan untuk tanya jawab yang dibuka dari slide "Slide cadangan" atau menu di bawah. Angka di slide diambil dari halaman lain, jadi selalu sama dengan isi website. Tangkapan layar chatbot ada di `img/presentasi`. Kontrol: panah kiri dan kanan, spasi, Page Up dan Page Down (cocok untuk clicker), Home ke slide pertama, End ke "Terima kasih", F untuk layar penuh, Esc untuk keluar.
 
 ## Model di website
 
