@@ -15,6 +15,8 @@ const ICONS = {
   reset: 'M4 12a8 8 0 1 0 3-6.2M4 4v4h4',
   copy: 'M9 9h10v11H9zM5 15V4h10',
   down: 'M6 9l6 6 6-6',
+  play: 'M7 5l11 7-11 7z',
+  full: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5',
 }
 export const Icon = {
   props: { name: String },

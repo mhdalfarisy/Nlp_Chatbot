@@ -2,7 +2,7 @@
 
 import { Hero } from './components.js'
 
-const FLOW = [
+export const FLOW = [
   ['Menyusun data uji', '48 berita berlabel, ringkasan acuan, kalimat istilah, dan soal laporan PDF.'],
   ['Membagi data', '24 berita untuk melatih dan 24 untuk menguji, sama banyak di tiap kategori.'],
   ['Menjalankan eksperimen', 'Empat eksperimen, masing-masing dengan pembanding sederhana (baseline).'],
@@ -10,7 +10,7 @@ const FLOW = [
   ['Membangun chatbot', 'Cara yang terpilih digabung menjadi chatbot, lalu modelnya dikecilkan agar muat di browser.'],
 ]
 // [kategori, rata-rata kata, paling pendek, paling panjang, contoh judul]
-const CORPUS = [
+export const CORPUS = [
   ['Produksi', 60, 51, 77, 'Produksi konsentrat Bukit Seruni naik 18 persen'],
   ['K3', 51, 44, 68, 'Dinding lubang tambang runtuh, dua operator alat berat luka'],
   ['Harga & Pasar', 45, 37, 62, 'Harga emas melemah setelah bank sentral AS naikkan suku bunga'],
@@ -18,19 +18,19 @@ const CORPUS = [
   ['Lingkungan-Sosial', 42, 35, 61, 'Warga protes dugaan pencemaran sungai oleh limbah tambang'],
   ['Korporasi', 44, 37, 54, 'Perusahaan tambang akuisisi 60 persen saham proyek emas'],
 ]
-const OTHER = [
+export const OTHER = [
   ['12', 'Ringkasan acuan', 'Ditulis untuk 12 berita, sebagai pembanding ringkasan model.'],
   ['20', 'Kalimat uji istilah', 'Memuat 27 istilah yang wajib diterjemahkan dengan tepat, misalnya batuan penutup menjadi overburden.'],
   ['29', 'Istilah glosarium', 'Pasangan istilah tambang bahasa Indonesia dan Inggris.'],
   ['16', 'Soal laporan PDF', 'Pertanyaan Indonesia untuk rilis kinerja AMMAN 9M 2026 yang asli: 15 halaman, 62 potongan.'],
 ]
-const DESIGN = [
+export const DESIGN = [
   ['1. Klasifikasi', '24 latih, 24 uji', 'TF-IDF, embedding, zero-shot, IndoBERT', 'Akurasi, Macro-F1'],
   ['2. Ringkasan', '12 berita beracuan', 'Kalimat pertama, bert2bert, t5-base', 'ROUGE-1, ROUGE-2, ROUGE-L'],
   ['3. Tanya jawab', '16 soal, 15 halaman PDF', 'Tanpa pencarian, dengan pencarian', 'Jawaban benar, halaman benar, waktu'],
   ['4. Glosarium', '20 kalimat, 27 istilah', 'Tanpa glosarium, dengan glosarium', 'Istilah tepat'],
 ]
-const SETTINGS = [
+export const SETTINGS = [
   ['TF-IDF + Logistic Regression', 'Kata tunggal dan pasangan kata, C = 10'],
   ['Embedding + Logistic Regression', 'MiniLM multilingual, 384 angka, C = 4'],
   ['IndoBERT fine-tuning', '10 epoch, batch 4, learning rate 0,00004, maksimal 256 token, seed 42'],
@@ -40,7 +40,7 @@ const SETTINGS = [
   ['Tanya jawab tanpa pencarian', 'Membaca seluruh dokumen, jendela 384 token yang tumpang tindih 128 token'],
   ['Terjemahan', 'opus-mt-id-en, glosarium 29 istilah, lalu koreksi sesudah terjemahan'],
 ]
-const METRICS = [
+export const METRICS = [
   ['Akurasi', 'berita benar / semua berita', '95,8%', 'Embedding + Logistic Regression: 23 / 24. Satu berita saja bernilai 4,2 poin.'],
   ['Precision', 'benar ditebak X / semua yang ditebak X', '1,00', 'Kategori Produksi: 3 berita ditebak Produksi, ketiganya benar. 3 / 3.'],
   ['Recall', 'benar ditebak X / semua yang memang X', '0,75', 'Kategori Produksi: ada 4 berita, yang tertangkap 3. 3 / 4.'],

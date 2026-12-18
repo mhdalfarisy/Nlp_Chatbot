@@ -6,54 +6,54 @@ import { dot, embed, models } from './engine.js'
 import { MAP_CATEGORIES, MAP_POINTS } from './peta-makna.js'
 import { METHOD_REFS, Refs } from './pustaka.js'
 
-const STEPS = [
+export const STEPS = [
   ['Token', 'Teks dipecah', 'Kalimat dipecah menjadi potongan kata, lalu tiap potongan diganti nomor.'],
   ['Embedding', 'Nomor jadi makna', 'Tiap token diubah menjadi deretan angka yang mewakili maknanya.'],
   ['Transformer', 'Membaca konteks', 'Attention membuat tiap token memperhatikan token lain di kalimat yang sama.'],
   ['Tugas', 'Menghasilkan jawaban', 'Lapisan akhir mengubah angka itu menjadi kategori, jawaban, atau terjemahan.'],
 ]
-const TOKENS = [
+export const TOKENS = [
   ['Produksi emas naik', [['Produk', 11384], ['si', 154], ['emas', 7171], ['naik', 10089]]],
   ['Nisbah pengupasan turun', [['Nis', 9767], ['bah', 5306], ['pengu', 17118], ['pas', 1742], ['an', 58], ['turun', 8494]]],
   ['hilirisasi', [['hili', 11564], ['r', 38], ['isasi', 10745]]],
 ]
-const SIMILAR = [
+export const SIMILAR = [
   ['Gold output increased this year', 0.904, 'Arti sama, bahasa berbeda'],
   ['Hasil tambang emas bertambah', 0.842, 'Arti mirip, kata berbeda'],
   ['Pekerja tertimpa longsor di tambang', 0.137, 'Sama-sama tambang, topik berbeda'],
   ['Harga saham perusahaan turun', -0.123, 'Topik berbeda'],
 ]
-const QKV = [
+export const QKV = [
   ['Query (Q)', 'Apa yang sedang dicari oleh token ini.'],
   ['Key (K)', 'Apa yang ditawarkan oleh token lain.'],
   ['Value (V)', 'Isi informasi yang diambil kalau Query dan Key cocok.'],
 ]
-const SIZES = [
+export const SIZES = [
   ['MiniLM multilingual', 'Encoder', '12', '12', '384', 'Pencarian, klasifikasi, ringkasan'],
   ['XLM-RoBERTa base', 'Encoder', '12', '12', '768', 'Tanya jawab'],
   ['opus-mt (Marian)', 'Encoder dan decoder', '6 + 6', '8', '512', 'Terjemahan'],
 ]
-const CLASSIFIERS = [
+export const CLASSIFIERS = [
   ['TF-IDF + Logistic Regression', 'Menghitung kata dan pasangan kata yang khas di tiap berita. Cepat, tetapi tidak paham sinonim atau bahasa lain.'],
   ['Embedding + Logistic Regression', 'Berita diubah menjadi 384 angka oleh model yang sudah terlatih. Yang dilatih hanya pengklasifikasi kecil di atasnya.'],
   ['IndoBERT fine-tuning', 'Seluruh bobot model ikut dilatih ulang. Cocok kalau datanya banyak, rawan overfitting kalau hanya 24 berita.'],
   ['Zero-shot mDeBERTa', 'Tanpa data latih. Model menilai apakah pernyataan tentang suatu kategori sesuai dengan isi berita.'],
 ]
 // Pertanyaan contoh dijalankan di website: potongan terbaik, kemiripan makna, skor gabungan, jawaban, keyakinan.
-const RETRIEVED = [
+export const RETRIEVED = [
   ['Produksi emas triwulan ketiga turun akibat perbaikan pabrik', 0.619, 0.976, '11 hari', 0.51],
   ['Pabrik pengolahan baru mulai beroperasi, kapasitas naik dua kali lipat', 0.617, 0.681, 'enam minggu', 0.156],
   ['Inspektur tambang temukan pelanggaran prosedur peledakan', 0.553, 0.643, '14 hari', 0.206],
 ]
-const SPAN = [['berlangsung', 0.021, 0.001], ['selama', 0.114, 0.001], ['11', 0.808, 0.006], ['hari', 0.002, 0.884], ['.', 0, 0.051]]
-const RAG = [
+export const SPAN = [['berlangsung', 0.021, 0.001], ['selama', 0.114, 0.001], ['11', 0.808, 0.006], ['hari', 0.002, 0.884], ['.', 0, 0.051]]
+export const RAG = [
   ['Mencari potongan dokumen dulu', 'Ya', 'Ya'],
   ['Cara menjawab', 'Menyalin potongan kalimat asli', 'Menulis kalimat baru'],
   ['Risiko mengarang jawaban', 'Rendah karena hanya menyalin, tetapi bisa salah ambil', 'Ada, jadi perlu diperiksa'],
   ['Menyimpulkan dari beberapa bagian', 'Tidak bisa', 'Bisa'],
   ['Ukuran model', '115 MB, muat di browser', 'Umumnya jauh lebih besar'],
 ]
-const GLOSSARY = [
+export const GLOSSARY = [
   ['NLP', 'Natural Language Processing, cabang AI yang mengolah bahasa manusia.'],
   ['Token', 'Potongan teks terkecil yang dibaca model, bisa satu kata atau sebagian kata.'],
   ['Embedding', 'Deretan angka yang mewakili makna sebuah token, kalimat, atau dokumen.'],
@@ -73,7 +73,7 @@ const GLOSSARY = [
 
 // Peta 2 dimensi: satu panel per kategori, supaya sebarannya terbaca tanpa enam warna yang bertumpuk.
 const px = (x) => 8 + (x + 0.6) / 1.16 * 184, py = (y) => 8 + (0.42 - y) / 0.97 * 144
-const PANELS = MAP_CATEGORIES.map((name, c) => ({ name, dots: MAP_POINTS.map(([k, x, y, title]) => ({ x: px(x), y: py(y), title, on: k === c })).sort((a, b) => a.on - b.on) }))
+export const PANELS = MAP_CATEGORIES.map((name, c) => ({ name, dots: MAP_POINTS.map(([k, x, y, title]) => ({ x: px(x), y: py(y), title, on: k === c })).sort((a, b) => a.on - b.on) }))
 
 export const TheoryView = {
   components: { Hero, Refs },

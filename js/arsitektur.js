@@ -4,14 +4,14 @@ import { computed, ref } from '../vendor/vue.js'
 import { Hero } from './components.js'
 import { TOOLS, route } from './router.js'
 
-const STAGES = [
+export const STAGES = [
   ['Pesan masuk', 'Pertanyaan atau perintah', 'Anda menulis kalimat biasa, misalnya "ringkas berita longsor lalu terjemahkan". Sumbernya bisa 54 berita contoh, teks tempelan, atau laporan PDF.', 'Teks PDF dibaca per halaman dengan pdf.js, lalu dipotong menjadi bagian sekitar 110 kata yang saling tumpang tindih 30 kata. Nomor halamannya ikut disimpan.'],
   ['Router intent', 'Memilih alat', 'Router membaca maksud kalimat dan menentukan alat apa saja yang dijalankan beserta urutannya. Inilah bagian agentic dari sistem.', 'Tingkat pertama mencocokkan kata kunci. Kalau tidak ada yang cocok, tingkat kedua membandingkan makna kalimat dengan contoh perintah memakai embedding.'],
   ['Pencarian', 'Mencari bagian relevan', 'Pertanyaan diubah menjadi 384 angka yang mewakili maknanya, lalu dibandingkan dengan semua potongan dokumen. Tiga potongan terdekat diambil.', 'Skor = kemiripan makna + kecocokan kata. Kata yang jarang muncul, seperti nama perusahaan, bernilai lebih besar. Modelnya multibahasa, jadi pertanyaan Indonesia bisa menemukan teks Inggris.'],
   ['Alat NLP', 'Mengerjakan tugas', 'Tiap alat punya model sendiri: mengambil jawaban, meringkas, menerjemahkan, mengklasifikasi, menandai risiko, atau mengambil angka kunci.', 'Semua model berjalan di browser dengan ONNX Runtime, di jalur terpisah supaya halaman tidak macet. Model baru diunduh saat pertama kali diperlukan.'],
   ['Jawaban', 'Disertai sumber', 'Jawaban ditampilkan bersama kalimat asalnya, judul berita atau nomor halaman, dan tingkat keyakinan. Kalau keyakinannya terlalu rendah, chatbot mengaku tidak menemukan jawaban.', 'Setiap langkah dicatat dengan model dan waktunya. Buka bagian "langkah" di atas jawaban untuk melihatnya.'],
 ]
-const MODELS = [
+export const MODELS = [
   ['Pencarian, klasifikasi, ringkasan', 'paraphrase-multilingual-MiniLM-L12-v2', '36 MB', 'Sama dengan notebook, dikecilkan'],
   ['Tanya jawab', 'xlm-roberta-base-squad2', '115 MB', 'Sama dengan notebook, dikecilkan'],
   ['Terjemahan ID ke EN', 'opus-mt-id-en + glosarium', '103 MB', 'Sama dengan notebook, 8 bit'],

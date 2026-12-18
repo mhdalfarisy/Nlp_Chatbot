@@ -3,13 +3,13 @@
 import { Hero } from './components.js'
 import { DOMAIN_REFS, Refs } from './pustaka.js'
 
-const PRICES = [
+export const PRICES = [
   { when: '26 Jan 2026', usd: 5042, note: 'rekor saat itu' },
   { when: '11 Des 2026', usd: 3726.9, note: 'harga spot' },
 ].map((p) => ({ ...p, text: p.usd.toLocaleString('id-ID') }))
-const CATHODE = [{ when: '2025', ton: 79848 }, { when: '2026', ton: 162662, note: 'target' }].map((p) => ({ ...p, text: p.ton.toLocaleString('id-ID') }))
+export const CATHODE = [{ when: '2025', ton: 79848 }, { when: '2026', ton: 162662, note: 'target' }].map((p) => ({ ...p, text: p.ton.toLocaleString('id-ID') }))
 
-const QUESTIONS = [
+export const QUESTIONS = [
   ['RQ1', 'Klasifikasi', 'Metode apa yang paling cocok untuk mengelompokkan berita tambang berbahasa Indonesia ketika data berlabelnya sangat sedikit?'],
   ['RQ2', 'Ringkasan', 'Seberapa baik model ringkasan berita umum dipakai untuk berita tambang, dibandingkan dengan sekadar mengambil kalimat pertama?'],
   ['RQ3', 'Tanya jawab laporan', 'Apakah mencari bagian yang relevan lebih dulu membuat jawaban dan nomor halamannya lebih tepat pada laporan PDF berbahasa Inggris?'],
@@ -17,7 +17,7 @@ const QUESTIONS = [
   ['RQ5', 'Sistem', 'Bagaimana menggabungkan semua kemampuan itu menjadi satu chatbot yang bisa langsung dipakai?'],
 ]
 // Semua isi kolom hasil diambil dari abstrak jurnalnya: [penulis, terbitan, topik, hasil, kaitan, tautan]
-const PAPERS = [
+export const PAPERS = [
   ['Pothina & Ganguli, 2022', 'Knowledge', 'Laporan kecelakaan tambang', 'Narasi kecelakaan tambang di Amerika Serikat bisa dikelompokkan otomatis dengan NLP. Pengelompokan ini berpengaruh pada strategi keselamatan.', 'Dasar untuk kategori K3 dan radar risiko.', 'https://doi.org/10.3390/knowledge2030021'],
   ['Ricketts dkk., 2023', 'Safety', 'Laporan kejadian keselamatan', 'Tinjauan pustaka: NLP dipakai untuk mengelompokkan dan mencari laporan kejadian. Penulisnya menilai dataset bertema keselamatan masih dibutuhkan.', 'Alasan menyusun korpus uji sendiri.', 'https://doi.org/10.3390/safety9020022'],
   ['Iaroshev dkk., 2024', 'Applied Sciences', 'Laporan keuangan bank', 'Tanya jawab laporan keuangan dengan RAG. Pertanyaan tentang angka mendapat nilai lebih rendah daripada pertanyaan deskriptif.', 'Tugasnya mirip dengan laporan AMMAN, dan soal angka juga sulit di sini.', 'https://doi.org/10.3390/app14209318'],
@@ -27,7 +27,7 @@ const PAPERS = [
   ['Wilie dkk., 2020', 'AACL-IJCNLP', 'Model bahasa Indonesia', 'IndoNLU menyediakan 12 tugas uji dan model IndoBERT.', 'IndoBERT dipakai sebagai pembanding di Eksperimen 1.', 'https://doi.org/10.18653/v1/2020.aacl-main.85'],
 ]
 
-const GOALS = [
+export const GOALS = [
   ['Menyusun korpus uji', 'Menyusun MineBrief-Bench: 48 berita tambang berlabel enam kategori, ringkasan acuan, kalimat uji istilah, dan pertanyaan uji pada laporan asli.'],
   ['Membandingkan klasifikasi', 'Membandingkan empat metode klasifikasi berita saat data berlabelnya sangat sedikit.'],
   ['Membandingkan ringkasan', 'Membandingkan bert2bert, t5-base, dan baseline kalimat pertama dengan skor ROUGE.'],
@@ -35,17 +35,17 @@ const GOALS = [
   ['Menguji glosarium', 'Mengukur pengaruh glosarium istilah tambang terhadap ketepatan terjemahan.'],
   ['Membangun chatbot', 'Menyatukan semuanya dalam satu chatbot yang bisa langsung dipakai untuk berita dan laporan PDF.'],
 ]
-const BENEFITS = [
+export const BENEFITS = [
   ['#4ADE80', 'Bagi perusahaan tambang', 'Berita dan laporan bisa dipantau lebih cepat, terutama isu harga, kebijakan hilirisasi, insiden K3, dan lingkungan.'],
   ['#FFC21A', 'Bagi analis dan investor', 'Laporan berbahasa Inggris bisa ditanya dengan bahasa Indonesia. Jawabannya disertai halaman sumber sehingga mudah diperiksa.'],
   ['#7DB3FF', 'Bagi akademik', 'Korpus uji, kode eksperimen, dan chatbotnya bisa dipakai ulang untuk penelitian NLP di bidang pertambangan.'],
 ]
-const FIGURES = [
+export const FIGURES = [
   ['95,8%', 'Akurasi klasifikasi', '23 dari 24 berita uji benar, dengan empat contoh per kategori.'],
   ['43,8% → 62,5%', 'Jawaban benar', 'Dari 7 menjadi 10 dari 16 soal laporan PDF setelah memakai pencarian, dan sekitar 20 kali lebih cepat.'],
   ['37% → 81,5%', 'Istilah tambang tepat', 'Terjemahan setelah memakai glosarium 29 istilah.'],
 ]
-const SOURCES = [
+export const SOURCES = [
   ['Investortrust (26 Januari 2026). Harga emas tembus US$5.000.', 'https://investortrust.id/international/92430/cetak-rekor-lagi-harga-emas-tembus-us-5000'],
   ['Kontan (12 Desember 2026). Harga emas dunia menguat meski dibayangi prospek kenaikan suku bunga The Fed.', 'https://investasi.kontan.co.id/news/harga-emas-dunia-menguat-meski-dibayangi-prospek-kenaikan-suku-bunga-the-fed'],
   ['AMMAN (24 Juli 2026). AMMAN copper smelter completed.', 'https://www.amman.co.id/press-release/amman-copper-smelter-completed-strengthening-indonesia-s-downstream-minerals-industry-and-value-creation'],

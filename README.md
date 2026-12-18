@@ -29,6 +29,8 @@ Data ujinya kecil (24 berita, 12 ringkasan, 16 soal, dan 27 istilah). Rentang ke
 | Hasil Uji | Empat eksperimen, analisis kesalahan, kesimpulan, dan saran |
 | Arsitektur | Alur satu pesan, percobaan router, dan daftar model |
 
+Tombol **Presentasi** di kepala halaman (atau alamat `#presentasi`) membuka 53 slide layar penuh dengan urutan yang sama (`js/presentasi.js`). Angka di slide diambil dari halaman lain, jadi selalu sama dengan isi website. Tangkapan layar chatbot ada di `img/presentasi`. Kontrol: panah kiri dan kanan, spasi, Page Up dan Page Down (cocok untuk clicker), Home dan End, F untuk layar penuh, Esc untuk keluar.
+
 ## Model di website
 
 Model notebook dikecilkan: kosakata dipangkas ke bahasa Indonesia dan Inggris, lalu bobotnya disimpan dalam 8 bit. Perbandingannya dengan model asli ada di halaman Hasil Uji.
