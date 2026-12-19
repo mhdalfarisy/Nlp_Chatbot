@@ -1,6 +1,6 @@
 # Sentimen Berita PT Amman Mineral Internasional Tbk (AMMN)
 
-UAS Natural Language Processing · Muhammad Al farisy · S-2 Magister Teknik Informatika, Universitas Pamulang
+UAS Natural Language Processing · MUHAMMAD AL FARISY (251012000019) · S-2 Magister Teknik Informatika, Universitas Pamulang
 
 Proyek ini membaca 1.265 judul berita tentang AMMAN (Januari 2023 sampai Desember 2026), memberi tiap judul label sentimen dan aspek, mengadu beberapa metode NLP untuk menebak label itu, lalu mencocokkan hasilnya dengan return saham AMMN di Bursa Efek Indonesia.
 

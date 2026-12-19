@@ -43,6 +43,7 @@ function beranda() {
       <span class="badge"><span class="dot"></span>UAS Natural Language Processing · S-2 Teknik Informatika UNPAM</span>
       <h1>Analisis sentimen berita <span class="grad">AMMAN</span></h1>
       <p class="lead">Klasifikasi sentimen dan aspek untuk ${fmt(r.judul)} judul berita PT Amman Mineral Internasional Tbk (AMMN) dari ${fmt(r.media)} media, terbit ${tgl(r.dari)} sampai ${tgl(r.sampai)}. ${S.eksperimen.sentimen.urutan.length} metode NLP dibandingkan, lalu indeks sentimen yang dihasilkan diuji terhadap return harian saham AMMN di Bursa Efek Indonesia.</p>
+      <p class="muted">Disusun oleh <b>MUHAMMAD AL FARISY</b> (NIM 251012000019)</p>
       <div class="cta"><a class="btn" href="#coba">Uji model →</a><a class="btn btn--line" href="#model">Hasil model</a><a class="btn btn--line" href="#presentasi">Presentasi</a></div>
     </div>
     <div class="card hero-viz">

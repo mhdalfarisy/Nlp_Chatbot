@@ -90,7 +90,7 @@ function buatSlide(S) {
           <p class="s-eyebrow">UAS Natural Language Processing · S-2 Teknik Informatika UNPAM</p>
           <h1 class="s-hero">Analisis sentimen berita <span class="grad">AMMAN</span></h1>
           <p class="s-lead">${fmt(r.judul)} judul berita, ${sen.urutan.length} metode klasifikasi, dan hubungannya dengan saham AMMN</p>
-          <p class="s-small">Muhammad Al farisy · ${bulanTahun(r.sampai)}</p>
+          <p class="s-small">MUHAMMAD AL FARISY (251012000019) · ${bulanTahun(r.sampai)}</p>
         </div>
         <div class="s-harga">${hargaHtml(mingguan)}</div>`,
       catatan: `Selamat pagi. Saya mempresentasikan analisis sentimen dan aspek judul berita PT Amman Mineral Internasional, lalu hubungannya dengan saham AMMN. Garis di bawah adalah harga penutupan mingguan AMMN sejak IPO; titik biru dan merah menandai minggu yang beritanya jelas positif atau negatif.`,
