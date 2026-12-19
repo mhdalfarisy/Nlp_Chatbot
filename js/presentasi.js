@@ -88,7 +88,7 @@ function buatSlide(S) {
       judul: 'Judul',
       html: `<div class="s-cover">
           <p class="s-eyebrow">UAS Natural Language Processing · S-2 Teknik Informatika UNPAM</p>
-          <h1 class="s-hero">Nada berita <span class="grad">AMMAN</span>, dibaca mesin</h1>
+          <h1 class="s-hero">Analisis sentimen berita <span class="grad">AMMAN</span></h1>
           <p class="s-lead">${fmt(r.judul)} judul berita, ${sen.urutan.length} metode klasifikasi, dan hubungannya dengan saham AMMN</p>
           <p class="s-small">Muhammad Al farisy · ${bulanTahun(r.sampai)}</p>
         </div>
@@ -97,7 +97,7 @@ function buatSlide(S) {
     },
     {
       judul: 'Latar belakang',
-      html: `${kepala('Latar belakang', 'Ribuan judul tentang AMMAN, nadanya perlu dibaca otomatis', 'AMMAN, penambang tembaga dan emas terbesar kedua di Indonesia, diberitakan hampir setiap hari sejak melantai di bursa pada Juli 2023.')}
+      html: `${kepala('Latar belakang', 'Lebih dari seribu judul berita AMMAN sejak IPO', 'AMMAN, penambang tembaga dan emas terbesar kedua di Indonesia, diberitakan hampir setiap hari sejak melantai di bursa pada Juli 2023.')}
         <ol class="s-cards s-cards--3">
           <li><b>Metode terbaik</b><span>Kamus sentimen, pembelajaran mesin klasik, model siap pakai, atau transformer yang dilatih ulang?</span></li>
           <li><b>Aspek berita</b><span>Seberapa tepat topik berita (keuangan, smelter, regulasi, lingkungan, K3) dikenali otomatis?</span></li>
@@ -120,7 +120,7 @@ function buatSlide(S) {
     },
     {
       judul: 'Alur penelitian',
-      html: `${kepala('Metodologi', 'Tujuh langkah, semuanya skrip Python yang bisa diulang')}
+      html: `${kepala('Metodologi', 'Tujuh langkah penelitian')}
         <ol class="s-steps">
           <li><b>Kumpulkan</b><span>Google News RSS, 4 kata kunci</span></li>
           <li><b>Bersihkan</b><span>Buang yang tak relevan, gabung judul kembar</span></li>
@@ -135,7 +135,7 @@ function buatSlide(S) {
     },
     {
       judul: 'Metode',
-      html: `${kepala('Metode', `${sen.urutan.length} metode, dari kamus sampai transformer`)}
+      html: `${kepala('Metode', `${sen.urutan.length} metode klasifikasi sentimen`)}
         <table class="s-table"><thead><tr><th>Metode</th><th>Cara kerja</th><th>Dilatih dengan data AMMAN</th></tr></thead>
         <tbody>${Object.keys(CARA).filter((n) => sen.metode[n]).map((n) => `<tr${n === b1 ? ' class="on"' : ''}><td>${esc(namaPendek(n))}</td><td>${CARA[n][0]}</td><td>${CARA[n][1]}</td></tr>`).join('')}</tbody></table>`,
       catatan: `Lima metode dibandingkan dari yang paling sederhana. Kamus InSet menjumlahkan bobot kata. TF-IDF dan embedding diikuti regresi logistik. RoBERTa siap pakai dilatih pada ulasan produk dan tidak dilatih lagi. IndoBERT dilatih ulang dengan judul AMMAN, tiga kali dengan seed berbeda.`,
@@ -149,10 +149,10 @@ function buatSlide(S) {
     },
     {
       judul: 'Kenapa kamus umum gagal',
-      html: `${kepala('Mengapa kamus umum gagal', 'Bahasa pasar modal punya maknanya sendiri')}
+      html: `${kepala('Mengapa kamus umum gagal', 'Istilah pasar modal tidak dikenali kamus umum')}
         <ul class="s-cards s-cards--3 s-cards--plain">
-          <li><b>“Borong saham saat harga turun”</b><span>Kamus membaca “turun” sebagai negatif. Maknanya kabar baik: direksi membeli saham.</span></li>
-          <li><b>“Lepas saham”</b><span>Tidak ada kata negatif, tetapi pemilik menjual. Bagi investor ini kabar buruk.</span></li>
+          <li><b>“Borong saham saat harga turun”</b><span>Kamus memberi nilai negatif pada “turun”, padahal judul ini kabar baik: direksi membeli saham.</span></li>
+          <li><b>“Lepas saham”</b><span>Tidak memuat kata negatif, tetapi pemegang saham utama menjual sahamnya. Ini kabar buruk bagi investor.</span></li>
           <li><b>“ARB”, “didepak MSCI”</b><span>Istilah khusus bursa yang tidak ada di kamus sentimen umum.</span></li>
         </ul>
         ${netralRoberta != null ? `<div class="s-big"><b>${fmt(netralRoberta)} / ${fmt(e.data.uji)}</b><span>judul uji ditebak netral oleh RoBERTa siap pakai yang dilatih pada ulasan produk. Macro-F1-nya ${f3(sen.metode[roberta].macro_f1)}; kamus InSet ${f3(sen.metode['Lexicon InSet']?.macro_f1 ?? NaN)}.</span></div>` : ''}`,
@@ -160,7 +160,7 @@ function buatSlide(S) {
     },
     {
       judul: 'Hasil aspek',
-      html: `${kepala('Eksperimen 2 · Aspek', 'Aspek mudah dikenali, model ringan sudah cukup')}
+      html: `${kepala('Eksperimen 2 · Aspek', 'Hasil klasifikasi aspek')}
         <div class="s-two">
           <div class="s-col">
             <div class="s-big on"><b>${f3(asp.metode[a1].macro_f1)}</b><span>macro-F1 aspek, ${esc(namaPendek(a1))}</span></div>
@@ -172,20 +172,20 @@ function buatSlide(S) {
     },
     {
       judul: 'Sentimen dan saham',
-      html: `${kepala('Eksperimen 3 · Sentimen dan saham', 'Harga menggerakkan berita, bukan sebaliknya')}
+      html: `${kepala('Eksperimen 3 · Sentimen dan saham', 'Sentimen mengikuti harga pada hari yang sama')}
         <div class="s-stats s-stats--3">
           <div><b>${f3(k.label_semua[T].rho)}</b><span>korelasi sentimen semua berita dengan return hari yang sama (${pTxt(k.label_semua[T].p)})</span></div>
           <div><b>${f3(k.label_non_pasar[T].rho)}</b><span>korelasi yang sama setelah judul berita pasar dikeluarkan (${pTxt(k.label_non_pasar[T].p)})</span></div>
           <div class="quiet"><b>${f3(k.label_semua[T1].rho)}</b><span>korelasi dengan return hari berikutnya: sentimen tidak meramal harga</span></div>
         </div>
         <p class="s-note">Judul seperti “Saham AMMN melonjak 7,97%” ditulis karena harga sudah bergerak. Setelah gerak IHSG dikeluarkan (β = ${fmt(mp.beta, 2)}, R² = ${fmt(mp.r2, 2)}), hasilnya sama: ${f3(ka.label_semua[T].rho)} untuk semua berita, ${f3(ka.label_non_pasar[T].rho)} untuk non-pasar. Uji Granger mingguan tidak signifikan ke dua arah (p terkecil ${fmt(grangerMin, 3)}).</p>
-        ${kahar ? `<div class="s-big"><b>${fmt(kahar.r_t, 2)}%</b><span>Satu pengecualian yang terlihat jelas: smelter berhenti karena keadaan kahar (${tglPanjang(kahar.hari)}). Setelah gerak IHSG dikeluarkan, turunnya ${fmt(kahar.ar_t, 2)}%.</span></div>` : ''}
+        ${kahar ? `<div class="s-big"><b>${fmt(kahar.r_t, 2)}%</b><span>Return pada hari penghentian smelter karena keadaan kahar (${tglPanjang(kahar.hari)}). Setelah dikoreksi IHSG: ${fmt(kahar.ar_t, 2)}%.</span></div>` : ''}
         <p class="s-small">Korelasi Spearman, ${fmt(s.hari_bursa)} hari bursa. Bukan rekomendasi investasi.</p>`,
       catatan: `Indeks sentimen harian berkorelasi lemah dengan return hari yang sama. Setelah judul berita pasar dikeluarkan, korelasinya hilang, artinya beritanya melaporkan gerak harga. Semua uji diulang dengan return abnormal terhadap IHSG dan kesimpulannya tidak berubah.${kahar ? ` Satu pengecualian yang terlihat: smelter berhenti karena keadaan kahar, saham turun ${fmt(Math.abs(kahar.r_t), 2)}% di hari itu, atau ${fmt(Math.abs(kahar.ar_t), 2)}% setelah gerak IHSG dikeluarkan.` : ''}`,
     },
     {
       judul: 'Coba langsung',
-      html: `${kepala('Implementasi', 'Coba langsung: model berjalan di browser', 'TF-IDF + Logistic Regression diekspor ke JavaScript, jadi tidak ada teks yang dikirim ke server.')}
+      html: `${kepala('Implementasi', 'Demo model di browser', 'TF-IDF + Logistic Regression diekspor ke JavaScript, jadi tidak ada teks yang dikirim ke server.')}
         <div class="s-demo">
           <div class="s-demo-in">
             <label class="s-small" for="s-teks">Judul berita</label>
@@ -212,11 +212,11 @@ function buatSlide(S) {
         muatModel().then((m) => { model = m; btn.disabled = false; btn.textContent = 'Klasifikasi'; run() })
           .catch(() => { btn.textContent = 'Model gagal dimuat' })
       },
-      catatan: `Ini model yang sama dengan halaman Coba Sendiri. Contohnya, judul tentang direktur yang memborong saham saat harga turun ditebak positif, padahal kamus umum akan membacanya negatif. IndoBERT tidak dipakai di browser karena ukurannya sekitar 500 MB. Silakan ketik judul lain kalau penguji ingin mencoba.`,
+      catatan: `Ini model yang sama dengan halaman Uji Model. Contohnya, judul tentang direktur yang memborong saham saat harga turun ditebak positif, padahal kamus umum akan membacanya negatif. IndoBERT tidak dipakai di browser karena ukurannya sekitar 500 MB. Silakan ketik judul lain kalau penguji ingin mencoba.`,
     },
     {
       judul: 'Kesimpulan',
-      html: `${kepala('Kesimpulan', 'Model harus belajar bahasa domainnya')}
+      html: `${kepala('Kesimpulan', 'Model perlu dilatih dengan data domainnya')}
         <ol class="s-concl">
           <li><div><b>Sentimen.</b> ${esc(namaPendek(b1))} terbaik (${f3(m1.macro_f1)})${mc.p < 0.05 ? `, nyata di atas ${esc(namaPendek(b2))} (${f3(m2.macro_f1)})` : ''}. Kamus umum dan model siap pakai dari domain lain gagal.</div></li>
           <li><div><b>Aspek.</b> ${esc(namaPendek(a1))} (${f3(asp.metode[a1].macro_f1)}) dan ${esc(namaPendek(a2))} (${f3(asp.metode[a2].macro_f1)})${mca.p >= 0.05 ? ' setara, jadi model ringan cukup untuk website' : ''}.</div></li>

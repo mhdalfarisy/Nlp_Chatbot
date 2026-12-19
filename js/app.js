@@ -41,9 +41,9 @@ function beranda() {
   <section class="hero">
     <div>
       <span class="badge"><span class="dot"></span>UAS Natural Language Processing · S-2 Teknik Informatika UNPAM</span>
-      <h1>Nada berita <span class="grad">AMMAN</span>, dibaca mesin</h1>
-      <p class="lead">${fmt(r.judul)} judul berita tentang AMMAN terbit di ${fmt(r.media)} media antara ${tgl(r.dari)} dan ${tgl(r.sampai)}. Semuanya diberi label sentimen dan aspek, lalu beberapa metode NLP diadu untuk menebak label itu sendiri. Pertanyaan penutupnya: apakah nada berita nyambung dengan harga saham AMMN di bursa?</p>
-      <div class="cta"><a class="btn" href="#coba">Coba sendiri →</a><a class="btn btn--line" href="#model">Perbandingan metode</a><a class="btn btn--line" href="#presentasi">Mode presentasi</a></div>
+      <h1>Analisis sentimen berita <span class="grad">AMMAN</span></h1>
+      <p class="lead">Klasifikasi sentimen dan aspek untuk ${fmt(r.judul)} judul berita PT Amman Mineral Internasional Tbk (AMMN) dari ${fmt(r.media)} media, terbit ${tgl(r.dari)} sampai ${tgl(r.sampai)}. ${S.eksperimen.sentimen.urutan.length} metode NLP dibandingkan, lalu indeks sentimen yang dihasilkan diuji terhadap return harian saham AMMN di Bursa Efek Indonesia.</p>
+      <div class="cta"><a class="btn" href="#coba">Uji model →</a><a class="btn btn--line" href="#model">Hasil model</a><a class="btn btn--line" href="#presentasi">Presentasi</a></div>
     </div>
     <div class="card hero-viz">
       <div class="hv-head"><span>AMMN.JK · harga penutupan tiap minggu</span><b>Rp${fmt(akhir)}</b>
@@ -58,31 +58,31 @@ function beranda() {
     <div class="stat">${angka(r.judul, 0)}<span>judul berlabel, dari ${fmt(r.media)} media</span></div>
     <div class="stat">${angka(b.macro_f1, 3)}<span>macro-F1 sentimen, ${esc(b.name)}</span></div>
     <div class="stat">${angka(a.macro_f1, 3)}<span>macro-F1 aspek, ${esc(a.name)}</span></div>
-    <div class="stat">${angka(k.label_non_pasar['return_besok (t+1)'].rho, 2)}<span>korelasi berita non-pasar dengan return besok</span></div>
+    <div class="stat">${angka(k.label_non_pasar['return_besok (t+1)'].rho, 2)}<span>korelasi sentimen non-pasar dengan return t+1</span></div>
   </div>
   <div class="grid2">
     <section class="card">
-      <h2>Kenapa AMMAN</h2>
-      <p>AMMAN menambang tembaga dan emas di Batu Hijau, Sumbawa Barat, dan punya smelter sendiri tidak jauh dari tambangnya. Ukurannya nomor dua di Indonesia. Sejak melantai di bursa pada Juli 2023, namanya nyaris tidak pernah absen dari kanal ekonomi: laba kuartalan, izin ekspor konsentrat, smelter yang berhenti karena keadaan kahar, didepak dari indeks MSCI, sampai komisarisnya jadi tersangka.</p>
-      <p>Pertanyaan yang ingin saya jawab sebetulnya sederhana. Kalau semua judul itu dikumpulkan jadi satu, nadanya condong ke mana, dan topik apa yang paling ramai? Membaca seribu judul satu per satu jelas bukan pilihan, jadi pekerjaan itu diserahkan ke model.</p>
+      <h2>Latar belakang</h2>
+      <p>PT Amman Mineral Internasional Tbk mengoperasikan tambang tembaga dan emas Batu Hijau di Sumbawa Barat, termasuk smelter di lokasi yang sama. Sejak tercatat di BEI pada Juli 2023, perusahaan ini rutin diberitakan media ekonomi: laporan laba kuartalan, izin ekspor konsentrat, penghentian smelter karena keadaan kahar, pengeluaran dari indeks MSCI, dan perkara hukum komisaris.</p>
+      <p>Jumlah judul yang terbit terlalu banyak untuk dibaca manual. Penelitian ini membangun model untuk menentukan sentimen dan aspek setiap judul secara otomatis, lalu memakai hasilnya untuk melihat hubungan pemberitaan dengan pergerakan saham AMMN.</p>
     </section>
     <section class="card">
-      <h2>Tiga pertanyaan</h2>
+      <h2>Rumusan masalah</h2>
       <ol class="questions">
-        <li>Metode mana yang paling jitu menebak sentimen judul berita AMMAN: kamus sentimen, pembelajaran mesin klasik, model siap pakai dari internet, atau transformer yang dilatih ulang?</li>
-        <li>Seberapa jauh aspek berita (keuangan, produksi, smelter, regulasi, lingkungan, K3) bisa dikenali otomatis, dan aspek mana yang paling banyak kabar buruknya?</li>
-        <li>Apakah sentimen berita berhubungan dengan return saham AMMN, atau bahkan bisa meramalnya?</li>
+        <li>Perbandingan kinerja metode klasifikasi sentimen judul berita AMMAN: kamus sentimen, pembelajaran mesin klasik, model siap pakai, dan transformer yang dilatih ulang.</li>
+        <li>Kemampuan model mengenali aspek berita (keuangan, produksi, smelter, regulasi, lingkungan, K3) dan sebaran sentimen pada tiap aspek.</li>
+        <li>Hubungan indeks sentimen berita dengan return saham AMMN, termasuk kemampuannya memprediksi return hari berikutnya.</li>
       </ol>
     </section>
   </div>
   <section class="card">
-    <h2>Tiga temuan</h2>
+    <h2>Ringkasan hasil</h2>
     <ul class="findings">
-      <li><div><b>${esc(b.name)}</b> menang untuk sentimen dengan macro-F1 ${fmt(b.macro_f1, 3)} (rentang 95% ${fmt(b.ci95_macro_f1[0], 3)}–${fmt(b.ci95_macro_f1[1], 3)}). Kamus InSet cuma sampai ${fmt(S.eksperimen.sentimen.metode['Lexicon InSet'].macro_f1, 3)}, sebab kata "naik", "turun", dan "lepas" punya arti lain di berita bursa. <a href="#model">Lihat perbandingannya</a></div></li>
-      <li><div>Aspek jauh lebih mudah ditebak, macro-F1 ${fmt(a.macro_f1, 3)} lewat ${esc(a.name)}${(() => { const t = S.eksperimen.aspek.mcnemar_terbaik_vs_kedua; return t.p >= 0.05 ? `, dan selisihnya dengan ${esc(t.b)} belum terbukti nyata (${pTxt(t.p)}), jadi untuk aspek model ringan sudah cukup` : '' })()}. Separuh pemberitaan jatuh ke <b>Keuangan &amp; Saham</b>, dan dari aspek itu pula kabar negatif paling banyak datang. <a href="#data">Lihat sebarannya</a></div></li>
-      <li><div>Sentimen dan return memang bergerak bareng di <b>hari yang sama</b> (ρ = ${fmt(k.label_semua['return_hari_ini (t)'].rho, 3)}, ${pTxt(k.label_semua['return_hari_ini (t)'].p)}), tapi hubungan itu lenyap begitu judul pasar dibuang (ρ = ${fmt(k.label_non_pasar['return_hari_ini (t)'].rho, 3)}). Arahnya justru kebalikan dari dugaan awal: harga bergerak lebih dulu, beritanya menyusul. Untuk menebak return besok, sentimen tidak membantu, termasuk setelah gerak IHSG dikeluarkan. <a href="#saham">Lihat uji sahamnya</a></div></li>
+      <li><div><b>Sentimen.</b> Macro-F1 tertinggi diperoleh ${esc(b.name)}, ${fmt(b.macro_f1, 3)} (CI 95% ${fmt(b.ci95_macro_f1[0], 3)}–${fmt(b.ci95_macro_f1[1], 3)}). Lexicon InSet hanya ${fmt(S.eksperimen.sentimen.metode['Lexicon InSet'].macro_f1, 3)} karena kata seperti "naik", "turun", dan "lepas" bermakna berbeda dalam berita pasar modal. <a href="#model">Detail hasil model</a></div></li>
+      <li><div><b>Aspek.</b> Macro-F1 tertinggi ${fmt(a.macro_f1, 3)} oleh ${esc(a.name)}${(() => { const t = S.eksperimen.aspek.mcnemar_terbaik_vs_kedua; return t.p >= 0.05 ? `, tidak berbeda signifikan dengan ${esc(t.b)} (${pTxt(t.p)}). Karena itu model TF-IDF yang lebih ringan dipakai di situs ini` : '' })()}. Sekitar separuh judul masuk aspek <b>Keuangan &amp; Saham</b>, yang juga memiliki judul negatif terbanyak. <a href="#data">Sebaran data</a></div></li>
+      <li><div><b>Saham.</b> Indeks sentimen berkorelasi dengan return <b>hari yang sama</b> (ρ = ${fmt(k.label_semua['return_hari_ini (t)'].rho, 3)}, ${pTxt(k.label_semua['return_hari_ini (t)'].p)}). Setelah judul berita pasar dikeluarkan, korelasinya turun menjadi ρ = ${fmt(k.label_non_pasar['return_hari_ini (t)'].rho, 3)}, sehingga korelasi tersebut berasal dari judul yang melaporkan pergerakan harga. Indeks sentimen tidak berkorelasi dengan return hari berikutnya, baik dengan return biasa maupun return abnormal terhadap IHSG. <a href="#saham">Uji saham</a></div></li>
     </ul>
-    ${sudahDiperiksa() ? '' : '<p class="note"><b>Status label:</b> label data uji masih usulan mesin dan sedang saya periksa ulang satu per satu. Angka di situs ini diperbarui begitu pemeriksaan itu selesai.</p>'}
+    ${sudahDiperiksa() ? '' : '<p class="note"><b>Status label:</b> label data uji masih berupa usulan model bahasa besar dan sedang diperiksa manual. Angka di situs ini diperbarui setelah pemeriksaan selesai.</p>'}
   </section>`
 }
 
@@ -148,28 +148,28 @@ function data() {
   const media = Object.entries(r.media_teratas)
   return `
   <span class="eyebrow">Data</span>
-  <h1>Apa saja yang diberitakan</h1>
-  <p class="lead">Judul diambil dari Google News memakai empat kata kunci, dipecah bulan per bulan. Hasil tangkapannya lalu disaring: judul yang ternyata tidak membahas AMMAN, halaman data saham, lowongan kerja, dan hasil turnamen tenis yang ikut terjaring, semuanya dibuang. Judul yang sama dari banyak media digabung jadi satu peristiwa, dan tersisa ${fmt(r.peristiwa)} peristiwa.</p>
+  <h1>Data berita</h1>
+  <p class="lead">Judul diambil dari RSS Google News dengan empat kata kunci, dengan pencarian per bulan. Judul yang tidak membahas AMMAN dibuang, misalnya halaman data saham, lowongan kerja, dan hasil turnamen tenis. Judul dengan isi yang sama dari beberapa media dikelompokkan menjadi satu peristiwa, sehingga tersisa ${fmt(r.peristiwa)} peristiwa.</p>
   <section class="card">
     <h2>Jumlah judul per bulan</h2>
-    <p class="muted">Lonjakannya mulai pertengahan 2026, berbarengan dengan AMMN didepak dari indeks MSCI, perkara hukum komisaris, dan peresmian bandara. Jangan dibaca mentah-mentah: Google News menyimpan berita baru jauh lebih lengkap daripada berita lama, jadi tinggi kolom antartahun tidak benar-benar sebanding.</p>
+    <p class="muted">Jumlah judul naik sejak pertengahan 2026, bersamaan dengan pengeluaran AMMN dari indeks MSCI, perkara hukum komisaris, dan peresmian bandara. Perbandingan antartahun perlu dibaca hati-hati karena arsip Google News untuk berita lama tidak selengkap berita baru.</p>
     <div id="g-bulanan"></div>
   </section>
   <div class="grid2">
     <section class="card">
       <h2>Sentimen tiap aspek</h2>
-      <p class="muted">Penilaiannya dari kacamata perusahaan. Kabar baik, kabar buruk, atau sekadar pemberitahuan.</p>
+      <p class="muted">Sentimen dinilai dari sudut pandang perusahaan: positif untuk kabar baik, negatif untuk kabar buruk, dan netral untuk informasi.</p>
       <div id="g-aspek"></div>
     </section>
     <section class="card">
-      <h2>Media paling rajin memberitakan</h2>
+      <h2>Sepuluh media dengan judul terbanyak</h2>
       <table class="table"><thead><tr><th scope="col">Media</th><th scope="col" class="num">Judul</th></tr></thead>
       <tbody>${media.map(([m, n]) => `<tr><th scope="row">${esc(m)}</th><td class="num">${fmt(n)}</td></tr>`).join('')}</tbody></table>
     </section>
   </div>
   <section class="card">
     <h2>Pelabelan</h2>
-    <p>Tiap judul dapat satu sentimen dan satu aspek, mengikuti <a href="penelitian/pedoman_label.md" target="_blank" rel="noopener">pedoman tertulis</a> supaya keputusannya tidak berubah-ubah di tengah jalan. Label pertama dibuat dengan bantuan model bahasa besar. Khusus data uji, label itu ${sudahDiperiksa() ? 'sudah saya periksa ulang satu per satu' : 'sedang saya periksa ulang satu per satu, dan angka di situs ini menyusul setelahnya'}. Skor model dihitung dari data uji saja, tidak pernah dari data latih.</p>
+    <p>Setiap judul diberi satu label sentimen dan satu label aspek berdasarkan <a href="penelitian/pedoman_label.md" target="_blank" rel="noopener">pedoman pelabelan</a>. Label awal dibuat dengan bantuan model bahasa besar. Label data uji ${sudahDiperiksa() ? 'sudah diperiksa manual satu per satu' : 'sedang diperiksa manual satu per satu; angka di situs ini diperbarui setelah pemeriksaan selesai'}. Semua skor model dihitung pada data uji.</p>
     <table class="table"><thead><tr><th scope="col">Bagian</th><th scope="col" class="num">Judul</th></tr></thead><tbody>
       <tr><th scope="row">Data latih</th><td class="num">${fmt(S.eksperimen.data.latih)}</td></tr>
       <tr><th scope="row">Data uji (dibagi per peristiwa, supaya judul kembar tidak bocor)</th><td class="num">${fmt(S.eksperimen.data.uji)}</td></tr>
@@ -202,17 +202,17 @@ function modelPage() {
   }
   const mc = (task) => {
     const t = e[task].mcnemar_terbaik_vs_kedua
-    return `Uji McNemar untuk dua metode teratas, ${esc(t.a)} lawan ${esc(t.b)}: ${t.hanya_a_benar} judul hanya benar di tangan yang pertama, ${t.hanya_b_benar} hanya benar di tangan yang kedua, ${pTxt(t.p)}.${t.p < 0.05 ? ' Selisihnya nyata.' : ' Selisih sebesar itu belum bisa disebut nyata.'}`
+    return `Uji McNemar dua metode teratas, ${esc(t.a)} dan ${esc(t.b)}: ${t.hanya_a_benar} judul hanya benar pada metode pertama, ${t.hanya_b_benar} judul hanya benar pada metode kedua, ${pTxt(t.p)}.${t.p < 0.05 ? ' Selisihnya signifikan.' : ' Selisihnya tidak signifikan.'}`
   }
   const b = best('sentimen')
   const asp = Object.keys(e.aspek.metode[e.aspek.urutan[0]].f1_per_kelas)
   return `
   <span class="eyebrow">Eksperimen 1 dan 2</span>
-  <h1>Metode mana yang paling jitu?</h1>
-  <p class="lead">${e.sentimen.urutan.length} metode diadu dengan data yang persis sama: ${fmt(e.data.latih)} judul untuk latihan, ${fmt(e.data.uji)} judul untuk ujian. Angka yang dipakai macro-F1, yaitu rata-rata F1 tiap kelas, supaya kelas negatif yang jumlahnya paling sedikit tetap dihitung sama berat.</p>
+  <h1>Perbandingan metode</h1>
+  <p class="lead">${e.sentimen.urutan.length} metode sentimen dilatih dan diuji pada pembagian data yang sama: ${fmt(e.data.latih)} judul latih dan ${fmt(e.data.uji)} judul uji. Metrik utama adalah macro-F1, yaitu rata-rata F1 per kelas, agar kelas negatif yang paling sedikit mendapat bobot yang sama dengan kelas lain.</p>
   <section class="card">
     <h2>Sentimen: macro-F1 dan rentang 95%</h2>
-    <p class="muted">Garis mendatarnya rentang hasil bootstrap 2.000 kali. Kalau dua rentang saling bertumpuk, selisih skornya belum tentu berarti apa-apa.</p>
+    <p class="muted">Garis horizontal menunjukkan rentang kepercayaan 95% dari bootstrap 2.000 kali. Jika rentang dua metode bertumpuk, selisih skornya belum tentu signifikan.</p>
     <div id="g-sentimen"></div>
     <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Metode</th><th scope="col" class="num">Akurasi</th><th scope="col" class="num">Macro-F1</th>${SENT.map((s) => `<th scope="col" class="num">F1 ${s}</th>`).join('')}</tr></thead>
     <tbody>${e.sentimen.urutan.map(row('sentimen')).join('')}</tbody></table></div>
@@ -221,26 +221,26 @@ function modelPage() {
   <div class="grid2">
     <section class="card">
       <h2>Matriks kebingungan: ${esc(b.name)}</h2>
-      <p class="muted">Baris adalah label sebenarnya, kolom tebakan model. Yang paling sering tertukar netral dengan positif, biasanya di judul soal progres smelter dan rencana IPO.</p>
+      <p class="muted">Baris adalah label sebenarnya, kolom adalah prediksi. Kesalahan terbanyak terjadi antara netral dan positif, umumnya pada judul tentang progres smelter dan rencana IPO.</p>
       <div id="g-cm"></div>
     </section>
     <section class="card">
-      <h2>Kenapa kamus sentimen umum keok</h2>
-      <p>Di kamus umum, "turun" dihitung negatif dan "naik" positif. Repotnya, judul seperti "Bos AMMN borong saham saat harga turun" justru kabar baik, sedangkan "lepas saham" oleh pemiliknya kabar buruk walaupun tidak memuat satu pun kata negatif. Model siap pakai kena masalah serupa: ia dilatih dari ulasan produk, lalu disuruh membaca bahasa pasar modal.</p>
-      <p>Model yang dilatih memakai judul AMMAN sendiri hafal kosakata yang dipakai wartawan bursa: <i>ARB</i>, <i>didepak MSCI</i>, <i>top losers</i>, <i>buyback</i>, <i>borong</i>.</p>
+      <h2>Kelemahan kamus sentimen umum</h2>
+      <p>Kamus umum memberi nilai negatif pada kata "turun" dan positif pada "naik". Judul "Bos AMMN borong saham saat harga turun" sebenarnya kabar baik bagi perusahaan, sedangkan "lepas saham" oleh pemegang saham utama adalah kabar buruk meskipun tidak memuat kata negatif. Model siap pakai mengalami masalah yang sama karena data latihnya berupa ulasan produk.</p>
+      <p>Model yang dilatih dengan judul AMMAN mempelajari istilah pasar modal yang sering muncul, seperti <i>ARB</i>, <i>didepak MSCI</i>, <i>top losers</i>, <i>buyback</i>, dan <i>borong</i>.</p>
     </section>
   </div>
   <section class="card">
     <h2>Aspek: tujuh kelas</h2>
-    <p class="muted">Aspek lebih gampang ditebak karena penandanya terang-terangan. Judul soal smelter hampir selalu menyebut kata smelter, judul soal royalti menyebut royalti.</p>
+    <p class="muted">Aspek lebih mudah diklasifikasikan karena penandanya eksplisit. Judul tentang smelter hampir selalu memuat kata smelter, dan judul tentang royalti memuat kata royalti.</p>
     <div id="g-aspek-model"></div>
     <div class="table-wrap"><table class="table table--rapat"><thead><tr><th scope="col">Metode</th><th scope="col" class="num">Akurasi</th><th scope="col" class="num">Macro-F1</th>${asp.map((s) => `<th scope="col" class="num">${esc(s)}</th>`).join('')}</tr></thead>
     <tbody>${e.aspek.urutan.map(row('aspek')).join('')}</tbody></table></div>
-    <p class="finding">${mc('aspek')} Aspek K3 &amp; Insiden cuma kebagian ${S.eksperimen.data.aspek_uji['K3 & Insiden'] ?? 0} judul uji, jadi F1 kelas itu bisa melompat hanya gara-gara satu tebakan.</p>
+    <p class="finding">${mc('aspek')} Kelas K3 &amp; Insiden hanya memiliki ${S.eksperimen.data.aspek_uji['K3 & Insiden'] ?? 0} judul uji, sehingga F1 kelas tersebut berubah besar oleh satu prediksi.</p>
   </section>
   <section class="card">
-    <h2>Judul yang ditebak meleset (${esc(b.name)})</h2>
-    <p class="muted">Lima belas contoh. Sebagian memang judul yang saya sendiri ragu waktu melabelinya, terutama kabar IPO yang kelebihan permintaan: informasi atau kabar baik?</p>
+    <h2>Contoh prediksi salah (${esc(b.name)})</h2>
+    <p class="muted">Lima belas contoh. Sebagian adalah judul yang ambigu saat dilabeli, misalnya berita IPO yang kelebihan permintaan, yang dapat dibaca sebagai informasi maupun kabar baik.</p>
     <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Judul</th><th scope="col">Label</th><th scope="col">Tebakan</th></tr></thead>
     <tbody>${e.sentimen.contoh_salah.slice(0, 15).map((r) => `<tr><td>${esc(r.judul)}</td><td>${chip(r.sentimen)}</td><td>${chip(r.prediksi)}</td></tr>`).join('')}</tbody></table></div>
   </section>`
@@ -273,12 +273,12 @@ function saham() {
   const kahar = s.peristiwa_negatif_terbesar.find((x) => x.judul.includes('Kahar'))
   return `
   <span class="eyebrow">Eksperimen 3</span>
-  <h1>Apakah berita menggerakkan saham AMMN?</h1>
-  <p class="lead">Tiap hari bursa dapat satu angka sentimen: jumlah judul positif dikurangi judul negatif, dibagi seluruh judul hari itu. Berita yang terbit setelah bursa tutup pukul 16.00 WIB dihitung ke hari bursa berikutnya, sebab pasar belum sempat bereaksi. Periodenya ${tgl(s.periode[0])} sampai ${tgl(s.periode[1])}, ${fmt(s.hari_bursa)} hari bursa.</p>
+  <h1>Sentimen berita dan saham AMMN</h1>
+  <p class="lead">Setiap hari bursa diberi indeks sentimen: jumlah judul positif dikurangi jumlah judul negatif, dibagi jumlah judul hari itu. Berita yang terbit setelah penutupan bursa pukul 16.00 WIB dihitung ke hari bursa berikutnya. Periode analisis ${tgl(s.periode[0])} sampai ${tgl(s.periode[1])}, ${fmt(s.hari_bursa)} hari bursa.</p>
   <section class="card">
     <div class="controls"><h2 style="margin:0 auto 0 0">Harga dan sentimen tiap minggu</h2>
       <div class="seg" role="group" aria-label="Berita yang dihitung"><button type="button" data-skor="skor_semua" aria-pressed="true">Semua berita</button><button type="button" data-skor="skor_non_pasar" aria-pressed="false">Hanya non-pasar</button></div></div>
-    <p class="muted">Dua panel, satu sumbu waktu. Yang dimaksud "non-pasar" adalah semua aspek selain Keuangan &amp; Saham, yaitu berita soal produksi, smelter, regulasi, lingkungan, K3, dan manajemen.</p>
+    <p class="muted">Panel atas menunjukkan harga penutupan mingguan, panel bawah indeks sentimen mingguan. Berita non-pasar adalah semua aspek selain Keuangan &amp; Saham: produksi, smelter, regulasi, lingkungan, K3, dan lainnya.</p>
     <ul class="legend"><li><i style="background:var(--pos)"></i>minggu dominan positif</li><li><i style="background:var(--neg)"></i>minggu dominan negatif</li></ul>
     <div id="g-saham"></div>
   </section>
@@ -286,37 +286,37 @@ function saham() {
     <h2>Korelasi Spearman sentimen dengan return</h2>
     <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Indeks sentimen hari t</th>${['Return t−1', 'Return t', 'Return t+1', 'Return t+1 s.d. t+3'].map((h) => `<th scope="col" class="num">${h}</th>`).join('')}</tr></thead>
     <tbody>${grup('Return biasa')}${korRows(s.korelasi_harian)}${grup('Return abnormal (gerak IHSG dikeluarkan)')}${korRows(s.korelasi_harian_abnormal)}</tbody></table></div>
-    <p class="muted">Angka hijau tebal berarti p &lt; 0,05. Hari bursa yang ada beritanya: ${fmt(s.korelasi_harian.label_semua['return_hari_ini (t)'].n)} hari untuk semua berita, ${fmt(s.korelasi_harian.label_non_pasar['return_hari_ini (t)'].n)} hari untuk non-pasar.</p>
-    <p class="finding"><b>Hubungannya cuma muncul di hari yang sama, dan cuma kalau judul pasar ikut dihitung.</b> Itu wajar. Judul semacam "Saham AMMN melonjak 7,97%" baru ditulis setelah harganya naik, jadi yang terukur sebenarnya harga yang tercermin di berita, bukan berita yang menggerakkan harga. Begitu judul pasar dikeluarkan, sentimen berita soal smelter, izin ekspor, atau perkara hukum tidak lagi berhubungan dengan return, baik di hari itu maupun hari-hari sesudahnya. Dikoreksi dengan IHSG pun polanya tidak berubah.</p>
+    <p class="muted">Angka hijau tebal menandakan p &lt; 0,05. Jumlah hari bursa yang memiliki berita: ${fmt(s.korelasi_harian.label_semua['return_hari_ini (t)'].n)} hari untuk semua berita dan ${fmt(s.korelasi_harian.label_non_pasar['return_hari_ini (t)'].n)} hari untuk berita non-pasar.</p>
+    <p class="finding"><b>Korelasi signifikan hanya muncul pada return hari yang sama, dan hanya jika judul berita pasar ikut dihitung.</b> Judul seperti "Saham AMMN melonjak 7,97%" ditulis setelah harga bergerak, sehingga korelasi ini mencerminkan berita yang melaporkan harga. Setelah judul pasar dikeluarkan, sentimen berita tentang smelter, izin ekspor, atau perkara hukum tidak berkorelasi dengan return pada hari yang sama maupun hari-hari berikutnya. Hasil yang sama diperoleh dengan return abnormal.</p>
   </section>
   <section class="card">
-    <h2>Kalau yang bergerak seluruh bursa</h2>
-    <p>Waktu IHSG merah, AMMN ikut merah, mau beritanya sebagus apa pun. Supaya gerak pasar itu tidak terhitung sebagai efek berita, semua uji diulang sekali lagi memakai <b>return abnormal</b>, yaitu sisa return AMMN yang tidak bisa dijelaskan oleh IHSG. Dari ${fmt(mp.hari)} hari bursa: return AMMN = ${fmt(mp.alfa, 3)} + ${fmt(mp.beta, 2)} × return IHSG (R² = ${fmt(mp.r2, 2)}).</p>
-    <p class="muted">Beta ${fmt(mp.beta, 2)} artinya AMMN rata-rata bergerak ${fmt(mp.beta, 1)} kali lebih kencang daripada IHSG, dan IHSG sendiri menjelaskan sekitar ${fmt(mp.r2 * 100, 0)}% naik-turun return hariannya. Sisanya, termasuk kalau memang ada efek berita, tertinggal di return abnormal: return AMMN − (${fmt(mp.alfa, 3)} + ${fmt(mp.beta, 2)} × return IHSG).</p>
+    <h2>Koreksi terhadap IHSG</h2>
+    <p>Sebagian pergerakan AMMN mengikuti pasar secara keseluruhan. Untuk memisahkan pengaruh pasar, semua uji diulang dengan <b>return abnormal</b>, yaitu return AMMN dikurangi return yang diharapkan dari IHSG menurut model pasar. Hasil estimasi dari ${fmt(mp.hari)} hari bursa: return AMMN = ${fmt(mp.alfa, 3)} + ${fmt(mp.beta, 2)} × return IHSG (R² = ${fmt(mp.r2, 2)}).</p>
+    <p class="muted">β = ${fmt(mp.beta, 2)} berarti return AMMN rata-rata ${fmt(mp.beta, 1)} kali return IHSG. IHSG menjelaskan sekitar ${fmt(mp.r2 * 100, 0)}% variasi return harian AMMN; sisanya masuk ke return abnormal, yaitu return AMMN − (${fmt(mp.alfa, 3)} + ${fmt(mp.beta, 2)} × return IHSG).</p>
   </section>
   <div class="grid2">
     <section class="card">
       <h2>Uji Granger mingguan</h2>
-      <p class="muted">Apakah nilai beberapa minggu sebelumnya membantu menebak yang satunya? Isi tabel adalah nilai p, dihitung dari ${s.granger_mingguan.minggu} minggu.</p>
+      <p class="muted">Menguji apakah nilai satu deret pada minggu-minggu sebelumnya membantu memprediksi deret lainnya. Isi tabel adalah nilai p dari ${s.granger_mingguan.minggu} minggu.</p>
       <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Arah</th><th scope="col" class="num">Lag 1</th><th scope="col" class="num">Lag 2</th></tr></thead><tbody>
       ${grup('Return biasa', 3)}${grRows(s.granger_mingguan)}${grup('Return abnormal', 3)}${grRows(s.granger_mingguan_abnormal)}
       </tbody></table></div>
-      <p>Tidak ada satu arah pun yang lolos, baik dengan return biasa maupun return abnormal. Sentimen minggu lalu tidak membantu menebak return minggu ini, dan sebaliknya juga tidak.</p>
+      <p>Tidak ada arah yang signifikan, baik untuk return biasa maupun return abnormal.</p>
     </section>
     <section class="card">
       <h2>Studi peristiwa berita non-pasar</h2>
-      <p class="muted">Hari bursa dengan berita non-pasar yang condongnya jelas, positif (skor ≥ 0,5) atau negatif (≤ −0,5). Rata-rata return dalam persen pada hari berita (t), sehari sesudahnya (t+1), dan tiga hari sesudahnya (t+1–t+3).</p>
+      <p class="muted">Hari bursa dengan berita non-pasar yang jelas positif (indeks ≥ 0,5) atau negatif (≤ −0,5). Isi tabel adalah rata-rata return (%) pada hari berita (t), satu hari sesudahnya (t+1), dan kumulatif tiga hari sesudahnya (t+1–t+3).</p>
       <div class="table-wrap"><table class="table table--rapat"><thead><tr><th scope="col">Hari</th><th scope="col" class="num">Jumlah</th><th scope="col" class="num nowrap">t</th><th scope="col" class="num nowrap">t+1</th><th scope="col" class="num nowrap">t+1–t+3</th></tr></thead><tbody>
         ${grup('Return biasa')}${evRows(['r_t', 'r_t1', 'car_t1_t3'])}${grup('Return abnormal')}${evRows(['ar_t', 'ar_t1', 'car_ar_t1_t3'])}
       </tbody></table></div>
-      <p>Rata-rata return sesudah hari berkabar baik dan hari berkabar buruk tidak berbeda nyata, juga setelah dikoreksi ke IHSG. Pengecualian yang benar-benar terasa cuma satu, yaitu smelter berhenti karena keadaan kahar${kahar ? ` (${bulanTahun(kahar.hari)})` : ''}: return ${fmt(kahar?.r_t ?? NaN, 1)}% di hari itu, atau ${fmt(kahar?.ar_t ?? NaN, 1)}% setelah gerak IHSG dikeluarkan.</p>
+      <p>Rata-rata return setelah hari berita positif dan hari berita negatif tidak berbeda signifikan, baik dengan return biasa maupun return abnormal. Satu kejadian yang menonjol adalah penghentian smelter karena keadaan kahar${kahar ? ` (${bulanTahun(kahar.hari)})` : ''}: return ${fmt(kahar?.r_t ?? NaN, 1)}% pada hari itu, atau ${fmt(kahar?.ar_t ?? NaN, 1)}% setelah dikoreksi IHSG.</p>
     </section>
   </div>
   <section class="card">
     <h2>Hari dengan berita non-pasar negatif terbanyak</h2>
     <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Hari bursa</th><th scope="col">Contoh judul</th><th scope="col" class="num">Judul</th><th scope="col" class="num">Return t</th><th scope="col" class="num">Abnormal t</th><th scope="col" class="num">Abnormal t+1 s.d. t+3</th></tr></thead>
     <tbody>${s.peristiwa_negatif_terbesar.map((r) => `<tr><td>${tgl(r.hari)}</td><td>${esc(r.judul)}</td><td class="num">${r.n}</td><td class="num">${fmt(r.r_t, 2)}</td><td class="num">${fmt(r.ar_t, 2)}</td><td class="num">${fmt(r.car_ar_t1_t3, 2)}</td></tr>`).join('')}</tbody></table></div>
-    <p class="muted">Return abnormal = return AMMN dikurangi bagian yang bisa dijelaskan IHSG. Yang perlu diingat waktu membaca tabel ini: datanya cuma judul, cuma satu saham, dan belum dikoreksi ke harga tembaga maupun emas dunia. Bukan rekomendasi investasi.</p>
+    <p class="muted">Return abnormal = return AMMN dikurangi bagian yang dijelaskan IHSG. Analisis ini hanya memakai judul berita dan satu saham, dan belum memasukkan harga tembaga maupun emas dunia. Bukan rekomendasi investasi.</p>
   </section>`
 }
 
@@ -343,18 +343,18 @@ const CONTOH = [
 
 function coba() {
   return `
-  <span class="eyebrow">Coba sendiri</span>
-  <h1>Uji dengan judul buatan Anda</h1>
-  <p class="lead">Yang berjalan di halaman ini TF-IDF + Logistic Regression, seluruhnya di dalam browser Anda, jadi tidak ada teks yang dikirim ke server mana pun. IndoBERT memang sedikit lebih akurat, tapi ukurannya sekitar 500 MB dan terlalu berat untuk dibuka lewat halaman web. Setelah evaluasi selesai, model ini dilatih ulang memakai semua ${fmt(S.ringkasan.judul)} judul berlabel.</p>
+  <span class="eyebrow">Demo</span>
+  <h1>Uji model</h1>
+  <p class="lead">Halaman ini menjalankan model TF-IDF + Logistic Regression langsung di browser, sehingga teks yang dimasukkan tidak dikirim ke server. IndoBERT sedikit lebih akurat, tetapi ukurannya sekitar 500 MB dan terlalu besar untuk halaman web. Setelah evaluasi selesai, model ini dilatih ulang dengan seluruh ${fmt(S.ringkasan.judul)} judul berlabel.</p>
   <section class="card">
     <label for="teks"><b>Judul berita</b></label>
-    <textarea id="teks" rows="3" placeholder="Tulis atau tempel satu judul berita tentang AMMAN"></textarea>
+    <textarea id="teks" rows="3" placeholder="Satu judul berita tentang AMMAN"></textarea>
     <div class="controls" style="margin-top:10px"><button class="btn" id="klasifikasi" type="button" disabled>Memuat model…</button></div>
-    <p class="examples-label">Atau ambil salah satu contoh</p>
+    <p class="examples-label">Contoh judul</p>
     <div class="examples">${CONTOH.map((c) => `<button type="button">${esc(c)}</button>`).join('')}</div>
     <div id="hasil" aria-live="polite"></div>
   </section>
-  <p class="muted">Model ini cuma pernah melihat judul berita AMMAN 2023 sampai 2026. Begitu diberi nama perusahaan lain atau kalimat yang panjang, tebakannya gampang meleset.</p>`
+  <p class="muted">Model hanya dilatih dengan judul berita AMMAN tahun 2023 sampai 2026. Akurasinya menurun untuk perusahaan lain atau kalimat panjang yang bukan judul berita.</p>`
 }
 
 async function cobaInit() {
@@ -367,7 +367,7 @@ async function cobaInit() {
     const words = s.words.filter((w) => w.w > 0)
     out.innerHTML = `<div class="result">
       <div><span class="eyebrow">Sentimen</span><p class="verdict">${chip(s.label)}</p>${probBars(s.probs, (l) => SENT_WARNA[l])}
-        ${words.length ? `<p class="muted">Kata yang paling menarik tebakan ke "${s.label}":</p><ul class="words">${words.map((w) => `<li>${esc(w.term)}</li>`).join('')}</ul>` : ''}</div>
+        ${words.length ? `<p class="muted">Kata dengan kontribusi terbesar ke kelas "${s.label}":</p><ul class="words">${words.map((w) => `<li>${esc(w.term)}</li>`).join('')}</ul>` : ''}</div>
       <div><span class="eyebrow">Aspek</span><p class="verdict verdict--aspek">${esc(a.label)}</p>${probBars(a.probs.slice(0, 4), () => 'var(--ink-2)')}</div></div>`
   }
   // Pendengar dipasang sebelum model diunduh, supaya tombol contoh tidak mati
@@ -388,7 +388,7 @@ function berita() {
   return `
   <span class="eyebrow">Jelajah berita</span>
   <h1>${fmt(S.berita.length)} judul berlabel</h1>
-  <p class="lead">Seluruh judul yang dipakai di penelitian ini, lengkap dengan label sentimen dan aspeknya. Klik judulnya untuk membuka berita aslinya di media masing-masing.</p>
+  <p class="lead">Seluruh judul yang dipakai dalam penelitian beserta label sentimen dan aspeknya. Setiap judul terhubung ke artikel aslinya.</p>
   <section class="card">
     <div class="controls">
       <label>Cari judul<input type="search" id="q" placeholder="smelter, MSCI, dividen"></label>
@@ -428,17 +428,17 @@ function beritaInit() {
 function metode() {
   return `
   <span class="eyebrow">Metode</span>
-  <h1>Cara kerjanya</h1>
-  <p class="lead">Tujuh langkah, dari mengetik kata kunci di Google News sampai menguji sentimen ke harga saham. Seluruh skripnya ada di folder <code>penelitian/</code> dan bisa dijalankan ulang berurutan.</p>
+  <h1>Metode penelitian</h1>
+  <p class="lead">Penelitian terdiri dari tujuh langkah, dari pengumpulan data sampai uji terhadap harga saham. Setiap langkah berupa skrip Python di folder <code>penelitian/</code> dan dapat dijalankan ulang secara berurutan.</p>
   <section class="card">
     <ol class="steps">
-      <li><b>Mengumpulkan.</b> RSS Google News dengan empat kata kunci: "Amman Mineral", "AMMN saham", "smelter Amman", dan "Amman Batu Hijau". Permintaannya dipecah per bulan dari Januari 2023 sampai Desember 2026, sebab satu permintaan hanya mengembalikan 100 hasil dan berita lama pasti terpotong. Harga harian AMMN.JK dan IHSG (^JKSE) diambil dari Yahoo Finance.</li>
-      <li><b>Membersihkan.</b> Judul baru dipakai kalau menyebut AMMAN, AMMN, AMNT, Batu Hijau, atau Blok Elang. Judul mirip yang terbit dalam rentang tujuh hari dikelompokkan memakai kemiripan TF-IDF karakter di atas 0,6, supaya satu peristiwa tidak terhitung sepuluh kali.</li>
-      <li><b>Melabeli.</b> Satu sentimen dan satu aspek per judul, mengikuti pedoman tertulis. Label awal dibantu model bahasa besar, lalu label data uji ${sudahDiperiksa() ? 'diperiksa manusia satu per satu' : 'diperiksa manusia, dan pemeriksaan itu belum rampung'}.</li>
-      <li><b>Membagi data.</b> Seperempat peristiwa disisihkan jadi data uji. Pembagiannya per peristiwa, bukan per judul, supaya judul kembar tidak nongol di dua sisi sekaligus.</li>
-      <li><b>Melatih model.</b> Lexicon InSet dengan ambang disetel di data latih; TF-IDF kata 1–2 dan karakter 3–5 plus Logistic Regression; embedding paraphrase-multilingual-MiniLM plus Logistic Regression; satu model sentimen Indonesia siap pakai tanpa dilatih ulang; dan IndoBERT-base yang dilatih ulang (4 epoch untuk sentimen, 5 untuk aspek, lr 3e-5, batch 16, panjang 64 token, 3 seed).</li>
-      <li><b>Mengukur.</b> Akurasi, macro-F1, F1 tiap kelas, rentang kepercayaan bootstrap 95%, dan uji McNemar untuk dua metode teratas.</li>
-      <li><b>Menguji ke saham.</b> Indeks sentimen harian dan mingguan, korelasi Spearman dengan return t−1 sampai t+3, uji Granger mingguan dua arah, dan studi peristiwa untuk berita non-pasar. Semuanya diulang sekali lagi memakai return abnormal terhadap IHSG.</li>
+      <li><b>Pengumpulan data.</b> RSS Google News dengan empat kata kunci: "Amman Mineral", "AMMN saham", "smelter Amman", dan "Amman Batu Hijau". Pencarian dipecah per bulan dari Januari 2023 sampai Desember 2026 karena satu pencarian dibatasi 100 hasil. Harga harian AMMN.JK dan IHSG (^JKSE) diambil dari Yahoo Finance.</li>
+      <li><b>Pembersihan.</b> Judul dipakai jika memuat AMMAN, AMMN, AMNT, Batu Hijau, atau Blok Elang. Judul mirip yang terbit dalam rentang tujuh hari dikelompokkan menjadi satu peristiwa jika kemiripan kosinus TF-IDF karakternya ≥ 0,6.</li>
+      <li><b>Pelabelan.</b> Satu label sentimen dan satu label aspek per judul berdasarkan pedoman tertulis. Label awal dibuat dengan bantuan model bahasa besar; label data uji ${sudahDiperiksa() ? 'sudah diperiksa manual satu per satu' : 'sedang diperiksa manual'}.</li>
+      <li><b>Pembagian data.</b> 25% peristiwa dijadikan data uji. Pembagian dilakukan per peristiwa agar judul kembar tidak muncul di data latih dan data uji sekaligus.</li>
+      <li><b>Pelatihan.</b> Lexicon InSet dengan ambang yang ditentukan dari data latih; TF-IDF kata 1–2 dan karakter 3–5 dengan Logistic Regression; embedding paraphrase-multilingual-MiniLM dengan Logistic Regression; model sentimen Indonesia siap pakai tanpa pelatihan ulang; dan IndoBERT-base yang dilatih ulang (4 epoch untuk sentimen, 5 untuk aspek, lr 3e-5, batch 16, panjang 64 token, 3 seed).</li>
+      <li><b>Evaluasi.</b> Akurasi, macro-F1, F1 per kelas, rentang kepercayaan bootstrap 95%, dan uji McNemar untuk dua metode teratas.</li>
+      <li><b>Uji terhadap saham.</b> Indeks sentimen harian dan mingguan, korelasi Spearman dengan return t−1 sampai t+3, uji Granger mingguan dua arah, dan studi peristiwa untuk berita non-pasar. Semua uji diulang dengan return abnormal terhadap IHSG.</li>
     </ol>
   </section>
   <section class="card">
@@ -452,10 +452,10 @@ function metode() {
   <section class="card">
     <h2>Keterbatasan</h2>
     <ul>
-      <li>Yang dibaca cuma judul, bukan isi artikelnya, dan Google News tidak memuat semua berita yang pernah terbit.</li>
-      <li>Data uji ${fmt(S.eksperimen.data.uji)} judul terhitung kecil. Rentang kepercayaannya masih lebar, dan kelas K3 &amp; Insiden nyaris kosong.</li>
-      <li>Label data latih dibuat dengan bantuan mesin dan hanya diperiksa sekilas, jadi bias pelabelan masih mungkin ikut terbawa ke model.</li>
-      <li>Analisis sahamnya sudah dikoreksi ke IHSG, tapi belum ke harga tembaga maupun emas dunia, padahal keduanya jelas berpengaruh ke AMMAN.</li>
+      <li>Hanya judul yang dianalisis, tanpa isi artikel. Google News juga tidak mencakup semua berita yang terbit.</li>
+      <li>Data uji hanya ${fmt(S.eksperimen.data.uji)} judul sehingga rentang kepercayaan masih lebar. Kelas K3 &amp; Insiden hanya memiliki ${S.eksperimen.data.aspek_uji['K3 & Insiden'] ?? 0} judul uji.</li>
+      <li>Label data latih dibuat dengan bantuan model bahasa besar dan tidak diperiksa satu per satu, sehingga bias pelabelan dapat terbawa ke model.</li>
+      <li>Analisis saham sudah dikoreksi terhadap IHSG, tetapi belum terhadap harga tembaga dan emas dunia.</li>
     </ul>
   </section>`
 }
