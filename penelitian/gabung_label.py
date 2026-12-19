@@ -52,8 +52,8 @@ def baca_koreksi():
     """Ambil koreksi dari Excel pemeriksaan: hanya baris yang kolom sentimen_benar atau aspek_benar-nya diisi."""
     x = pd.read_excel(EXCEL, sheet_name='Periksa')
     x = x[x['sentimen_benar'].notna() | x['aspek_benar'].notna()]
-    k = pd.DataFrame({'id': x['id'].astype(int), 'sentimen': x['sentimen_benar'].fillna(x['sentimen']).str.strip(),
-                      'aspek': x['aspek_benar'].fillna(x['aspek']).str.strip(), 'catatan': x['catatan'].fillna('')})
+    k = pd.DataFrame({'id': x['id'].astype(int), 'sentimen': x['sentimen_benar'].fillna(x['sentimen']).astype(str).str.strip(),
+                      'aspek': x['aspek_benar'].fillna(x['aspek']).astype(str).str.strip(), 'catatan': x['catatan'].fillna('').astype(str)})
     bad = k[~k['sentimen'].isin(SENTIMEN.values()) | ~k['aspek'].isin(ASPEK.values())]
     assert bad.empty, f'label tidak dikenal di Excel:\n{bad}'
     return k
