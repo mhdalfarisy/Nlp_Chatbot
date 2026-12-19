@@ -1,7 +1,7 @@
 """Ambil harga penutupan harian saham AMMN.JK dan IHSG (^JKSE) dari Yahoo Finance.
 
-Hasilnya: data/saham_ammn.csv dan data/ihsg.csv (tanggal, close, volume, return harian dalam persen).
-IHSG dipakai untuk menghitung return abnormal AMMN (return di luar gerak pasar).
+Keluaran: data/saham_ammn.csv dan data/ihsg.csv (tanggal, close, volume, return harian dalam persen).
+IHSG dipakai sebagai faktor pasar untuk menghitung return abnormal AMMN (model pasar).
 
     python penelitian/kumpul_saham.py
 """

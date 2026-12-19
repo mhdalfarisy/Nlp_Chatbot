@@ -1,15 +1,15 @@
-"""Gabungkan label awal (penelitian/label_awal/*.txt) dengan data berita, lalu bagi data latih dan uji.
+"""Gabungkan label awal (penelitian/label_awal/*.txt) dengan data berita, lalu lakukan pembagian data latih dan uji.
 
-Format label: "<id> <sentimen> <aspek>", sentimen + / 0 / - / x (buang), aspek satu huruf.
-Pembagian berdasarkan `kelompok` (peristiwa yang sama), 25% kelompok menjadi data uji,
-dengan proporsi sentimen dijaga mendekati data keseluruhan.
+Format label: "<id> <sentimen> <aspek>"; sentimen + / 0 / - / x (buang), aspek berupa satu huruf.
+Group split per `kelompok` (peristiwa): sekitar 25% judul menjadi data uji, dengan stratifikasi
+berdasarkan sentimen mayoritas kelompok.
 
 Keluaran:
-  data/berita_label.csv           semua judul berlabel, kolom `bagian` = latih / uji
-  data/periksa_data_uji.xlsx      data uji untuk diperiksa manusia
+  data/berita_label.csv           seluruh judul berlabel, kolom `bagian` = latih / uji
+  data/periksa_data_uji.xlsx      lembar validasi manual label data uji
 
     python penelitian/gabung_label.py                   # label awal
-    python penelitian/gabung_label.py --uji-diperiksa   # setelah Excel data uji selesai diperiksa
+    python penelitian/gabung_label.py --uji-diperiksa   # setelah validasi manual data uji selesai
 """
 import argparse
 from pathlib import Path
@@ -28,12 +28,12 @@ SEED = 42
 
 
 PEMBAGIAN = ROOT / 'data' / 'pembagian.csv'          # kelompok -> latih/uji, dikunci sejak pertama dibuat
-KOREKSI = ROOT / 'penelitian' / 'label_koreksi.csv'   # koreksi manusia dari Excel, disimpan supaya bisa diulang
+KOREKSI = ROOT / 'penelitian' / 'label_koreksi.csv'   # koreksi hasil validasi manual, disimpan agar dapat direproduksi
 EXCEL = ROOT / 'data' / 'periksa_data_uji.xlsx'
 
 
 def bagi(d):
-    """Pilih kelompok untuk data uji: acak, lalu ambil sampai 25% judul, per sentimen mayoritas kelompok."""
+    """Pilih kelompok data uji secara acak (seed tetap) hingga sekitar 25% judul, per strata sentimen mayoritas kelompok."""
     rng = np.random.default_rng(SEED)
     groups = d.groupby('kelompok').agg(n=('id', 'size'), s=('sentimen', lambda x: x.mode()[0])).reset_index()
     uji = set()
@@ -49,7 +49,7 @@ def bagi(d):
 
 
 def baca_koreksi():
-    """Ambil koreksi dari Excel pemeriksaan: hanya baris yang kolom sentimen_benar atau aspek_benar-nya diisi."""
+    """Ambil koreksi dari lembar validasi: hanya baris dengan kolom sentimen_benar atau aspek_benar yang terisi."""
     x = pd.read_excel(EXCEL, sheet_name='Periksa')
     x = x[x['sentimen_benar'].notna() | x['aspek_benar'].notna()]
     k = pd.DataFrame({'id': x['id'].astype(int), 'sentimen': x['sentimen_benar'].fillna(x['sentimen']).astype(str).str.strip(),

@@ -1,7 +1,7 @@
 """Kumpulkan judul berita tentang PT Amman Mineral dari Google News RSS, per bulan.
 
-Google News hanya mengembalikan sekitar 100 hasil per pencarian, jadi pencarian dipecah per bulan
-dengan operator after: dan before:. Hasilnya: data/berita_mentah.csv
+Google News RSS membatasi sekitar 100 hasil per kueri, sehingga pencarian dipecah per bulan
+dengan operator after: dan before:. Keluaran: data/berita_mentah.csv
 
     python penelitian/kumpul_berita.py
 """

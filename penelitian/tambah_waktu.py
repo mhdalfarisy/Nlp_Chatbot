@@ -1,7 +1,7 @@
 """Tambahkan jam terbit (WIB) ke data berita, dicocokkan lewat URL, tanpa mengubah id dan label.
 
-Google News memberi pubDate dalam GMT. Jam terbit dipakai untuk menentukan hari bursa yang terkena berita:
-berita setelah bursa tutup (16.00 WIB) dihitung ke hari bursa berikutnya.
+Google News memberi pubDate dalam GMT. Jam terbit dipakai untuk memetakan judul ke hari bursa:
+judul yang terbit setelah bursa tutup (16.00 WIB) dipetakan ke hari bursa berikutnya.
 
 Keluaran: kolom `waktu_wib` di data/berita.csv dan data/berita_label.csv
 

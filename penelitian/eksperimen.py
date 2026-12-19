@@ -1,16 +1,18 @@
-"""Eksperimen sentimen dan aspek judul berita AMMAN.
+"""Eksperimen klasifikasi sentimen dan aspek judul berita AMMAN.
 
-Eksperimen 1  Sentimen (positif / netral / negatif), lima metode:
-              lexicon InSet, TF-IDF + LogReg, model sentimen umum siap pakai (tanpa latih ulang),
-              embedding multilingual + LogReg, IndoBERT fine-tune (3 seed).
-Eksperimen 2  Aspek (7 kelas): TF-IDF + LogReg, embedding + LogReg, IndoBERT fine-tune.
-Tambahan     Prediksi validasi silang 5 lipatan (dikelompokkan per peristiwa) untuk seluruh judul,
-              dipakai analisis saham, dan bobot model website.
+Eksperimen 1  Sentimen (positif / netral / negatif), lima metode: lexicon InSet,
+              TF-IDF + Logistic Regression, model sentimen pra-latih tanpa fine-tuning,
+              sentence embedding multilingual + Logistic Regression, dan fine-tuning IndoBERT (3 seed).
+Eksperimen 2  Aspek (7 kelas): TF-IDF + Logistic Regression, sentence embedding + Logistic Regression,
+              dan fine-tuning IndoBERT.
+Tambahan      Prediksi out-of-fold dari validasi silang 5-fold berbasis grup (peristiwa) untuk seluruh
+              judul, dipakai pada analisis saham.
 
-Hasil: hasil/hasil_eksperimen.json, hasil/prediksi_cv.csv, hasil/cache/*
+Keluaran: hasil/hasil_eksperimen.json, hasil/prediksi_cv.csv, hasil/cache/*
 
-    python penelitian/eksperimen.py            # semua
-    python penelitian/eksperimen.py --cepat    # tanpa IndoBERT (untuk mencoba)
+    python penelitian/eksperimen.py            # semua metode
+    python penelitian/eksperimen.py --cepat    # tanpa IndoBERT
+    python penelitian/eksperimen.py --lokal    # hanya model yang sudah tersedia di cache lokal
 """
 import argparse
 import json
@@ -40,23 +42,23 @@ SIAP_PAKAI = {
     'RoBERTa sentimen Indonesia (w11wo)': 'w11wo/indonesian-roberta-base-sentiment-classifier',
     'IndoBERT sentimen (mdhugol)': 'mdhugol/indonesia-bert-sentiment-classification',
 }
-# Label model mdhugol tidak bernama; urutannya menurut kartu modelnya.
+# Label model mdhugol tidak bernama; urutan kelas mengikuti kartu model.
 LABEL_MDHUGOL = {'LABEL_0': 'positif', 'LABEL_1': 'netral', 'LABEL_2': 'negatif'}
 LABEL_UMUM = {'positive': 'positif', 'neutral': 'netral', 'negative': 'negatif'}
 SEEDS = [13, 42, 2026]
 
 
-LOKAL = False  # --lokal: hanya pakai model yang sudah ada di cache HuggingFace (jaringan lambat)
+LOKAL = False  # --lokal: hanya model yang sudah tersedia di cache Hugging Face (koneksi lambat)
 
 
 def sumber(repo):
-    """Folder model_lokal/<nama> kalau model sudah diunduh manual (lihat model_lokal/unduh.sh), selain itu nama repo."""
+    """Path model_lokal/<nama> jika model sudah diunduh manual (lihat model_lokal/unduh.sh); selain itu nama repositori Hugging Face."""
     p = ROOT / 'model_lokal' / repo.split('/')[-1]
-    return str(p) if (p / 'SELESAI').exists() else repo  # penanda dibuat setelah unduhan lengkap diperiksa
+    return str(p) if (p / 'SELESAI').exists() else repo  # penanda dibuat setelah kelengkapan unduhan diverifikasi
 
 
 def tersedia(repo):
-    """Di Colab semua model boleh diunduh. Dengan --lokal, model yang belum lengkap di cache dilewati."""
+    """Di Colab semua model dapat diunduh. Dengan --lokal, model yang belum lengkap di cache dilewati."""
     if not LOKAL or sumber(repo) != repo:
         return True
     from huggingface_hub import snapshot_download
@@ -73,7 +75,7 @@ def teks(df):
 
 # ---------------------------------------------------------------- metode
 class Lexicon:
-    """Jumlah bobot kata InSet. Ambang netral dipilih dari data latih (macro-F1 terbaik)."""
+    """Skor = jumlah bobot polaritas kata (InSet). Ambang kelas netral dioptimasi pada data latih (macro-F1 tertinggi)."""
 
     def __init__(self):
         w = pd.concat([pd.read_csv(ROOT / 'data' / 'inset' / f, sep='\t') for f in ['positive.tsv', 'negative.tsv']])
@@ -117,7 +119,7 @@ _embedder = None
 
 
 def embed(texts):
-    """Vektor kalimat 384 dimensi (mean pooling, dinormalkan), disimpan di cache."""
+    """Sentence embedding 384 dimensi (mean pooling, normalisasi L2), disimpan di cache."""
     global _embedder
     CACHE.mkdir(parents=True, exist_ok=True)
     f = CACHE / 'embed.npz'
@@ -160,7 +162,7 @@ def siap_pakai(name, X):
 
 
 def indobert(Xtr, ytr, Xte, labels, seed, tugas, epochs=4, lr=3e-5, batch=16, max_len=64):
-    """Fine-tune IndoBERT dengan pengaturan tetap (tanpa data validasi terpisah, karena datanya kecil)."""
+    """Fine-tuning IndoBERT dengan hiperparameter tetap (tanpa data validasi terpisah karena ukuran data kecil)."""
     import torch
     from torch.utils.data import DataLoader, TensorDataset
     from transformers import AutoModelForSequenceClassification, AutoTokenizer, get_linear_schedule_with_warmup
@@ -277,7 +279,7 @@ def main():
             p = indobert(Xtr, tr['sentimen'].tolist(), Xte, SENT, s, 'sentimen')
             runs.append((nilai(te['sentimen'], p, SENT, time.time() - t), p))
         f1s = [r[0]['macro_f1'] for r in runs]
-        best = int(np.argsort(f1s)[len(f1s) // 2])  # seed median sebagai wakil
+        best = int(np.argsort(f1s)[len(f1s) // 2])  # seed dengan macro-F1 median sebagai representasi
         e1['IndoBERT fine-tune'] = {**runs[best][0], 'macro_f1_per_seed': f1s, 'macro_f1_rata2': round(float(np.mean(f1s)), 3),
                                     'macro_f1_sd': round(float(np.std(f1s)), 3)}
         pred['IndoBERT fine-tune'] = runs[best][1]
@@ -313,7 +315,7 @@ def main():
     hasil['aspek'] = {'metode': e2, 'urutan': urut2,
                       'mcnemar_terbaik_vs_kedua': {'a': urut2[0], 'b': urut2[1], **uji_mcnemar(te['aspek'], pa[urut2[0]], pa[urut2[1]])}}
 
-    # Prediksi validasi silang untuk semua judul, dengan model website (TF-IDF + LogReg: ringan dan bisa jalan di browser)
+    # Prediksi out-of-fold untuk seluruh judul dengan TF-IDF + Logistic Regression (model yang juga dipakai untuk inferensi di browser)
     print('Validasi silang 5 lipatan')
     cv = d[['id', 'tanggal', 'judul', 'sentimen', 'aspek', 'bagian']].copy()
     cv['pred_sentimen'], cv['pred_aspek'] = '', ''

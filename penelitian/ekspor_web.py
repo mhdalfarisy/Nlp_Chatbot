@@ -1,8 +1,9 @@
 """Siapkan data dan model untuk website (folder aset/).
 
-aset/model.json  TF-IDF (kata 1-2 dan karakter 3-5) + Logistic Regression untuk sentimen dan aspek,
-                 dilatih ulang pada SEMUA judul berlabel setelah evaluasi selesai. Dijalankan di browser oleh js/model.js.
-aset/situs.json  judul berlabel, ringkasan per bulan dan per aspek, indeks mingguan, dan hasil eksperimen.
+aset/model.json  TF-IDF (n-gram kata 1-2 dan karakter 3-5) + Logistic Regression untuk sentimen dan aspek,
+                 dilatih ulang pada seluruh judul berlabel setelah evaluasi selesai; inferensi di browser oleh js/model.js.
+aset/situs.json  judul berlabel, ringkasan bulanan dan per aspek, indeks mingguan, hasil eksperimen,
+                 dan jumlah data per tahap pipeline.
 
     python penelitian/ekspor_web.py
 """
@@ -39,7 +40,7 @@ def model_json(d):
         clf = p.steps[1][1]
         out['tugas'][name] = {'kelas': clf.classes_.tolist(), 'bias': [round(float(x), 5) for x in clf.intercept_],
                               'bobot': [[round(float(x), 4) for x in row] for row in clf.coef_]}
-    # Contoh untuk memeriksa bahwa versi browser memberi hasil yang sama
+    # Sampel untuk memverifikasi bahwa inferensi versi browser identik dengan versi Python
     sample = d.sample(40, random_state=1)['judul'].tolist()
     out['uji'] = [{'judul': t, 'sentimen': s, 'aspek': a, 'p_sentimen': [round(float(x), 4) for x in pp]}
                   for t, s, a, pp in zip(sample, ps.predict(sample), pa.predict(sample), ps.predict_proba(sample))]

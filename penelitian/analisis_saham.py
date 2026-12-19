@@ -1,22 +1,21 @@
-"""Eksperimen 3: apakah sentimen berita berhubungan dengan return saham AMMN?
+"""Eksperimen 3: hubungan indeks sentimen berita dengan return saham AMMN.
 
-Indeks sentimen harian = (jumlah positif - jumlah negatif) / jumlah judul pada hari bursa itu.
-Berita di hari libur bursa dihitung ke hari bursa berikutnya.
+Indeks sentimen harian = (jumlah judul positif - jumlah judul negatif) / jumlah judul pada hari bursa t.
+Judul yang terbit pada hari libur bursa dipetakan ke hari bursa berikutnya.
 
-Masalah utama yang diuji: banyak judul aspek "Keuangan & Saham" hanya MELAPORKAN gerak harga
-("Saham AMMN melonjak 5%"). Korelasi hari yang sama dengan judul seperti ini adalah sebab-akibat terbalik
-(harga yang membuat berita), bukan berita yang menggerakkan harga. Karena itu indeks dihitung dua kali:
-semua berita, dan hanya berita non-pasar (semua aspek selain Keuangan & Saham).
+Sebagian besar judul aspek Keuangan & Saham melaporkan pergerakan harga yang sudah terjadi
+(contoh: "Saham AMMN melonjak 5%"), sehingga korelasi pada hari yang sama berpotensi mencerminkan
+kausalitas terbalik. Indeks dihitung untuk dua himpunan: seluruh judul dan judul non-pasar
+(semua aspek selain Keuangan & Saham).
 
-Return abnormal: gerak IHSG ikut menggerakkan AMMN, jadi semua uji diulang dengan return abnormal
-dari model pasar, AR_t = R_t - (alfa + beta x R_IHSG,t), dengan alfa dan beta dari regresi OLS
-return harian AMMN atas return IHSG sepanjang periode.
+Uji robustness memakai return abnormal dari model pasar, AR_t = R_t - (alfa + beta * R_IHSG,t),
+dengan alfa dan beta hasil regresi OLS return harian AMMN terhadap return IHSG selama periode pengamatan.
 
-Uji: korelasi Spearman indeks hari t dengan return t-1, t, t+1 (dan rata-rata t+1..t+3),
-uji Granger mingguan dua arah, dan studi peristiwa sederhana (rata-rata return setelah hari berita
-non-pasar yang dominan positif vs negatif).
+Uji statistik: korelasi Spearman indeks hari t dengan return t-1, t, t+1, dan rata-rata t+1..t+3;
+uji kausalitas Granger mingguan dua arah; event study pada hari dengan berita non-pasar yang dominan
+positif atau negatif (uji-t Welch).
 
-Hasil: hasil/hasil_saham.json, hasil/indeks_harian.csv
+Keluaran: hasil/hasil_saham.json, hasil/indeks_harian.csv
 
     python penelitian/analisis_saham.py
 """
@@ -39,10 +38,10 @@ TUTUP = 16  # bursa Jakarta tutup pukul 16.00 WIB
 
 
 def ke_hari_bursa(berita, hari_bursa):
-    """Hari bursa pertama yang bisa bereaksi terhadap berita.
+    """Hari bursa pertama yang dapat merespons berita.
 
-    Dengan jam terbit: berita sebelum 16.00 WIB masuk hari itu (kalau hari bursa), setelahnya ke hari bursa berikutnya.
-    Tanpa jam terbit: pakai tanggalnya. Berita sebelum saham tercatat (IPO) dibuang.
+    Dengan jam terbit: judul sebelum 16.00 WIB dipetakan ke hari itu (jika hari bursa), selebihnya ke hari bursa berikutnya.
+    Tanpa jam terbit: dipetakan berdasarkan tanggal. Judul sebelum tanggal pencatatan saham (IPO) dikeluarkan.
     """
     tgl = pd.to_datetime(berita['tanggal'])
     if 'waktu_wib' in berita:
@@ -111,12 +110,12 @@ def main():
             hasil.setdefault('korelasi_harian', {})[key] = korelasi(harian, f'skor_{key}')
             hasil.setdefault('korelasi_harian_abnormal', {})[key] = korelasi(harian, f'skor_{key}', 'ar_pct')
 
-    # Seberapa mirip indeks dari model dengan indeks dari label
+    # Kesesuaian indeks dari prediksi model dengan indeks dari label
     for c in ['semua', 'non_pasar']:
         x = harian[[f'skor_label_{c}', f'skor_model_{c}']].dropna()
         hasil.setdefault('model_vs_label', {})[c] = {'pearson': round(float(x.corr().iloc[0, 1]), 3), 'hari': int(len(x))}
 
-    # Mingguan: return mingguan vs skor rata-rata mingguan, Granger dua arah
+    # Agregasi mingguan: return mingguan terhadap skor rata-rata mingguan, uji Granger dua arah
     w = harian.resample('W-FRI').agg({'return_pct': lambda r: (np.prod(1 + r.dropna() / 100) - 1) * 100,
                                       'ar_pct': 'sum', 'skor_label_semua': 'mean', 'skor_label_non_pasar': 'mean'})
     w = w.fillna({'skor_label_semua': 0, 'skor_label_non_pasar': 0})
@@ -135,7 +134,7 @@ def main():
         'minggu': int(len(w)),
     }
 
-    # Studi peristiwa: hari dengan berita non-pasar yang jelas positif atau negatif
+    # Event study: hari bursa dengan berita non-pasar yang dominan positif atau negatif
     ev = harian.copy()
     ev['r_t'] = ev['return_pct']
     ev['r_t1'] = ev['return_pct'].shift(-1)
@@ -155,7 +154,7 @@ def main():
     stud['rata2_return_semua_hari'] = round(float(ev['return_pct'].mean()), 3)
     hasil['studi_peristiwa_non_pasar'] = stud
 
-    # Peristiwa negatif non-pasar terbesar, untuk diceritakan di laporan
+    # Hari dengan berita negatif non-pasar terbesar, untuk pembahasan di laporan
     neg_days = berita.assign(hari=ke_hari_bursa(berita, hari_bursa))
     neg_days = neg_days[(neg_days['sentimen'] == 'negatif') & (neg_days['aspek'] != 'Keuangan & Saham')]
     top = neg_days.groupby('hari').agg(judul=('judul', 'first'), n=('judul', 'size')).sort_values('n', ascending=False).head(10)

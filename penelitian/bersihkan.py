@@ -1,9 +1,10 @@
-"""Bersihkan judul mentah: buang yang tidak membahas AMMAN, rapikan judul, tandai berita kembar.
+"""Pra-pemrosesan judul: penyaringan relevansi, normalisasi, dan pengelompokan near-duplicate.
 
 Masukan: data/berita_mentah.csv    Keluaran: data/berita.csv
 
-Berita kembar (satu peristiwa ditulis beberapa media dengan judul mirip) diberi nomor `kelompok` yang sama.
-Kelompok ini dipakai saat membagi data latih dan uji, supaya judul kembar tidak bocor ke dua sisi.
+Judul near-duplicate (satu peristiwa yang diberitakan beberapa media) diberi nomor `kelompok` yang sama.
+Nomor kelompok dipakai pada group split agar judul dari satu peristiwa tidak masuk ke data latih
+dan data uji sekaligus (mencegah data leakage).
 
     python penelitian/bersihkan.py
 """
@@ -16,13 +17,13 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# Judul harus menyebut perusahaan, kodenya, anak usahanya, atau tambang dan proyeknya.
+# Judul relevan jika menyebut nama perusahaan, kode saham, anak usaha, atau tambang dan proyeknya.
 RELEVAN = re.compile(r'\bamman\b|\bammn\b|\bamnt\b|batu hijau|blok elang|\belang\b.*(tambang|tembaga|proyek)|smelter.*sumbawa|sumbawa barat.*smelter', re.I)
-KEMBAR = 0.6  # kemiripan TF-IDF karakter untuk dianggap peristiwa yang sama (dicek manual pada contoh)
+KEMBAR = 0.6  # ambang kemiripan kosinus TF-IDF karakter untuk satu peristiwa (divalidasi manual pada sampel)
 
 
 def rapikan(judul):
-    judul = re.sub(r'\s+-\s+[\w.]+\.(com|id|co\.id)\s*$', '', judul)  # sisa nama media, mis. "- kumparan.com"
+    judul = re.sub(r'\s+-\s+[\w.]+\.(com|id|co\.id)\s*$', '', judul)  # sufiks nama media, mis. "- kumparan.com"
     return re.sub(r'\s+', ' ', judul).strip()
 
 
@@ -32,7 +33,7 @@ def main():
     d = d[d['judul'].str.contains(RELEVAN) & (d['judul'].str.split().str.len() >= 4)]
     d = d.drop_duplicates('judul').sort_values('tanggal').reset_index(drop=True)
 
-    # Kelompokkan judul kembar dalam jendela 7 hari.
+    # Pengelompokan near-duplicate dalam jendela 7 hari (union-find).
     vec = TfidfVectorizer(analyzer='char_wb', ngram_range=(3, 5), sublinear_tf=True).fit_transform(d['judul'].str.lower())
     sim = cosine_similarity(vec)
     tanggal = pd.to_datetime(d['tanggal']).values
