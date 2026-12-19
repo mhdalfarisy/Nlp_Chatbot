@@ -159,7 +159,7 @@ export function dotInterval(host, rows, { min = 0, max = 1, highlight }) {
   })
 }
 
-/** Matriks kebingungan: satu warna (biru tema), makin pekat makin banyak; diagonal = tebakan benar. */
+/** Matriks kebingungan: satu warna (biru tema), makin pekat makin banyak; diagonal = prediksi benar. */
 export function heatmap(host, matrix, labels) {
   const n = labels.length
   const lebar = Math.max(320, host.clientWidth || 400)
@@ -169,7 +169,7 @@ export function heatmap(host, matrix, labels) {
   const x0 = Math.max(kiri, Math.round((width - n * cell) / 2 + kiri / 3))
   const g = el('g', {}, svg)
   const max = Math.max(...matrix.flat())
-  el('text', { x: x0 + (n * cell) / 2, y: 12, class: 'axis-title', 'text-anchor': 'middle' }, g).textContent = 'TEBAKAN MODEL →'
+  el('text', { x: x0 + (n * cell) / 2, y: 12, class: 'axis-title', 'text-anchor': 'middle' }, g).textContent = 'PREDIKSI MODEL →'
   el('text', { x: 0, y: 0, class: 'axis-title', 'text-anchor': 'middle', transform: `translate(${Math.max(14, x0 - 76)},${atas + (n * cell) / 2}) rotate(-90)` }, g).textContent = 'LABEL SEBENARNYA →'
   labels.forEach((l, j) => { el('text', { x: x0 + j * cell + cell / 2, y: atas - 10, class: 'tick', 'text-anchor': 'middle' }, g).textContent = l })
   matrix.forEach((row, i) => {

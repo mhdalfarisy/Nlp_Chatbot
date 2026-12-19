@@ -241,7 +241,7 @@ function modelPage() {
   <section class="card">
     <h2>Contoh prediksi salah (${esc(b.name)})</h2>
     <p class="muted">Lima belas contoh. Sebagian adalah judul yang ambigu saat dilabeli, misalnya berita IPO yang kelebihan permintaan, yang dapat dibaca sebagai informasi maupun kabar baik.</p>
-    <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Judul</th><th scope="col">Label</th><th scope="col">Tebakan</th></tr></thead>
+    <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Judul</th><th scope="col">Label</th><th scope="col">Prediksi</th></tr></thead>
     <tbody>${e.sentimen.contoh_salah.slice(0, 15).map((r) => `<tr><td>${esc(r.judul)}</td><td>${chip(r.sentimen)}</td><td>${chip(r.prediksi)}</td></tr>`).join('')}</tbody></table></div>
   </section>`
 }
@@ -262,7 +262,7 @@ function modelCharts() {
 function saham() {
   const s = S.saham
   const lags = ['return_kemarin (t-1)', 'return_hari_ini (t)', 'return_besok (t+1)', 'return_3_hari_berikutnya (t+1..t+3)']
-  const nama = { label_semua: 'Semua berita (label)', label_non_pasar: 'Berita non-pasar (label)', model_semua: 'Semua berita (tebakan model)', model_non_pasar: 'Berita non-pasar (tebakan model)' }
+  const nama = { label_semua: 'Semua berita (label)', label_non_pasar: 'Berita non-pasar (label)', model_semua: 'Semua berita (prediksi model)', model_non_pasar: 'Berita non-pasar (prediksi model)' }
   const ev = s.studi_peristiwa_non_pasar
   const mp = s.model_pasar
   const grup = (judul, n = 5) => `<tr class="grup"><th colspan="${n}" scope="colgroup">${judul}</th></tr>`
