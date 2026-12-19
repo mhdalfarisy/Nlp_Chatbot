@@ -7,6 +7,7 @@ aset/situs.json  judul berlabel, ringkasan per bulan dan per aspek, indeks mingg
     python penelitian/ekspor_web.py
 """
 import json
+import warnings
 import sys
 from pathlib import Path
 
@@ -45,6 +46,33 @@ def model_json(d):
     return out
 
 
+def alur_data(d, s):
+    """Jumlah data di setiap tahap pipeline, untuk diagram alur di halaman Metode dan slide."""
+    import bersihkan
+    mentah = pd.read_csv(ROOT / 'data' / 'berita_mentah.csv')
+    judul = mentah['judul'].map(bersihkan.rapikan)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", UserWarning)  # pola regex memakai grup, hanya dipakai untuk menyaring
+        relevan = judul[judul.str.contains(bersihkan.RELEVAN)]
+    bersih = pd.read_csv(ROOT / 'data' / 'berita.csv')
+    saham = pd.read_csv(ROOT / 'data' / 'saham_ammn.csv')
+    ihsg = pd.read_csv(ROOT / 'data' / 'ihsg.csv')
+    bagian = d.groupby('bagian').agg(judul=('id', 'size'), peristiwa=('kelompok', 'nunique'))
+    return {
+        'mentah': int(len(mentah)), 'kueri': mentah['kueri'].value_counts().to_dict(),
+        'tidak_relevan': int(len(mentah) - len(relevan)),
+        'terlalu_pendek': int(len(relevan) - (relevan.str.split().str.len() >= 4).sum()),
+        'bersih': int(len(bersih)), 'bersih_peristiwa': int(bersih['kelompok'].nunique()),
+        'dibuang_anotasi': int(len(bersih) - len(d)),
+        'berlabel': int(len(d)), 'berlabel_peristiwa': int(d['kelompok'].nunique()),
+        'latih': int(bagian.loc['latih', 'judul']), 'latih_peristiwa': int(bagian.loc['latih', 'peristiwa']),
+        'uji': int(bagian.loc['uji', 'judul']), 'uji_peristiwa': int(bagian.loc['uji', 'peristiwa']),
+        'jam_terbit': int(s['judul_ada_jam_terbit']), 'hari_bursa': int(len(saham)),
+        'saham_dari': str(saham.iloc[0, 0])[:10], 'saham_sampai': str(saham.iloc[-1, 0])[:10],
+        'ihsg_hari': int(len(ihsg)), 'judul_hari_bursa': int(s['judul_dipakai']),
+    }
+
+
 def main():
     ASET.mkdir(exist_ok=True)
     d = pd.read_csv(ROOT / 'data' / 'berita_label.csv')
@@ -79,6 +107,7 @@ def main():
         'mingguan': mingguan,
         'eksperimen': h,
         'saham': s,
+        'alur': alur_data(d, s),
         'berita': d[['id', 'tanggal', 'media', 'judul', 'url', 'sentimen', 'aspek', 'bagian']].to_dict('records'),
     }
     (ASET / 'situs.json').write_text(json.dumps(situs, ensure_ascii=False, separators=(',', ':'), default=str), encoding='utf-8')

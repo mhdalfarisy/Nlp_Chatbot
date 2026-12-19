@@ -426,15 +426,75 @@ function beritaInit() {
 }
 
 // ---------------------------------------------------------------- Metode
+/** Diagram alur pipeline: tahap, skrip, berkas keluaran, dan jumlah data per tahap (S.alur dari ekspor_web.py). */
+function alurData() {
+  const a = S.alur, e = S.eksperimen
+  const lebar = (n) => `${Math.max(1, (n / a.mentah) * 100).toFixed(1)}%`
+  const bar = (...isi) => `<span class="fl-bar" aria-hidden="true">${isi.map(([n, k]) => `<i class="${k || ''}" style="width:${lebar(n)}"></i>`).join('')}</span>`
+  const angka = (n, satuan, ekstra = '') => `<b>${fmt(n)}</b><span>${satuan}</span>${ekstra}`
+  const berkas = (fs) => `<p class="fl-io"><span>Keluaran</span> ${fs.map((f) => `<code>${f}</code>`).join(' ')}</p>`
+  const node = (no, nama, skrip, isi, keluar, hitung) => `
+      <li class="fl-node">
+        <span class="fl-no">${no}</span>
+        <div class="fl-body">
+          <p class="fl-head"><b>${nama}</b> ${skrip.map((x) => `<code>${x}</code>`).join(' ')}</p>
+          <p>${isi}</p>
+          ${berkas(keluar)}
+        </div>
+        <div class="fl-count">${hitung}</div>
+      </li>`
+  const buang = (isi) => `<li class="fl-drop">${isi}</li>`
+  const kueri = Object.entries(a.kueri).map(([q, n]) => `${esc(q)} (${fmt(n)})`).join(', ')
+  return `
+    <ol class="flow">
+      ${node('01', 'Pengumpulan berita', ['kumpul_berita.py'],
+        `Google News RSS dengan empat kueri: ${kueri}. Pencarian dipecah per bulan, ${bulanTahun(S.ringkasan.dari)} sampai ${bulanTahun(S.ringkasan.sampai)}; judul yang sama dari kueri berbeda disimpan sekali.`,
+        ['data/berita_mentah.csv'], angka(a.mentah, 'judul unik', bar([a.mentah])))}
+      ${buang(`−${fmt(a.tidak_relevan)} judul tidak relevan (tidak menyebut AMMAN, AMMN, AMNT, Batu Hijau, Blok Elang, atau smelter Sumbawa Barat)${a.terlalu_pendek ? ` · −${fmt(a.terlalu_pendek)} judul kurang dari 4 kata` : ''}`)}
+      ${node('02', 'Pra-pemrosesan dan deduplikasi', ['bersihkan.py', 'tambah_waktu.py'],
+        `Normalisasi judul (sufiks nama media dan spasi ganda dihapus), penyaringan relevansi berbasis regex, lalu pengelompokan near-duplicate: kemiripan kosinus TF-IDF karakter 3–5 ≥ 0,6 dalam jendela 7 hari dihitung sebagai satu peristiwa. Jam terbit WIB ditambahkan untuk ${fmt(a.jam_terbit)} judul.`,
+        ['data/berita.csv'], angka(a.bersih, `judul · ${fmt(a.bersih_peristiwa)} peristiwa`, bar([a.bersih])))}
+      ${buang(`−${fmt(a.dibuang_anotasi)} judul diberi label "buang" saat anotasi karena tidak membahas Amman Mineral`)}
+      ${node('03', 'Anotasi', ['label_awal/*.txt', 'gabung_label.py'],
+        `Satu label sentimen (3 kelas) dan satu label aspek (7 kelas) per judul sesuai <a href="penelitian/pedoman_label.md" target="_blank" rel="noopener">pedoman anotasi</a>. Anotasi awal dibantu LLM; label data uji ${sudahDiperiksa() ? 'divalidasi manual' : 'belum divalidasi manual'}.`,
+        ['data/berita_label.csv'], angka(a.berlabel, `judul · ${fmt(a.berlabel_peristiwa)} peristiwa`, bar([a.berlabel])))}
+      ${node('04', 'Pembagian data', ['gabung_label.py'],
+        `Group split per peristiwa dengan stratifikasi sentimen, porsi uji 25%, seed 42. Pembagian dikunci agar tetap sama di setiap eksekusi ulang; judul near-duplicate selalu berada di sisi yang sama (mencegah data leakage).`,
+        ['data/pembagian.csv', 'data/periksa_data_uji.xlsx'],
+        `<b>${fmt(a.latih)} <small>/</small> ${fmt(a.uji)}</b><span>latih (${fmt(a.latih_peristiwa)} peristiwa) / uji (${fmt(a.uji_peristiwa)} peristiwa)</span>${bar([a.latih], [a.uji, 'uji'])}`)}
+      ${node('05', 'Pelatihan dan evaluasi model', ['eksperimen.py'],
+        `${e.sentimen.urutan.length} metode sentimen dan ${e.aspek.urutan.length} metode aspek dilatih pada data latih dan dievaluasi pada data uji hold-out: macro-F1, CI 95% bootstrap, uji McNemar. Validasi silang 5-fold berbasis grup menghasilkan prediksi out-of-fold untuk seluruh judul.`,
+        ['hasil/hasil_eksperimen.json', 'hasil/prediksi_cv.csv'], angka(e.data.uji, 'judul uji untuk metrik'))}
+      <li class="fl-side">
+        <p class="fl-head"><b>Data pasar</b> <code>kumpul_saham.py</code></p>
+        <p>Harga penutupan harian AMMN.JK sejak IPO (${tglPendek(a.saham_dari)}) dan IHSG (^JKSE) dari Yahoo Finance.</p>
+        ${berkas(['data/saham_ammn.csv', 'data/ihsg.csv'])}
+        <div class="fl-count">${angka(a.hari_bursa, 'hari bursa AMMN')}</div>
+      </li>
+      ${node('06', 'Analisis statistik terhadap saham', ['analisis_saham.py'],
+        `Judul dipetakan ke hari bursa (terbit setelah 16.00 WIB masuk hari bursa berikutnya), lalu dihitung indeks sentimen harian dan mingguan. Uji: korelasi Spearman, kausalitas Granger, event study, dan return abnormal dari model pasar terhadap IHSG.`,
+        ['hasil/hasil_saham.json', 'hasil/indeks_harian.csv'], angka(a.judul_hari_bursa, `judul pada ${fmt(a.hari_bursa)} hari bursa`))}
+      ${node('07', 'Ekspor ke website', ['ekspor_web.py'],
+        `TF-IDF + Logistic Regression dilatih ulang pada seluruh judul berlabel dan diekspor untuk inferensi di browser. Ringkasan data dan hasil kedua analisis diekspor untuk halaman situs.`,
+        ['aset/model.json', 'aset/situs.json'], angka(a.berlabel, 'judul untuk model browser'))}
+    </ol>`
+}
+
 function metode() {
   return `
   <span class="eyebrow">Metode</span>
   <h1>Metode penelitian</h1>
   <p class="lead">Pipeline penelitian terdiri dari tujuh tahap, dari pengumpulan data sampai analisis statistik terhadap harga saham. Setiap tahap berupa skrip Python di folder <code>penelitian/</code> dengan seed tetap, sehingga hasilnya reproducible.</p>
   <section class="card">
+    <h2>Alur data dan proses</h2>
+    <p class="muted">Setiap tahap: skrip di folder <code>penelitian/</code>, berkas keluarannya, dan jumlah data yang tersisa. Panjang batang sebanding dengan jumlah judul mentah (${fmt(S.alur.mentah)}).</p>
+    ${alurData()}
+  </section>
+  <section class="card">
+    <h2>Rincian metode per tahap</h2>
     <ol class="steps">
       <li><b>Pengumpulan data.</b> RSS Google News dengan empat kata kunci: "Amman Mineral", "AMMN saham", "smelter Amman", dan "Amman Batu Hijau". Pencarian dipecah per bulan dari Januari 2023 sampai Desember 2026 karena satu pencarian dibatasi 100 hasil. Harga harian AMMN.JK dan IHSG (^JKSE) diambil dari Yahoo Finance.</li>
-      <li><b>Pra-pemrosesan dan deduplikasi.</b> Penyaringan relevansi berbasis aturan: judul dipakai jika memuat AMMAN, AMMN, AMNT, Batu Hijau, atau Blok Elang. Judul near-duplicate dalam jendela tujuh hari dikelompokkan menjadi satu peristiwa jika kemiripan kosinus TF-IDF karakternya ≥ 0,6.</li>
+      <li><b>Pra-pemrosesan dan deduplikasi.</b> Penyaringan relevansi berbasis aturan: judul dipakai jika memuat AMMAN, AMMN, AMNT, Batu Hijau, Blok Elang, atau smelter Sumbawa Barat, dan terdiri dari minimal 4 kata. Judul near-duplicate dalam jendela tujuh hari dikelompokkan menjadi satu peristiwa jika kemiripan kosinus TF-IDF karakternya ≥ 0,6.</li>
       <li><b>Anotasi.</b> Satu label sentimen dan satu label aspek per judul berdasarkan pedoman anotasi tertulis. Anotasi awal dibuat dengan bantuan large language model (LLM); label data uji ${sudahDiperiksa() ? 'sudah divalidasi manual satu per satu' : 'belum divalidasi manual'}.</li>
       <li><b>Pembagian data.</b> Group split per peristiwa dengan stratifikasi sentimen; sekitar 25% judul menjadi data uji (seed 42), sehingga judul near-duplicate tidak muncul di data latih dan data uji sekaligus (mencegah data leakage).</li>
       <li><b>Pelatihan model.</b> Lexicon InSet dengan ambang yang dioptimasi pada data latih; fitur TF-IDF n-gram kata 1–2 dan karakter 3–5 dengan Logistic Regression; sentence embedding paraphrase-multilingual-MiniLM dengan Logistic Regression; model sentimen RoBERTa pra-latih tanpa fine-tuning; dan fine-tuning IndoBERT-base (4 epoch untuk sentimen, 5 untuk aspek, learning rate 3e-5, batch size 16, panjang maksimum 64 token, 3 seed).</li>

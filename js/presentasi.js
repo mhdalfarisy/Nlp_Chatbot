@@ -45,7 +45,7 @@ function kepala(eyebrow, judul, lead) {
 
 /** Daftar slide. Setiap slide: judul (untuk penghitung dan pembaca layar), html, catatan pembicara, init opsional. */
 function buatSlide(S) {
-  const r = S.ringkasan, e = S.eksperimen, s = S.saham
+  const r = S.ringkasan, e = S.eksperimen, s = S.saham, al = S.alur
   const sudah = Object.keys(r.sumber_label).some((x) => x.includes('diperiksa manusia'))
   const sen = e.sentimen, asp = e.aspek
   const b1 = sen.urutan[0], b2 = sen.urutan[1]
@@ -122,16 +122,16 @@ function buatSlide(S) {
       judul: 'Alur penelitian',
       html: `${kepala('Metodologi', 'Tujuh langkah penelitian')}
         <ol class="s-steps">
-          <li><b>Pengumpulan</b><span>Google News RSS, 4 kata kunci</span></li>
-          <li><b>Pra-pemrosesan</b><span>Penyaringan relevansi, deduplikasi near-duplicate</span></li>
-          <li><b>Anotasi</b><span>Sentimen dan 7 aspek, pedoman anotasi</span></li>
-          <li><b>Pembagian</b><span>Group split per peristiwa, ±25% data uji</span></li>
-          <li><b>Pelatihan</b><span>${sen.urutan.length} metode sentimen, ${asp.urutan.length} metode aspek</span></li>
-          <li><b>Evaluasi</b><span>Macro-F1, CI 95% bootstrap, McNemar</span></li>
-          <li><b>Analisis saham</b><span>Spearman, Granger, event study, model pasar</span></li>
+          <li><b>Pengumpulan</b><em>${fmt(al.mentah)} judul</em><span>Google News RSS, 4 kueri, per bulan</span><code>kumpul_berita.py</code></li>
+          <li><b>Pra-pemrosesan</b><em>${fmt(al.bersih)} judul</em><span>Penyaringan relevansi (−${fmt(al.tidak_relevan + al.terlalu_pendek)}), ${fmt(al.bersih_peristiwa)} peristiwa near-duplicate</span><code>bersihkan.py</code></li>
+          <li><b>Anotasi</b><em>${fmt(al.berlabel)} judul</em><span>Sentimen dan 7 aspek sesuai pedoman; −${fmt(al.dibuang_anotasi)} tidak relevan</span><code>gabung_label.py</code></li>
+          <li><b>Pembagian</b><em>${fmt(al.latih)} / ${fmt(al.uji)}</em><span>Group split per peristiwa, stratifikasi sentimen, seed 42</span><code>gabung_label.py</code></li>
+          <li><b>Pelatihan</b><em>${sen.urutan.length} + ${asp.urutan.length} metode</em><span>Sentimen dan aspek, dari lexicon sampai IndoBERT</span><code>eksperimen.py</code></li>
+          <li><b>Evaluasi</b><em>n = ${fmt(e.data.uji)}</em><span>Macro-F1, CI 95% bootstrap, McNemar, CV 5-fold</span><code>eksperimen.py</code></li>
+          <li><b>Analisis saham</b><em>${fmt(al.hari_bursa)} hari bursa</em><span>Spearman, Granger, event study, model pasar</span><code>analisis_saham.py</code></li>
         </ol>
         <p class="s-note">Anotasi awal dibantu large language model (LLM). ${sudah ? 'Label data uji sudah divalidasi manual satu per satu.' : 'Label data uji belum divalidasi manual.'} Seluruh metrik dihitung pada data uji hold-out.</p>`,
-      catatan: `Semua langkah adalah skrip di folder penelitian, jadi bisa dijalankan ulang. Catatan penting: anotasi awal dibuat dengan bantuan large language model, dan label data uji ${sudah ? 'sudah' : 'belum'} divalidasi manual. Seluruh metrik dihitung pada data uji hold-out.`,
+      catatan: `Dari ${fmt(al.mentah)} judul mentah, ${fmt(al.tidak_relevan + al.terlalu_pendek)} dibuang pada penyaringan relevansi dan ${fmt(al.dibuang_anotasi)} saat anotasi, sehingga tersisa ${fmt(al.berlabel)} judul dalam ${fmt(al.berlabel_peristiwa)} peristiwa. Semua langkah adalah skrip di folder penelitian, jadi bisa dijalankan ulang. Catatan penting: anotasi awal dibuat dengan bantuan large language model, dan label data uji ${sudah ? 'sudah' : 'belum'} divalidasi manual. Seluruh metrik dihitung pada data uji hold-out.`,
     },
     {
       judul: 'Metode',
