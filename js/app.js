@@ -63,7 +63,7 @@ function beranda() {
   <div class="grid2">
     <section class="card">
       <h2>Latar belakang</h2>
-      <p>PT Amman Mineral Internasional Tbk mengoperasikan tambang tembaga dan emas Batu Hijau di Sumbawa Barat, termasuk smelter di lokasi yang sama. Sejak tercatat di BEI pada Juli 2023, perusahaan ini rutin diberitakan media ekonomi: laporan laba kuartalan, izin ekspor konsentrat, penghentian smelter karena keadaan kahar, pengeluaran dari indeks MSCI, dan perkara hukum komisaris.</p>
+      <p>PT Amman Mineral Internasional Tbk mengoperasikan tambang tembaga dan emas Batu Hijau serta smelter tembaga, keduanya di Kabupaten Sumbawa Barat. Sejak tercatat di BEI pada Juli 2023, perusahaan ini rutin diberitakan media ekonomi: laporan laba kuartalan, izin ekspor konsentrat, penghentian smelter karena keadaan kahar, pengeluaran dari indeks MSCI, dan perkara hukum komisaris.</p>
       <p>Jumlah judul yang terbit terlalu banyak untuk dibaca manual. Penelitian ini membangun model untuk menentukan sentimen dan aspek setiap judul secara otomatis, lalu memakai hasilnya untuk melihat hubungan pemberitaan dengan pergerakan saham AMMN.</p>
     </section>
     <section class="card">
@@ -221,7 +221,7 @@ function modelPage() {
   <div class="grid2">
     <section class="card">
       <h2>Matriks kebingungan: ${esc(b.name)}</h2>
-      <p class="muted">Baris adalah label sebenarnya, kolom adalah prediksi. Kesalahan terbanyak terjadi antara netral dan positif, umumnya pada judul tentang progres smelter dan rencana IPO.</p>
+      <p class="muted">Baris adalah label sebenarnya, kolom adalah prediksi. Kesalahan terbanyak terjadi antara netral dan positif, sebagian pada judul tentang progres smelter dan rencana IPO.</p>
       <div id="g-cm"></div>
     </section>
     <section class="card">
