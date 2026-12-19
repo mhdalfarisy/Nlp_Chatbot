@@ -2,25 +2,29 @@
 
 UAS Natural Language Processing · Muhammad Al farisy · S-2 Magister Teknik Informatika, Universitas Pamulang
 
-Analisis sentimen dan aspek 1.265 judul berita tentang AMMAN (Januari 2023 sampai Desember 2026), lalu hubungannya dengan return saham AMMN di Bursa Efek Indonesia.
+Proyek ini membaca 1.265 judul berita tentang AMMAN (Januari 2023 sampai Desember 2026), memberi tiap judul label sentimen dan aspek, mengadu beberapa metode NLP untuk menebak label itu, lalu mencocokkan hasilnya dengan return saham AMMN di Bursa Efek Indonesia.
 
 ## Rumusan masalah
 
-1. Metode NLP mana yang paling tepat mengklasifikasi sentimen judul berita AMMAN?
-2. Seberapa tepat aspek berita dikenali otomatis, dan bagaimana sentimen tiap aspek?
-3. Apakah sentimen berita berhubungan dengan, atau dapat meramal, return saham AMMN?
+1. Metode NLP mana yang paling jitu mengklasifikasi sentimen judul berita AMMAN?
+2. Seberapa jauh aspek berita bisa dikenali otomatis, dan bagaimana sentimen tiap aspek?
+3. Apakah sentimen berita berhubungan dengan, atau bisa meramal, return saham AMMN?
 
-## Menjalankan
+## Menjalankan situsnya
 
-Website (tanpa proses build):
+Tidak ada proses build. Cukup jalankan server statis dari folder ini:
 
 ```
 python -m http.server 8000
 ```
 
-Buka http://localhost:8000.
+lalu buka http://localhost:8000. Membuka `index.html` langsung lewat `file://` tidak bisa, sebab datanya diambil dengan `fetch`.
 
-Penelitian, berurutan:
+Menu **Presentasi** (`#presentasi`) membuka 12 slide layar penuh yang angkanya dibaca dari data yang sama. Kendalinya: panah kiri/kanan atau spasi untuk pindah slide, `F` untuk layar penuh, `N` untuk catatan pembicara, dan `Esc` untuk kembali ke situs. Slide ke-10 menjalankan model langsung, jadi judul baru bisa dicoba di depan penguji.
+
+## Menjalankan penelitiannya
+
+Skripnya dijalankan berurutan:
 
 | Langkah | Perintah | Hasil |
 |---|---|---|
@@ -31,25 +35,27 @@ Penelitian, berurutan:
 | Tambahkan jam terbit (WIB) | `python penelitian/tambah_waktu.py` | kolom `waktu_wib` |
 | Eksperimen 1 dan 2 | `python penelitian/eksperimen.py` | `hasil/hasil_eksperimen.json`, `hasil/prediksi_cv.csv` |
 | Eksperimen 3 | `python penelitian/analisis_saham.py` | `hasil/hasil_saham.json`, `hasil/indeks_harian.csv` |
-| Data dan model website | `python penelitian/ekspor_web.py` | `aset/situs.json`, `aset/model.json` |
+| Data dan model untuk situs | `python penelitian/ekspor_web.py` | `aset/situs.json`, `aset/model.json` |
 
-Notebook Colab (`penelitian/AMMAN_Sentimen_Colab.ipynb`) menjalankan eksperimen lengkap, termasuk IndoBERT di GPU. Notebook ini dibuat oleh `penelitian/buat_notebook.py`.
+Notebook `penelitian/AMMAN_Sentimen_Colab.ipynb` menjalankan eksperimen lengkap termasuk IndoBERT di GPU, dan notebook itu sendiri dibuat oleh `penelitian/buat_notebook.py`.
 
-Di jaringan lambat, jalankan `python penelitian/eksperimen.py --lokal` supaya hanya model yang sudah ada di komputer yang dipakai. Model besar bisa diunduh lebih dulu dengan `sh model_lokal/unduh.sh`.
+Kalau jaringannya lambat, jalankan `python penelitian/eksperimen.py --lokal` supaya hanya model yang sudah ada di komputer yang dipakai. Model besarnya bisa diunduh lebih dulu lewat `sh model_lokal/unduh.sh`.
 
 ## Pelabelan
 
-Pedoman: `penelitian/pedoman_label.md`. Label awal tiap judul ada di `penelitian/label_awal/` (format `id sentimen aspek`) dan dibuat dengan bantuan model bahasa besar. Label data uji diperiksa manusia lewat `data/periksa_data_uji.xlsx`. Setelah diperiksa, jalankan ulang `gabung_label.py` dengan koreksinya, lalu eksperimen dan ekspor web.
+Pedomannya ada di `penelitian/pedoman_label.md`, dan label awal tiap judul di `penelitian/label_awal/` dengan format `id sentimen aspek`. Label awal itu dibuat dengan bantuan model bahasa besar. Label data uji diperiksa manusia lewat `data/periksa_data_uji.xlsx`; setelah pemeriksaan selesai, jalankan ulang `gabung_label.py` dengan koreksinya, lalu eksperimen dan ekspor web.
+
+Situs menampilkan status pemeriksaan ini apa adanya: selama `aset/situs.json` masih menandai label sebagai usulan mesin, halaman Beranda, Data, dan Metode menyebutkan bahwa pemeriksaan belum rampung.
 
 ## Isi folder
 
 | Folder | Isi |
 |---|---|
-| `index.html`, `css/`, `js/`, `aset/` | Website |
+| `index.html`, `css/`, `js/`, `aset/` | Situs |
 | `data/` | Judul berita, label, harga saham, lexicon InSet |
 | `penelitian/` | Skrip, pedoman label, notebook |
 | `hasil/` | Hasil eksperimen |
 
 ## Catatan
 
-Judul berita milik masing-masing media dan dikumpulkan dari Google News. Harga saham dari Yahoo Finance. Proyek ini tidak berafiliasi dengan PT Amman Mineral Internasional Tbk dan bukan rekomendasi investasi.
+Judul berita milik medianya masing-masing dan dikumpulkan lewat Google News, harga saham dari Yahoo Finance. Proyek ini tidak berafiliasi dengan PT Amman Mineral Internasional Tbk dan bukan rekomendasi investasi.

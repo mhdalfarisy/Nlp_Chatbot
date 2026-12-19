@@ -22,7 +22,7 @@ const niceMax = (v) => {
 /** Batang dengan ujung membulat 4px hanya di sisi data (atas untuk kolom, kanan untuk batang mendatar). */
 function bar(g, x, y, w, h, fill, round, dir = 'up') {
   if (w <= 0 || h <= 0) return null
-  const r = round ? Math.min(4, w / 2, h) : 0
+  const r = round ? Math.min(2, w / 2, h) : 0
   const d = dir === 'up'
     ? `M${x},${y + h}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h}Z`
     : dir === 'down'
@@ -170,13 +170,13 @@ export function heatmap(host, matrix, labels) {
   const g = el('g', {}, svg)
   const max = Math.max(...matrix.flat())
   el('text', { x: x0 + (n * cell) / 2, y: 12, class: 'axis-title', 'text-anchor': 'middle' }, g).textContent = 'TEBAKAN MODEL →'
-  el('text', { x: 0, y: 0, class: 'axis-title', 'text-anchor': 'middle', transform: `translate(${x0 - 76},${atas + (n * cell) / 2}) rotate(-90)` }, g).textContent = 'LABEL SEBENARNYA →'
+  el('text', { x: 0, y: 0, class: 'axis-title', 'text-anchor': 'middle', transform: `translate(${Math.max(14, x0 - 76)},${atas + (n * cell) / 2}) rotate(-90)` }, g).textContent = 'LABEL SEBENARNYA →'
   labels.forEach((l, j) => { el('text', { x: x0 + j * cell + cell / 2, y: atas - 10, class: 'tick', 'text-anchor': 'middle' }, g).textContent = l })
   matrix.forEach((row, i) => {
     el('text', { x: x0 - 10, y: atas + i * cell + cell / 2 + 4, class: 'tick', 'text-anchor': 'end' }, g).textContent = labels[i]
     row.forEach((v, j) => {
       const a = v ? 0.12 + 0.88 * (v / max) : 0
-      const rect = el('rect', { x: x0 + j * cell + 2, y: atas + i * cell + 2, width: cell - 4, height: cell - 4, rx: 8, fill: v ? 'var(--pos)' : 'var(--grid)', 'fill-opacity': v ? a.toFixed(2) : 0.5 }, g)
+      const rect = el('rect', { x: x0 + j * cell + 2, y: atas + i * cell + 2, width: cell - 4, height: cell - 4, rx: 2, fill: v ? 'var(--pos)' : 'var(--grid)', 'fill-opacity': v ? a.toFixed(2) : 0.5 }, g)
       if (i === j) { rect.setAttribute('stroke', 'var(--gold)'); rect.setAttribute('stroke-width', 1.5); rect.setAttribute('stroke-opacity', 0.7) }
       el('text', { x: x0 + j * cell + cell / 2, y: atas + i * cell + cell / 2 + 5, 'text-anchor': 'middle', class: 'cell', fill: a > 0.55 ? '#ffffff' : 'var(--ink-1)' }, g).textContent = v
     })
