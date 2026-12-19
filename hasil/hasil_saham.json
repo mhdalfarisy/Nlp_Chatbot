@@ -6,6 +6,13 @@
  "hari_bursa": 827,
  "judul_dipakai": 1156,
  "judul_ada_jam_terbit": 1241,
+ "model_pasar": {
+  "alfa": 0.2032,
+  "beta": 1.533,
+  "r2": 0.259,
+  "p_beta": 1.14e-55,
+  "hari": 826
+ },
  "korelasi_harian": {
   "label_semua": {
    "return_kemarin (t-1)": {
@@ -96,6 +103,96 @@
    }
   }
  },
+ "korelasi_harian_abnormal": {
+  "label_semua": {
+   "return_kemarin (t-1)": {
+    "rho": 0.046,
+    "p": 0.3596,
+    "n": 395
+   },
+   "return_hari_ini (t)": {
+    "rho": 0.163,
+    "p": 0.0011,
+    "n": 396
+   },
+   "return_besok (t+1)": {
+    "rho": 0.002,
+    "p": 0.9746,
+    "n": 396
+   },
+   "return_3_hari_berikutnya (t+1..t+3)": {
+    "rho": 0.016,
+    "p": 0.745,
+    "n": 394
+   }
+  },
+  "label_non_pasar": {
+   "return_kemarin (t-1)": {
+    "rho": 0.004,
+    "p": 0.9473,
+    "n": 267
+   },
+   "return_hari_ini (t)": {
+    "rho": 0.046,
+    "p": 0.4528,
+    "n": 267
+   },
+   "return_besok (t+1)": {
+    "rho": 0.027,
+    "p": 0.659,
+    "n": 267
+   },
+   "return_3_hari_berikutnya (t+1..t+3)": {
+    "rho": 0.085,
+    "p": 0.1672,
+    "n": 266
+   }
+  },
+  "model_semua": {
+   "return_kemarin (t-1)": {
+    "rho": -0.022,
+    "p": 0.6637,
+    "n": 395
+   },
+   "return_hari_ini (t)": {
+    "rho": 0.075,
+    "p": 0.1353,
+    "n": 396
+   },
+   "return_besok (t+1)": {
+    "rho": 0.036,
+    "p": 0.4725,
+    "n": 396
+   },
+   "return_3_hari_berikutnya (t+1..t+3)": {
+    "rho": 0.041,
+    "p": 0.4134,
+    "n": 394
+   }
+  },
+  "model_non_pasar": {
+   "return_kemarin (t-1)": {
+    "rho": -0.081,
+    "p": 0.1849,
+    "n": 270
+   },
+   "return_hari_ini (t)": {
+    "rho": -0.029,
+    "p": 0.6354,
+    "n": 271
+   },
+   "return_besok (t+1)": {
+    "rho": 0.052,
+    "p": 0.3934,
+    "n": 271
+   },
+   "return_3_hari_berikutnya (t+1..t+3)": {
+    "rho": -0.024,
+    "p": 0.6954,
+    "n": 270
+   }
+  }
+ },
  "model_vs_label": {
   "semua": {
    "pearson": 0.631,
@@ -125,18 +222,43 @@
   },
   "minggu": 181
  },
+ "granger_mingguan_abnormal": {
+  "sentimen_semua -> return_abnormal": {
+   "lag_1": 0.7299,
+   "lag_2": 0.7501
+  },
+  "return_abnormal -> sentimen_semua": {
+   "lag_1": 0.4228,
+   "lag_2": 0.4392
+  },
+  "sentimen_non_pasar -> return_abnormal": {
+   "lag_1": 0.3464,
+   "lag_2": 0.1188
+  },
+  "return_abnormal -> sentimen_non_pasar": {
+   "lag_1": 0.4552,
+   "lag_2": 0.1019
+  },
+  "minggu": 181
+ },
  "studi_peristiwa_non_pasar": {
   "positif": {
    "hari": 140,
    "r_t": -0.224,
    "r_t1": -0.114,
-   "car_t1_t3": 0.286
+   "car_t1_t3": 0.286,
+   "ar_t": -0.097,
+   "ar_t1": -0.249,
+   "car_ar_t1_t3": -0.074
   },
   "negatif": {
    "hari": 34,
    "r_t": -0.54,
    "r_t1": 0.019,
-   "car_t1_t3": 0.313
+   "car_t1_t3": 0.313,
+   "ar_t": -0.791,
+   "ar_t1": -0.511,
+   "car_ar_t1_t3": -1.437
   },
   "uji_beda (Welch)": {
    "r_t": {
@@ -150,6 +272,18 @@
    "car_t1_t3": {
     "t": -0.02,
     "p": 0.9844
+   },
+   "ar_t": {
+    "t": 1.24,
+    "p": 0.2198
+   },
+   "ar_t1": {
+    "t": 0.44,
+    "p": 0.6648
+   },
+   "car_ar_t1_t3": {
+    "t": 1.26,
+    "p": 0.2143
    }
   },
   "rata2_return_semua_hari": 0.168
@@ -161,7 +295,9 @@
    "n": 5,
    "r_t": -3.1,
    "r_t1": -2.97,
-   "car_t1_t3": 3.21
+   "car_t1_t3": 3.21,
+   "ar_t": -1.75,
+   "car_ar_t1_t3": -2.04
   },
   {
    "hari": "2026-10-02",
@@ -169,7 +305,9 @@
    "n": 4,
    "r_t": -2.97,
    "r_t1": -0.71,
-   "car_t1_t3": 6.85
+   "car_t1_t3": 6.85,
+   "ar_t": -3.88,
+   "car_ar_t1_t3": 3.44
   },
   {
    "hari": "2026-11-20",
@@ -177,7 +315,9 @@
    "n": 4,
    "r_t": 0.32,
    "r_t1": 2.53,
-   "car_t1_t3": 1.05
+   "car_t1_t3": 1.05,
+   "ar_t": 1.53,
+   "car_ar_t1_t3": -1.1
   },
   {
    "hari": "2026-10-05",
@@ -185,7 +325,9 @@
    "n": 3,
    "r_t": -0.71,
    "r_t1": 6.89,
-   "car_t1_t3": 1.15
+   "car_t1_t3": 1.15,
+   "ar_t": -2.99,
+   "car_ar_t1_t3": 2.71
   },
   {
    "hari": "2024-11-26",
@@ -193,7 +335,9 @@
    "n": 2,
    "r_t": 0.0,
    "r_t1": 1.65,
-   "car_t1_t3": -0.78
+   "car_t1_t3": -0.78,
+   "ar_t": 1.23,
+   "car_ar_t1_t3": 2.86
   },
   {
    "hari": "2024-11-25",
@@ -201,7 +345,9 @@
    "n": 2,
    "r_t": -4.46,
    "r_t1": 0.0,
-   "car_t1_t3": -1.05
+   "car_t1_t3": -1.05,
+   "ar_t": -7.19,
+   "car_ar_t1_t3": 2.56
   },
   {
    "hari": "2026-09-30",
@@ -209,7 +355,9 @@
    "n": 2,
    "r_t": 0.67,
    "r_t1": -3.1,
-   "car_t1_t3": -6.79
+   "car_t1_t3": -6.79,
+   "ar_t": 1.73,
+   "car_ar_t1_t3": -8.62
   },
   {
    "hari": "2026-05-11",
@@ -217,7 +365,9 @@
    "n": 2,
    "r_t": -1.9,
    "r_t1": -1.45,
-   "car_t1_t3": -17.3
+   "car_t1_t3": -17.3,
+   "ar_t": -0.7,
+   "car_ar_t1_t3": -11.01
   },
   {
    "hari": "2025-10-27",
@@ -225,7 +375,9 @@
    "n": 2,
    "r_t": -6.19,
    "r_t1": -4.51,
-   "car_t1_t3": -3.4
+   "car_t1_t3": -3.4,
+   "ar_t": -3.53,
+   "car_ar_t1_t3": -5.28
   },
   {
    "hari": "2025-03-06",
@@ -233,7 +385,9 @@
    "n": 2,
    "r_t": 3.08,
    "r_t1": -2.24,
-   "car_t1_t3": -8.05
+   "car_t1_t3": -8.05,
+   "ar_t": 0.84,
+   "car_ar_t1_t3": -6.99
   }
  ]
 }

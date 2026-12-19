@@ -172,6 +172,7 @@ ol.questions li { margin: 6px 0; }
 .table small.muted { font-size: .76rem; }
 .table tr.best th, .table tr.best td { font-weight: 700; }
 .table tr.best th { color: var(--copper); }
+.table tr.grup th { color: var(--copper); font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; padding-top: 16px; border-bottom-color: var(--axis); }
 .table--rapat th, .table--rapat td { padding: 8px 8px; }
 .table--rapat tbody th { white-space: nowrap; }
 .table td.sig { color: var(--good); font-weight: 600; }

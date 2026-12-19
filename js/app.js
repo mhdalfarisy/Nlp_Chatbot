@@ -76,7 +76,7 @@ function beranda() {
     <ul class="findings">
       <li><div><b>${esc(b.name)}</b> memberi hasil sentimen terbaik dengan macro-F1 ${fmt(b.macro_f1, 3)} (rentang 95%: ${fmt(b.ci95_macro_f1[0], 3)}–${fmt(b.ci95_macro_f1[1], 3)}). Lexicon umum InSet hanya ${fmt(S.eksperimen.sentimen.metode['Lexicon InSet'].macro_f1, 3)}, karena kata seperti "naik", "turun", dan "lepas" bermakna lain di berita saham. <a href="#model">Lihat hasil model</a></div></li>
       <li><div>Aspek berita dikenali dengan macro-F1 ${fmt(a.macro_f1, 3)} (${esc(a.name)})${(() => { const t = S.eksperimen.aspek.mcnemar_terbaik_vs_kedua; return t.p >= 0.05 ? `, tidak berbeda nyata dari ${esc(t.b)} (${pTxt(t.p)}), jadi untuk aspek model ringan sudah cukup` : '' })()}. Separuh pemberitaan adalah <b>Keuangan &amp; Saham</b>, dan aspek ini juga menyumbang berita negatif terbanyak. <a href="#data">Lihat data</a></div></li>
-      <li><div>Sentimen semua berita berkorelasi lemah dengan return <b>hari yang sama</b> (ρ = ${fmt(k.label_semua['return_hari_ini (t)'].rho, 3)}, ${pTxt(k.label_semua['return_hari_ini (t)'].p)}), tetapi korelasi itu hilang pada berita non-pasar (ρ = ${fmt(k.label_non_pasar['return_hari_ini (t)'].rho, 3)}). Artinya, gerak harga yang menghasilkan berita, bukan sebaliknya. Sentimen tidak meramal return hari berikutnya. <a href="#saham">Lihat analisis saham</a></div></li>
+      <li><div>Sentimen semua berita berkorelasi lemah dengan return <b>hari yang sama</b> (ρ = ${fmt(k.label_semua['return_hari_ini (t)'].rho, 3)}, ${pTxt(k.label_semua['return_hari_ini (t)'].p)}), tetapi korelasi itu hilang pada berita non-pasar (ρ = ${fmt(k.label_non_pasar['return_hari_ini (t)'].rho, 3)}). Artinya, gerak harga yang menghasilkan berita, bukan sebaliknya. Sentimen tidak meramal return hari berikutnya, dan hasilnya sama setelah gerak IHSG dikeluarkan. <a href="#saham">Lihat analisis saham</a></div></li>
     </ul>
     ${verified ? '' : '<p class="note"><b>Status label:</b> label data uji masih label usulan mesin dan sedang diperiksa manusia. Angka di website ini akan diperbarui setelah pemeriksaan selesai.</p>'}
   </section>`
@@ -259,7 +259,13 @@ function saham() {
   const lags = ['return_kemarin (t-1)', 'return_hari_ini (t)', 'return_besok (t+1)', 'return_3_hari_berikutnya (t+1..t+3)']
   const nama = { label_semua: 'Semua berita (label)', label_non_pasar: 'Berita non-pasar (label)', model_semua: 'Semua berita (tebakan model)', model_non_pasar: 'Berita non-pasar (tebakan model)' }
   const ev = s.studi_peristiwa_non_pasar
-  const g = s.granger_mingguan
+  const mp = s.model_pasar
+  const grup = (judul, n = 5) => `<tr class="grup"><th colspan="${n}" scope="colgroup">${judul}</th></tr>`
+  const korRows = (obj) => Object.entries(obj).map(([k, v]) => `<tr><th scope="row">${nama[k]}</th>${lags.map((l) => `<td class="num${v[l].p < 0.05 ? ' sig' : ''}">${fmt(v[l].rho, 3)}<br><small class="muted">p ${p(v[l].p)}</small></td>`).join('')}</tr>`).join('')
+  const grRows = (obj) => Object.entries(obj).filter(([k]) => k !== 'minggu').map(([k, v]) => `<tr><th scope="row">${esc(k.replace('->', '→').replaceAll('_', ' '))}</th><td class="num${v.lag_1 < 0.05 ? ' sig' : ''}">${p(v.lag_1)}</td><td class="num${v.lag_2 < 0.05 ? ' sig' : ''}">${p(v.lag_2)}</td></tr>`).join('')
+  const evRows = (k) => ['positif', 'negatif'].map((a) => `<tr><th scope="row">${chip(a)}</th><td class="num">${ev[a].hari}</td>${k.map((c) => `<td class="num">${fmt(ev[a][c], 2)}</td>`).join('')}</tr>`).join('') +
+    `<tr><th scope="row">Uji beda (p)</th><td></td>${k.map((c) => `<td class="num">${p(ev['uji_beda (Welch)'][c].p)}</td>`).join('')}</tr>`
+  const kahar = s.peristiwa_negatif_terbesar.find((x) => x.judul.includes('Kahar'))
   return `
   <span class="eyebrow">Eksperimen 3</span>
   <h1>Apakah sentimen berita menggerakkan saham AMMN?</h1>
@@ -274,34 +280,38 @@ function saham() {
   <section class="card">
     <h2>Korelasi Spearman indeks sentimen dengan return</h2>
     <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Indeks sentimen hari t</th>${['Return t−1', 'Return t', 'Return t+1', 'Return t+1 s.d. t+3'].map((h) => `<th scope="col" class="num">${h}</th>`).join('')}</tr></thead>
-    <tbody>${Object.entries(s.korelasi_harian).map(([k, v]) => `<tr><th scope="row">${nama[k]}</th>${lags.map((l) => `<td class="num${v[l].p < 0.05 ? ' sig' : ''}">${fmt(v[l].rho, 3)}<br><small class="muted">p ${p(v[l].p)}</small></td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    <tbody>${grup('Return biasa')}${korRows(s.korelasi_harian)}${grup('Return abnormal (gerak IHSG dikeluarkan)')}${korRows(s.korelasi_harian_abnormal)}</tbody></table></div>
     <p class="muted">Angka hijau tebal: p &lt; 0,05. Jumlah hari dengan berita: ${fmt(s.korelasi_harian.label_semua['return_hari_ini (t)'].n)} (semua) dan ${fmt(s.korelasi_harian.label_non_pasar['return_hari_ini (t)'].n)} (non-pasar).</p>
-    <p class="finding"><b>Hubungan hanya muncul di hari yang sama, dan hanya bila judul pasar ikut dihitung.</b> Judul seperti "Saham AMMN melonjak 7,97%" ditulis karena harganya sudah bergerak, jadi korelasinya adalah gerak harga yang tercermin di berita. Setelah judul pasar dikeluarkan, sentimen berita tentang smelter, izin ekspor, atau kasus hukum tidak berhubungan dengan return di hari itu maupun hari-hari sesudahnya.</p>
+    <p class="finding"><b>Hubungan hanya muncul di hari yang sama, dan hanya bila judul pasar ikut dihitung.</b> Judul seperti "Saham AMMN melonjak 7,97%" ditulis karena harganya sudah bergerak, jadi korelasinya adalah gerak harga yang tercermin di berita. Setelah judul pasar dikeluarkan, sentimen berita tentang smelter, izin ekspor, atau kasus hukum tidak berhubungan dengan return di hari itu maupun hari-hari sesudahnya. Pola ini tetap sama setelah gerak IHSG dikeluarkan.</p>
+  </section>
+  <section class="card">
+    <h2>Koreksi IHSG: return abnormal</h2>
+    <p>Saat seluruh bursa turun, AMMN ikut turun walaupun beritanya baik. Karena itu setiap uji diulang dengan <b>return abnormal</b>, yaitu bagian return AMMN yang tidak dijelaskan oleh gerak IHSG. Model pasar dari ${fmt(mp.hari)} hari bursa: return AMMN = ${fmt(mp.alfa, 3)} + ${fmt(mp.beta, 2)} × return IHSG (R² = ${fmt(mp.r2, 2)}).</p>
+    <p class="muted">Beta ${fmt(mp.beta, 2)} berarti AMMN rata-rata bergerak ${fmt(mp.beta, 1)} kali gerak IHSG, dan IHSG menjelaskan sekitar ${fmt(mp.r2 * 100, 0)}% variasi return harian AMMN. Return abnormal hari t = return AMMN − (${fmt(mp.alfa, 3)} + ${fmt(mp.beta, 2)} × return IHSG).</p>
   </section>
   <div class="grid2">
     <section class="card">
       <h2>Uji Granger mingguan</h2>
-      <p class="muted">Apakah nilai minggu-minggu sebelumnya membantu meramal yang lain? Nilai p (${g.minggu} minggu).</p>
+      <p class="muted">Apakah nilai minggu-minggu sebelumnya membantu meramal yang lain? Nilai p (${s.granger_mingguan.minggu} minggu).</p>
       <table class="table"><thead><tr><th scope="col">Arah</th><th scope="col" class="num">Lag 1</th><th scope="col" class="num">Lag 2</th></tr></thead><tbody>
-      ${Object.entries(g).filter(([k]) => k !== 'minggu').map(([k, v]) => `<tr><th scope="row">${esc(k.replace('->', '→').replaceAll('_', ' '))}</th><td class="num${v.lag_1 < 0.05 ? ' sig' : ''}">${p(v.lag_1)}</td><td class="num${v.lag_2 < 0.05 ? ' sig' : ''}">${p(v.lag_2)}</td></tr>`).join('')}
+      ${grup('Return biasa', 3)}${grRows(s.granger_mingguan)}${grup('Return abnormal', 3)}${grRows(s.granger_mingguan_abnormal)}
       </tbody></table>
-      <p>Tidak ada arah yang signifikan: sentimen minggu lalu tidak meramal return minggu ini, dan sebaliknya.</p>
+      <p>Tidak ada arah yang signifikan, baik dengan return biasa maupun return abnormal: sentimen minggu lalu tidak meramal return minggu ini, dan sebaliknya.</p>
     </section>
     <section class="card">
       <h2>Studi peristiwa berita non-pasar</h2>
       <p class="muted">Hari bursa dengan berita non-pasar yang jelas positif (skor ≥ 0,5) atau jelas negatif (≤ −0,5). Return dalam persen.</p>
       <table class="table"><thead><tr><th scope="col">Hari</th><th scope="col" class="num">Jumlah</th><th scope="col" class="num">Return t</th><th scope="col" class="num">Return t+1</th><th scope="col" class="num">t+1 s.d. t+3</th></tr></thead><tbody>
-        ${['positif', 'negatif'].map((a) => `<tr><th scope="row">${chip(a)}</th><td class="num">${ev[a].hari}</td><td class="num">${fmt(ev[a].r_t, 2)}</td><td class="num">${fmt(ev[a].r_t1, 2)}</td><td class="num">${fmt(ev[a].car_t1_t3, 2)}</td></tr>`).join('')}
-        <tr><th scope="row">Uji beda (p)</th><td></td>${['r_t', 'r_t1', 'car_t1_t3'].map((k) => `<td class="num">${p(ev['uji_beda (Welch)'][k].p)}</td>`).join('')}</tr>
+        ${grup('Return biasa')}${evRows(['r_t', 'r_t1', 'car_t1_t3'])}${grup('Return abnormal')}${evRows(['ar_t', 'ar_t1', 'car_ar_t1_t3'])}
       </tbody></table>
-      <p>Rata-rata return setelah hari berita baik dan berita buruk tidak berbeda nyata. Satu pengecualian yang terlihat jelas adalah berhentinya smelter karena keadaan kahar (Oktober 2025): return ${fmt(s.peristiwa_negatif_terbesar.find((x) => x.judul.includes('Kahar'))?.r_t ?? NaN, 1)}% di hari itu.</p>
+      <p>Rata-rata return setelah hari berita baik dan berita buruk tidak berbeda nyata, juga setelah dikoreksi IHSG. Satu pengecualian yang terlihat jelas adalah berhentinya smelter karena keadaan kahar (Oktober 2025): return ${fmt(kahar?.r_t ?? NaN, 1)}% di hari itu, atau ${fmt(kahar?.ar_t ?? NaN, 1)}% setelah gerak IHSG dikeluarkan.</p>
     </section>
   </div>
   <section class="card">
     <h2>Hari dengan berita non-pasar negatif terbanyak</h2>
-    <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Hari bursa</th><th scope="col">Contoh judul</th><th scope="col" class="num">Judul</th><th scope="col" class="num">Return t</th><th scope="col" class="num">t+1 s.d. t+3</th></tr></thead>
-    <tbody>${s.peristiwa_negatif_terbesar.map((r) => `<tr><td>${tgl(r.hari)}</td><td>${esc(r.judul)}</td><td class="num">${r.n}</td><td class="num">${fmt(r.r_t, 2)}</td><td class="num">${fmt(r.car_t1_t3, 2)}</td></tr>`).join('')}</tbody></table></div>
-    <p class="muted">Keterbatasan: hanya judul (bukan isi berita), hanya satu saham, dan belum dikoreksi dengan pergerakan IHSG. Bukan rekomendasi investasi.</p>
+    <div class="table-wrap"><table class="table"><thead><tr><th scope="col">Hari bursa</th><th scope="col">Contoh judul</th><th scope="col" class="num">Judul</th><th scope="col" class="num">Return t</th><th scope="col" class="num">Abnormal t</th><th scope="col" class="num">Abnormal t+1 s.d. t+3</th></tr></thead>
+    <tbody>${s.peristiwa_negatif_terbesar.map((r) => `<tr><td>${tgl(r.hari)}</td><td>${esc(r.judul)}</td><td class="num">${r.n}</td><td class="num">${fmt(r.r_t, 2)}</td><td class="num">${fmt(r.ar_t, 2)}</td><td class="num">${fmt(r.car_ar_t1_t3, 2)}</td></tr>`).join('')}</tbody></table></div>
+    <p class="muted">Return abnormal = return AMMN dikurangi bagian yang dijelaskan IHSG. Keterbatasan: hanya judul (bukan isi berita), hanya satu saham, dan belum dikoreksi dengan harga tembaga atau emas dunia. Bukan rekomendasi investasi.</p>
   </section>`
 }
 
@@ -410,13 +420,13 @@ function metode() {
   <h1>Alur penelitian</h1>
   <section class="card">
     <ol class="steps">
-      <li><b>Pengumpulan.</b> Google News RSS, kata kunci "Amman Mineral", "AMMN saham", "smelter Amman", dan "Amman Batu Hijau", dipecah per bulan dari Januari 2023 sampai Desember 2026 supaya tidak terpotong batas 100 hasil. Harga saham harian AMMN.JK dari Yahoo Finance.</li>
+      <li><b>Pengumpulan.</b> Google News RSS, kata kunci "Amman Mineral", "AMMN saham", "smelter Amman", dan "Amman Batu Hijau", dipecah per bulan dari Januari 2023 sampai Desember 2026 supaya tidak terpotong batas 100 hasil. Harga harian AMMN.JK dan IHSG (^JKSE) dari Yahoo Finance.</li>
       <li><b>Pembersihan.</b> Judul harus menyebut AMMAN, AMMN, AMNT, Batu Hijau, atau Blok Elang. Judul kembar dalam 7 hari dikelompokkan dengan kemiripan TF-IDF karakter (≥ 0,6).</li>
       <li><b>Pelabelan.</b> Satu sentimen dan satu aspek per judul menurut pedoman tertulis. Label awal dibantu model bahasa besar, data uji diperiksa manusia.</li>
       <li><b>Pembagian data.</b> 25% peristiwa menjadi data uji, dipisah per peristiwa supaya judul kembar tidak ada di dua sisi.</li>
       <li><b>Model.</b> Lexicon InSet (ambang disetel di data latih); TF-IDF kata 1–2 dan karakter 3–5 + Logistic Regression; embedding paraphrase-multilingual-MiniLM + Logistic Regression; model sentimen Indonesia siap pakai tanpa latih ulang; IndoBERT-base yang dilatih ulang (4 epoch untuk sentimen dan 5 untuk aspek, lr 3e-5, batch 16, panjang 64 token, 3 seed).</li>
       <li><b>Evaluasi.</b> Akurasi, macro-F1, F1 per kelas, rentang kepercayaan bootstrap 95%, dan uji McNemar untuk dua metode teratas.</li>
-      <li><b>Analisis saham.</b> Indeks sentimen harian dan mingguan, korelasi Spearman dengan return t−1 sampai t+3, uji Granger mingguan dua arah, dan studi peristiwa berita non-pasar.</li>
+      <li><b>Analisis saham.</b> Indeks sentimen harian dan mingguan, korelasi Spearman dengan return t−1 sampai t+3, uji Granger mingguan dua arah, dan studi peristiwa berita non-pasar. Semua uji diulang dengan return abnormal dari model pasar terhadap IHSG.</li>
     </ol>
   </section>
   <section class="card">
@@ -425,6 +435,7 @@ function metode() {
     <p><b>TF-IDF</b>: bobot istilah = (1 + ln tf) × idf, dengan idf = ln((1 + n) ÷ (1 + df)) + 1, lalu vektor dinormalkan L2.</p>
     <p><b>Indeks sentimen</b> hari t = (jumlah positif − jumlah negatif) ÷ jumlah judul hari t, bernilai −1 sampai +1.</p>
     <p><b>Return</b> hari t = (harga penutupan t ÷ harga penutupan t−1 − 1) × 100%.</p>
+    <p><b>Return abnormal</b> hari t = return AMMN − (α + β × return IHSG), dengan α dan β dari regresi OLS return harian AMMN atas return IHSG.</p>
   </section>
   <section class="card">
     <h2>Keterbatasan</h2>
@@ -432,7 +443,7 @@ function metode() {
       <li>Hanya judul berita, bukan isi artikel. Google News tidak memuat semua berita.</li>
       <li>Data uji ${fmt(S.eksperimen.data.uji)} judul: rentang kepercayaan masih lebar, dan aspek K3 &amp; Insiden sangat sedikit.</li>
       <li>Label data latih dibantu mesin dan hanya diperiksa sekilas, sehingga ada kemungkinan bias pelabelan.</li>
-      <li>Analisis saham belum memisahkan pengaruh IHSG dan harga tembaga atau emas dunia.</li>
+      <li>Analisis saham sudah dikoreksi dengan IHSG, tetapi belum dengan harga tembaga atau emas dunia.</li>
     </ul>
   </section>`
 }

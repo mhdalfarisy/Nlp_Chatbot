@@ -25,7 +25,7 @@ Penelitian, berurutan:
 | Langkah | Perintah | Hasil |
 |---|---|---|
 | Kumpulkan judul berita | `python penelitian/kumpul_berita.py` | `data/berita_mentah.csv` |
-| Ambil harga saham | `python penelitian/kumpul_saham.py` | `data/saham_ammn.csv` |
+| Ambil harga saham AMMN dan IHSG | `python penelitian/kumpul_saham.py` | `data/saham_ammn.csv`, `data/ihsg.csv` |
 | Bersihkan dan kelompokkan judul kembar | `python penelitian/bersihkan.py` | `data/berita.csv` |
 | Gabungkan label, bagi latih dan uji | `python penelitian/gabung_label.py` | `data/berita_label.csv`, `data/periksa_data_uji.xlsx` |
 | Tambahkan jam terbit (WIB) | `python penelitian/tambah_waktu.py` | kolom `waktu_wib` |

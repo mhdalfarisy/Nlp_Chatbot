@@ -1,6 +1,7 @@
-"""Ambil harga penutupan harian saham AMMN.JK (Bursa Efek Indonesia) dari Yahoo Finance.
+"""Ambil harga penutupan harian saham AMMN.JK dan IHSG (^JKSE) dari Yahoo Finance.
 
-Hasilnya: data/saham_ammn.csv (tanggal, close, volume, return harian dalam persen).
+Hasilnya: data/saham_ammn.csv dan data/ihsg.csv (tanggal, close, volume, return harian dalam persen).
+IHSG dipakai untuk menghitung return abnormal AMMN (return di luar gerak pasar).
 
     python penelitian/kumpul_saham.py
 """
@@ -11,12 +12,12 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'data' / 'saham_ammn.csv'
-URL = 'https://query1.finance.yahoo.com/v8/finance/chart/AMMN.JK?range=10y&interval=1d'
+URL = 'https://query1.finance.yahoo.com/v8/finance/chart/{}?range=10y&interval=1d'
+SAHAM = [('AMMN.JK', ROOT / 'data' / 'saham_ammn.csv'), ('^JKSE', ROOT / 'data' / 'ihsg.csv')]
 
 
-def main():
-    r = requests.get(URL, timeout=30, headers={'User-Agent': 'Mozilla/5.0'})
+def ambil(kode, out):
+    r = requests.get(URL.format(kode), timeout=30, headers={'User-Agent': 'Mozilla/5.0'})
     r.raise_for_status()
     res = r.json()['chart']['result'][0]
     quote = res['indicators']['quote'][0]
@@ -30,12 +31,17 @@ def main():
         ret = '' if prev is None else round((close / prev - 1) * 100, 4)
         rows.append({'tanggal': day, 'close': round(close, 2), 'volume': vol or 0, 'return_pct': ret})
         prev = close
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    with OUT.open('w', newline='', encoding='utf-8') as f:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with out.open('w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
-    print(f'{len(rows)} hari bursa, {rows[0]["tanggal"]} s.d. {rows[-1]["tanggal"]} -> {OUT}')
+    print(f'{kode}: {len(rows)} hari bursa, {rows[0]["tanggal"]} s.d. {rows[-1]["tanggal"]} -> {out}')
+
+
+def main():
+    for kode, out in SAHAM:
+        ambil(kode, out)
 
 
 if __name__ == '__main__':
