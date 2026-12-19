@@ -97,7 +97,7 @@ function buatSlide(S) {
     },
     {
       judul: 'Latar belakang',
-      html: `${kepala('Latar belakang', 'Pemberitaan AMMAN sejak IPO', 'AMMAN, penambang tembaga dan emas terbesar kedua di Indonesia, diberitakan hampir setiap hari sejak melantai di bursa pada Juli 2023.')}
+      html: `${kepala('Latar belakang', 'Pemberitaan AMMAN sejak IPO', 'AMMAN mengoperasikan Batu Hijau, tambang tembaga dan emas terbesar kedua di Indonesia, dan diberitakan hampir setiap hari sejak melantai di bursa pada Juli 2023.')}
         <ol class="s-cards s-cards--3">
           <li><b>Metode terbaik</b><span>Perbandingan kamus sentimen, pembelajaran mesin klasik, model siap pakai, dan transformer yang dilatih ulang.</span></li>
           <li><b>Aspek berita</b><span>Ketepatan model mengenali topik berita: keuangan, smelter, regulasi, lingkungan, dan K3.</span></li>
