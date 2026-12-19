@@ -43,7 +43,7 @@ Kalau jaringannya lambat, jalankan `python penelitian/eksperimen.py --lokal` sup
 
 ## Pelabelan
 
-Pedomannya ada di `penelitian/pedoman_label.md`, dan label awal tiap judul di `penelitian/label_awal/` dengan format `id sentimen aspek`. Label awal itu dibuat dengan bantuan model bahasa besar. Label data uji diperiksa manusia lewat `data/periksa_data_uji.xlsx`; setelah pemeriksaan selesai, jalankan ulang `gabung_label.py` dengan koreksinya, lalu eksperimen dan ekspor web.
+Pedomannya ada di `penelitian/pedoman_label.md`, dan label awal tiap judul di `penelitian/label_awal/` dengan format `id sentimen aspek`. Label awal itu dibuat dengan bantuan model bahasa besar. Seluruh 318 label data uji sudah divalidasi manual lewat `data/periksa_data_uji.xlsx` (0 koreksi) dan digabung dengan `gabung_label.py --uji-diperiksa`. Label data latih (947 judul) belum divalidasi manual.
 
 Situs menampilkan status pemeriksaan ini apa adanya: selama `aset/situs.json` masih menandai label sebagai usulan mesin, halaman Beranda, Data, dan Metode menyebutkan bahwa pemeriksaan belum rampung.
 

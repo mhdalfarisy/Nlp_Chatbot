@@ -3,7 +3,8 @@
   "latih": 947,
   "uji": 318,
   "sumber_label": {
-   "mesin (belum diperiksa)": 1265
+   "mesin (belum diperiksa)": 947,
+   "diperiksa manusia": 318
   },
   "sentimen_uji": {
    "positif": 154,
