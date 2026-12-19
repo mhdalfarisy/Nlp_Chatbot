@@ -1,0 +1,831 @@
+{
+ "data": {
+  "latih": 947,
+  "uji": 318,
+  "sumber_label": {
+   "mesin (belum diperiksa)": 1265
+  },
+  "sentimen_uji": {
+   "positif": 154,
+   "netral": 112,
+   "negatif": 52
+  },
+  "aspek_uji": {
+   "Keuangan & Saham": 161,
+   "Smelter & Hilirisasi": 36,
+   "Lainnya": 35,
+   "Lingkungan & Sosial": 34,
+   "Produksi & Operasi": 26,
+   "Regulasi & Ekspor": 22,
+   "K3 & Insiden": 4
+  }
+ },
+ "sentimen": {
+  "metode": {
+   "Lexicon InSet": {
+    "akurasi": 0.491,
+    "macro_f1": 0.46,
+    "ci95_macro_f1": [
+     0.398,
+     0.516
+    ],
+    "f1_per_kelas": {
+     "negatif": 0.369,
+     "netral": 0.417,
+     "positif": 0.594
+    },
+    "confusion": [
+     [
+      19,
+      24,
+      9
+     ],
+     [
+      19,
+      50,
+      43
+     ],
+     [
+      13,
+      54,
+      87
+     ]
+    ],
+    "detik": 0.4
+   },
+   "TF-IDF + LogReg": {
+    "akurasi": 0.774,
+    "macro_f1": 0.743,
+    "ci95_macro_f1": [
+     0.686,
+     0.794
+    ],
+    "f1_per_kelas": {
+     "negatif": 0.667,
+     "netral": 0.72,
+     "positif": 0.843
+    },
+    "confusion": [
+     [
+      31,
+      13,
+      8
+     ],
+     [
+      9,
+      81,
+      22
+     ],
+     [
+      1,
+      19,
+      134
+     ]
+    ],
+    "detik": 0.9
+   },
+   "Embedding multilingual + LogReg": {
+    "akurasi": 0.642,
+    "macro_f1": 0.614,
+    "ci95_macro_f1": [
+     0.554,
+     0.667
+    ],
+    "f1_per_kelas": {
+     "negatif": 0.508,
+     "netral": 0.632,
+     "positif": 0.702
+    },
+    "confusion": [
+     [
+      31,
+      11,
+      10
+     ],
+     [
+      13,
+      67,
+      32
+     ],
+     [
+      26,
+      22,
+      106
+     ]
+    ],
+    "detik": 0.1
+   },
+   "RoBERTa sentimen Indonesia (w11wo) (tanpa latih)": {
+    "akurasi": 0.368,
+    "macro_f1": 0.228,
+    "ci95_macro_f1": [
+     0.186,
+     0.273
+    ],
+    "f1_per_kelas": {
+     "negatif": 0.097,
+     "netral": 0.525,
+     "positif": 0.063
+    },
+    "confusion": [
+     [
+      3,
+      49,
+      0
+     ],
+     [
+      3,
+      109,
+      0
+     ],
+     [
+      4,
+      145,
+      5
+     ]
+    ],
+    "detik": 42.7
+   },
+   "IndoBERT fine-tune": {
+    "akurasi": 0.836,
+    "macro_f1": 0.834,
+    "ci95_macro_f1": [
+     0.785,
+     0.875
+    ],
+    "f1_per_kelas": {
+     "negatif": 0.843,
+     "netral": 0.793,
+     "positif": 0.865
+    },
+    "confusion": [
+     [
+      43,
+      7,
+      2
+     ],
+     [
+      3,
+      88,
+      21
+     ],
+     [
+      4,
+      15,
+      135
+     ]
+    ],
+    "detik": 1112.6,
+    "macro_f1_per_seed": [
+     0.84,
+     0.834,
+     0.825
+    ],
+    "macro_f1_rata2": 0.833,
+    "macro_f1_sd": 0.006
+   }
+  },
+  "urutan": [
+   "IndoBERT fine-tune",
+   "TF-IDF + LogReg",
+   "Embedding multilingual + LogReg",
+   "Lexicon InSet",
+   "RoBERTa sentimen Indonesia (w11wo) (tanpa latih)"
+  ],
+  "mcnemar_terbaik_vs_kedua": {
+   "a": "IndoBERT fine-tune",
+   "b": "TF-IDF + LogReg",
+   "hanya_a_benar": 40,
+   "hanya_b_benar": 20,
+   "p": 0.0135
+  },
+  "contoh_salah": [
+   {
+    "judul": "IPO di Bursa Efek Indonesia, Amman Mineral Internasional Berpotensi Raup Dana Segar Rp12,93 Triliun",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Berita Saham Hari Ini : Asing Borong SBN Rp10,8 Triliun Sepekan, AMMN IPO Jumbo US$715 Juta",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "MPXL Memulai Pengapalan 2.300 Ton Semen Curah Untuk Proyek Amman Mineral",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Smelter & Hilirisasi"
+   },
+   {
+    "judul": "Peroleh Pernyataan Efektif OJK, PT Amman Mineral Internasional Tbk. (AMMN) akan IPO Rp10,73 Triliun",
+    "sentimen": "positif",
+    "prediksi": "netral",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "IPO Amman Mineral Kelebihan Permintaan 13,6 Kali",
+    "sentimen": "positif",
+    "prediksi": "netral",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Analis Ini Sebut PER dan PBV Amman Mineral (AMMN) di Bawah Rata-Rata Industri",
+    "sentimen": "positif",
+    "prediksi": "netral",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Amman Mineral (AMMN) Punya Banyak Pekerjaan Rumah Usai IPO",
+    "sentimen": "negatif",
+    "prediksi": "netral",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Transformasi AMMAN Menjadi Produsen Tembaga Kelas Dunia",
+    "sentimen": "positif",
+    "prediksi": "netral",
+    "aspek": "Produksi & Operasi"
+   },
+   {
+    "judul": "UPI Lakukan Kerjasama dengan Perusahaann Amman Mineral Internasional (AMMAN)",
+    "sentimen": "positif",
+    "prediksi": "netral",
+    "aspek": "Lingkungan & Sosial"
+   },
+   {
+    "judul": "Dipimpin Agoes Projo, Geng AMMN Kompak Jadi Orang Terkaya RI",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Lainnya"
+   },
+   {
+    "judul": "Alexander Ramlie Alihkan 5,1 Miliar Saham AMMAN ke Perusahaan Asing",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Gantikan Batu Hijau, Amman Garap Cebakan Elang Tahun 2027",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Produksi & Operasi"
+   },
+   {
+    "judul": "PT Amman Smelter Inaugurated, GDP Growth Expected Not to Depend on Consumption",
+    "sentimen": "positif",
+    "prediksi": "negatif",
+    "aspek": "Smelter & Hilirisasi"
+   },
+   {
+    "judul": "IHSG Rawan Terkoreksi, Cermati Saham AMMN, ARTO, BBCA, dan PANI",
+    "sentimen": "netral",
+    "prediksi": "negatif",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "PT Amman Mineral Internasional Ungkap Pabrik di NTB Hasilkan 48% Konsentrat",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Produksi & Operasi"
+   },
+   {
+    "judul": "Strategi Amman Mineral (AMMN) Memperpanjang Usia Tambang Batu Hijau",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Produksi & Operasi"
+   },
+   {
+    "judul": "Alasan Amman Mineral (AMMN) Tak Bagi Dividen Tahun Ini",
+    "sentimen": "negatif",
+    "prediksi": "netral",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "RUPS Amman Mineral 2025, Ganti Dirut hingga Putuskan Tak Bagi Dividen",
+    "sentimen": "netral",
+    "prediksi": "negatif",
+    "aspek": "Lainnya"
+   },
+   {
+    "judul": "Menpora Dito: AMMAN Mineral Men’s World Tennis Championship 2025",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Lainnya"
+   },
+   {
+    "judul": "Tambang Elang di Sumbawa, Masa Depan Industri Tembaga dan Emas Indonesia",
+    "sentimen": "positif",
+    "prediksi": "netral",
+    "aspek": "Produksi & Operasi"
+   },
+   {
+    "judul": "Menteri Bahlil Restui Relaksasi Ekspor Konsentrat Tembaga Amman Mineral Akibat Kebakaran Smelter",
+    "sentimen": "positif",
+    "prediksi": "negatif",
+    "aspek": "Regulasi & Ekspor"
+   },
+   {
+    "judul": "Amman Ungkap Kondisi Kahar Fasilitas Smelter",
+    "sentimen": "negatif",
+    "prediksi": "netral",
+    "aspek": "K3 & Insiden"
+   },
+   {
+    "judul": "AMMN Butuh Waktu Benahi Smelter Sampai Semester I-2026",
+    "sentimen": "negatif",
+    "prediksi": "netral",
+    "aspek": "Smelter & Hilirisasi"
+   },
+   {
+    "judul": "Bahlil Dorong Konsentrat Amman Mineral Dijual ke Smelter Freeport",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Regulasi & Ekspor"
+   },
+   {
+    "judul": "AMMAN Penuhi Seluruh Kriteria The Copper Mark, Tegaskan Komitmen Produksi Tembaga Bertanggung Jawab",
+    "sentimen": "positif",
+    "prediksi": "netral",
+    "aspek": "Lingkungan & Sosial"
+   },
+   {
+    "judul": "Mandek Sejak Juli, Smelter Tembaga Amman Mulai Beroperasi Lagi",
+    "sentimen": "positif",
+    "prediksi": "negatif",
+    "aspek": "Smelter & Hilirisasi"
+   },
+   {
+    "judul": "Jelang Akhir Relaksasi Ekspor, Amman Mineral Fokus Percepat Operasi Smelter",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Smelter & Hilirisasi"
+   },
+   {
+    "judul": "Kinerja 2025 lesu, AMMN siap kembangkan proyek akbar tambang Elang",
+    "sentimen": "negatif",
+    "prediksi": "positif",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Amman Mineral Catat Penjualan Bersih US$1,8 Miliar",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "AMMAN Fokus Percepat Produksi Smelter, Belum Ajukan Perpanjangan Izin Ekspor Konsentrat",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Smelter & Hilirisasi"
+   },
+   {
+    "judul": "Direktur AMMN Irwin Wan mundur usai saham anjlok 50%",
+    "sentimen": "negatif",
+    "prediksi": "netral",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "AMMN Kembali Absen Bagi Dividen, Terima Pengunduran Diri Dua Petinggi",
+    "sentimen": "negatif",
+    "prediksi": "netral",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "AMMN: When Passive Selling Creates an Active Opportunity",
+    "sentimen": "positif",
+    "prediksi": "netral",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Adu Kuat Freeport vs Amman, Siapa Unggul di Hilirisasi Tembaga RI?",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Smelter & Hilirisasi"
+   },
+   {
+    "judul": "Babak Pembuktian Hilirisasi Tembaga, Smelter Freeport dan Amman Diuji",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Smelter & Hilirisasi"
+   },
+   {
+    "judul": "Seri Kedua M-15 Amman Mineral Men's World Tennis Championship 2026 Digelar di Bali",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Lainnya"
+   },
+   {
+    "judul": "IHSG Berpeluang Melanjutkan Reli, Analis Rekomendasikan PTRO, TPIA, ELSA, AMMN, RAJA, dan BUMI",
+    "sentimen": "positif",
+    "prediksi": "netral",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Ogah Lepas Saham AMMN, Medco (MEDC) Ungkap Prospek Emas-Tembaga",
+    "sentimen": "positif",
+    "prediksi": "negatif",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Nasib AMMN di Tangan Medco Energi",
+    "sentimen": "netral",
+    "prediksi": "negatif",
+    "aspek": "Keuangan & Saham"
+   },
+   {
+    "judul": "Lotim Terima Dividen Rp8 Miliar dari PT Amman Mineral",
+    "sentimen": "netral",
+    "prediksi": "positif",
+    "aspek": "Regulasi & Ekspor"
+   }
+  ]
+ },
+ "aspek": {
+  "metode": {
+   "TF-IDF + LogReg": {
+    "akurasi": 0.89,
+    "macro_f1": 0.817,
+    "ci95_macro_f1": [
+     0.705,
+     0.886
+    ],
+    "f1_per_kelas": {
+     "Keuangan & Saham": 0.962,
+     "Produksi & Operasi": 0.702,
+     "Smelter & Hilirisasi": 0.917,
+     "Regulasi & Ekspor": 0.864,
+     "Lingkungan & Sosial": 0.781,
+     "K3 & Insiden": 0.667,
+     "Lainnya": 0.827
+    },
+    "confusion": [
+     [
+      153,
+      2,
+      2,
+      0,
+      0,
+      0,
+      4
+     ],
+     [
+      1,
+      20,
+      0,
+      2,
+      2,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      33,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      19,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      7,
+      0,
+      0,
+      25,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      1,
+      2,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      1,
+      0,
+      31
+     ]
+    ],
+    "detik": 1.0
+   },
+   "Embedding multilingual + LogReg": {
+    "akurasi": 0.792,
+    "macro_f1": 0.705,
+    "ci95_macro_f1": [
+     0.609,
+     0.773
+    ],
+    "f1_per_kelas": {
+     "Keuangan & Saham": 0.922,
+     "Produksi & Operasi": 0.6,
+     "Smelter & Hilirisasi": 0.812,
+     "Regulasi & Ekspor": 0.679,
+     "Lingkungan & Sosial": 0.571,
+     "K3 & Insiden": 0.667,
+     "Lainnya": 0.684
+    },
+    "confusion": [
+     [
+      141,
+      6,
+      4,
+      3,
+      1,
+      1,
+      5
+     ],
+     [
+      1,
+      18,
+      0,
+      2,
+      4,
+      0,
+      1
+     ],
+     [
+      0,
+      4,
+      28,
+      2,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      18,
+      2,
+      0,
+      2
+     ],
+     [
+      1,
+      6,
+      0,
+      2,
+      18,
+      1,
+      6
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      4,
+      3,
+      0,
+      26
+     ]
+    ],
+    "detik": 0.1
+   },
+   "IndoBERT fine-tune": {
+    "akurasi": 0.893,
+    "macro_f1": 0.82,
+    "ci95_macro_f1": [
+     0.704,
+     0.89
+    ],
+    "f1_per_kelas": {
+     "Keuangan & Saham": 0.957,
+     "Produksi & Operasi": 0.714,
+     "Smelter & Hilirisasi": 0.886,
+     "Regulasi & Ekspor": 0.809,
+     "Lingkungan & Sosial": 0.833,
+     "K3 & Insiden": 0.667,
+     "Lainnya": 0.877
+    },
+    "confusion": [
+     [
+      155,
+      3,
+      2,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      3,
+      20,
+      0,
+      2,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      31,
+      4,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      19,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      5,
+      0,
+      0,
+      25,
+      0,
+      4
+     ],
+     [
+      1,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32
+     ]
+    ],
+    "detik": 1374.6,
+    "macro_f1_per_seed": [
+     0.82,
+     0.828,
+     0.786
+    ],
+    "macro_f1_rata2": 0.811,
+    "macro_f1_sd": 0.018
+   }
+  },
+  "urutan": [
+   "IndoBERT fine-tune",
+   "TF-IDF + LogReg",
+   "Embedding multilingual + LogReg"
+  ],
+  "mcnemar_terbaik_vs_kedua": {
+   "a": "IndoBERT fine-tune",
+   "b": "TF-IDF + LogReg",
+   "hanya_a_benar": 15,
+   "hanya_b_benar": 14,
+   "p": 1.0
+  }
+ },
+ "validasi_silang": {
+  "sentimen": {
+   "akurasi": 0.764,
+   "macro_f1": 0.74,
+   "ci95_macro_f1": [
+    0.713,
+    0.767
+   ],
+   "f1_per_kelas": {
+    "negatif": 0.672,
+    "netral": 0.736,
+    "positif": 0.812
+   },
+   "confusion": [
+    [
+     126,
+     43,
+     39
+    ],
+    [
+     23,
+     338,
+     83
+    ],
+    [
+     18,
+     93,
+     502
+    ]
+   ]
+  },
+  "aspek": {
+   "akurasi": 0.89,
+   "macro_f1": 0.762,
+   "ci95_macro_f1": [
+    0.717,
+    0.805
+   ],
+   "f1_per_kelas": {
+    "Keuangan & Saham": 0.956,
+    "Produksi & Operasi": 0.757,
+    "Smelter & Hilirisasi": 0.88,
+    "Regulasi & Ekspor": 0.855,
+    "Lingkungan & Sosial": 0.824,
+    "K3 & Insiden": 0.235,
+    "Lainnya": 0.824
+   },
+   "confusion": [
+    [
+     615,
+     8,
+     7,
+     0,
+     0,
+     0,
+     13
+    ],
+    [
+     4,
+     78,
+     3,
+     2,
+     8,
+     0,
+     3
+    ],
+    [
+     5,
+     7,
+     128,
+     1,
+     1,
+     0,
+     1
+    ],
+    [
+     4,
+     3,
+     2,
+     62,
+     8,
+     0,
+     1
+    ],
+    [
+     2,
+     8,
+     3,
+     0,
+     117,
+     0,
+     7
+    ],
+    [
+     0,
+     2,
+     3,
+     0,
+     5,
+     2,
+     3
+    ],
+    [
+     13,
+     2,
+     2,
+     0,
+     8,
+     0,
+     124
+    ]
+   ]
+  }
+ }
+}

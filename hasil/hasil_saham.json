@@ -1,0 +1,239 @@
+{
+ "periode": [
+  "2023-07-07",
+  "2026-12-18"
+ ],
+ "hari_bursa": 827,
+ "judul_dipakai": 1156,
+ "judul_ada_jam_terbit": 1241,
+ "korelasi_harian": {
+  "label_semua": {
+   "return_kemarin (t-1)": {
+    "rho": 0.018,
+    "p": 0.7256,
+    "n": 395
+   },
+   "return_hari_ini (t)": {
+    "rho": 0.162,
+    "p": 0.0012,
+    "n": 396
+   },
+   "return_besok (t+1)": {
+    "rho": 0.01,
+    "p": 0.8476,
+    "n": 396
+   },
+   "return_3_hari_berikutnya (t+1..t+3)": {
+    "rho": 0.006,
+    "p": 0.9103,
+    "n": 394
+   }
+  },
+  "label_non_pasar": {
+   "return_kemarin (t-1)": {
+    "rho": -0.023,
+    "p": 0.7092,
+    "n": 267
+   },
+   "return_hari_ini (t)": {
+    "rho": 0.014,
+    "p": 0.8148,
+    "n": 267
+   },
+   "return_besok (t+1)": {
+    "rho": 0.037,
+    "p": 0.5459,
+    "n": 267
+   },
+   "return_3_hari_berikutnya (t+1..t+3)": {
+    "rho": 0.012,
+    "p": 0.8428,
+    "n": 266
+   }
+  },
+  "model_semua": {
+   "return_kemarin (t-1)": {
+    "rho": -0.008,
+    "p": 0.8777,
+    "n": 395
+   },
+   "return_hari_ini (t)": {
+    "rho": 0.118,
+    "p": 0.0187,
+    "n": 396
+   },
+   "return_besok (t+1)": {
+    "rho": 0.047,
+    "p": 0.3463,
+    "n": 396
+   },
+   "return_3_hari_berikutnya (t+1..t+3)": {
+    "rho": 0.048,
+    "p": 0.3394,
+    "n": 394
+   }
+  },
+  "model_non_pasar": {
+   "return_kemarin (t-1)": {
+    "rho": -0.043,
+    "p": 0.4824,
+    "n": 270
+   },
+   "return_hari_ini (t)": {
+    "rho": -0.014,
+    "p": 0.8213,
+    "n": 271
+   },
+   "return_besok (t+1)": {
+    "rho": 0.055,
+    "p": 0.3677,
+    "n": 271
+   },
+   "return_3_hari_berikutnya (t+1..t+3)": {
+    "rho": -0.04,
+    "p": 0.5165,
+    "n": 270
+   }
+  }
+ },
+ "model_vs_label": {
+  "semua": {
+   "pearson": 0.631,
+   "hari": 397
+  },
+  "non_pasar": {
+   "pearson": 0.523,
+   "hari": 260
+  }
+ },
+ "granger_mingguan": {
+  "sentimen_semua -> return": {
+   "lag_1": 0.1574,
+   "lag_2": 0.3311
+  },
+  "return -> sentimen_semua": {
+   "lag_1": 0.8879,
+   "lag_2": 0.6585
+  },
+  "sentimen_non_pasar -> return": {
+   "lag_1": 0.7441,
+   "lag_2": 0.6778
+  },
+  "return -> sentimen_non_pasar": {
+   "lag_1": 0.6046,
+   "lag_2": 0.5498
+  },
+  "minggu": 181
+ },
+ "studi_peristiwa_non_pasar": {
+  "positif": {
+   "hari": 140,
+   "r_t": -0.224,
+   "r_t1": -0.114,
+   "car_t1_t3": 0.286
+  },
+  "negatif": {
+   "hari": 34,
+   "r_t": -0.54,
+   "r_t1": 0.019,
+   "car_t1_t3": 0.313
+  },
+  "uji_beda (Welch)": {
+   "r_t": {
+    "t": 0.44,
+    "p": 0.6606
+   },
+   "r_t1": {
+    "t": -0.18,
+    "p": 0.8545
+   },
+   "car_t1_t3": {
+    "t": -0.02,
+    "p": 0.9844
+   }
+  },
+  "rata2_return_semua_hari": 0.168
+ },
+ "peristiwa_negatif_terbesar": [
+  {
+   "hari": "2026-10-01",
+   "judul": "AMMN Nonaktifkan Komisaris M. Teguh Pamuji di Tengah Proses Hukum",
+   "n": 5,
+   "r_t": -3.1,
+   "r_t1": -2.97,
+   "car_t1_t3": 3.21
+  },
+  {
+   "hari": "2026-10-02",
+   "judul": "Komisaris Tersangkut Kasus Hukum, AMMAN Pertimbangkan Bahas Evaluasi di RUPS",
+   "n": 4,
+   "r_t": -2.97,
+   "r_t1": -0.71,
+   "car_t1_t3": 6.85
+  },
+  {
+   "hari": "2026-11-20",
+   "judul": "Wacana 70 Persen Hasil Tambang untuk Negara, Bagaimana Saham MDKA hingga AMMN?",
+   "n": 4,
+   "r_t": 0.32,
+   "r_t1": 2.53,
+   "car_t1_t3": 1.05
+  },
+  {
+   "hari": "2026-10-05",
+   "judul": "Kejagung Tetapkan Komisaris AMMAN M. Teguh Pamuji Tersangka Korupsi Nikel Kolaka",
+   "n": 3,
+   "r_t": -0.71,
+   "r_t1": 6.89,
+   "car_t1_t3": 1.15
+  },
+  {
+   "hari": "2024-11-26",
+   "judul": "Nasib Smelter dan IUPK Amman Saat Cadangan Batu Hijau Menipis - Energi",
+   "n": 2,
+   "r_t": 0.0,
+   "r_t1": 1.65,
+   "car_t1_t3": -0.78
+  },
+  {
+   "hari": "2024-11-25",
+   "judul": "Profil Tambang Tembaga Batu Hijau AMNT yang Diramal Habis 2030 - Energi",
+   "n": 2,
+   "r_t": -4.46,
+   "r_t1": 0.0,
+   "car_t1_t3": -1.05
+  },
+  {
+   "hari": "2026-09-30",
+   "judul": "Tersangka Kelima Kasus Korupsi Nikel Rp401M, Ternyata Komisaris AMMN",
+   "n": 2,
+   "r_t": 0.67,
+   "r_t1": -3.1,
+   "car_t1_t3": -6.79
+  },
+  {
+   "hari": "2026-05-11",
+   "judul": "AMMN Tersengat Isu Royalti, Harga Rontok, Pesona Repo Rp3,19 Triliun",
+   "n": 2,
+   "r_t": -1.9,
+   "r_t1": -1.45,
+   "car_t1_t3": -17.3
+  },
+  {
+   "hari": "2025-10-27",
+   "judul": "Amman Mineral (AMMN) Setop Operasi Smelter Sejak Juli karena Kondisi Kahar",
+   "n": 2,
+   "r_t": -6.19,
+   "r_t1": -4.51,
+   "car_t1_t3": -3.4
+  },
+  {
+   "hari": "2025-03-06",
+   "judul": "AMMAN Berbelasungkawa dan Investigasi Kasus Kecelakaan di Lunyuk",
+   "n": 2,
+   "r_t": 3.08,
+   "r_t1": -2.24,
+   "car_t1_t3": -8.05
+  }
+ ]
+}

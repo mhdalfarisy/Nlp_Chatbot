@@ -1,0 +1,5 @@
+model_lokal/
+hasil/cache/
+hasil/log_*.txt
+__pycache__/
+~$*

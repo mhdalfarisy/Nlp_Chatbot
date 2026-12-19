@@ -1,0 +1,1266 @@
+id,tanggal,judul,sentimen,aspek,bagian,pred_sentimen,pred_aspek
+1,2023-01-11,Konstruksi Smelter AMNT di Sumbawa Butuh 1.500 Tenaga Kerja,netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+2,2023-01-13,Pemprov NTB Dorong Tercapainya Target Penyelesaian Smelter AMMAN di NTB pada Desember 2024,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+3,2023-01-13,Pemprov NTB akan Kawal Penyelesaian Smelter AMMAN,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+4,2023-01-16,SUCOFINDO Serahkan Sertifikat SMK3 untuk PT Amman Mineral Nusa Tenggara,positif,K3 & Insiden,latih,netral,Lingkungan & Sosial
+5,2023-01-16,Amman Mineral (AMMAN) Targetkan Proyek Smelter Rampung Akhir 2024,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+6,2023-01-21,Sekjend Kementerian ESDM Sebut AMMAN Baik Baik Saja,positif,Regulasi & Ekspor,latih,positif,Lingkungan & Sosial
+7,2023-01-30,"Kolaborasi dengan Dunia Pendidikan KSB, AMMAN Tandatangani MoU Bersama Universitas Cordova",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+8,2023-02-01,Proyek Smelter AMMAN Sumbang Investasi Terbesar di NTB,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+9,2023-02-05,Terkuak! Ada Anthony Salim Cs di Balik Amman Mineral,netral,Lainnya,latih,netral,Lainnya
+10,2023-02-08,Kepolisian Diminta Usut Tuntas Insiden Kecelakaan Haul Truck di Batu Hijau,negatif,K3 & Insiden,latih,positif,Lingkungan & Sosial
+11,2023-02-13,Smelter AMMAN Dikebut Pembangunannya oleh PT AMIN,positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+12,2023-02-13,Realisasi Investasi Smelter Amman Mineral Capai 51 Persen pada Januari 2023,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+13,2023-02-16,Commissioning of second Liebherr R 9800 excavator for AMMAN,positif,Produksi & Operasi,latih,negatif,Lingkungan & Sosial
+14,2023-02-17,"Amman Mineral Internasional Digosipkan Hendak IPO, BUMI Jadi Investor Strategis",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+15,2023-02-21,Amman Mineral Internasional Mengincar Dana IPO Senilai US$ 1 Miliar,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+16,2023-02-22,Amman Mineral (AMNT) Jajaki IPO Saham US$ 1 Miliar,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+17,2023-02-22,"Amman Mineral IPO, Cari Duit Rp 15 T & Jadi Yang Terbesar",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+18,2023-02-28,"Amman Mineral Internasional Bakal IPO, Grup Salim & Afiliasi Pegang Mayoritas Saham",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+19,2023-03-06,"Dimulai dari Hulu, Amman Mineral Kurangi Emisi Karbon dengan PLTGU",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+20,2023-03-14,"Rencana IPO Amman Mineral Internasional Digosipkan Tertunda, Ini Sebabnya",negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+21,2023-03-21,"Batal Rampung Tahun Ini, Progres Pembangunan Smelter Tembaga di Sumbawa Barat Baru 51,63 Persen",negatif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+22,2023-03-21,Mega Proyek Smelter Tembaga AMMAN Beroperasi Desember 2024,netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+23,2023-03-24,"Peringati Hari Hutan Sedunia, Amman Mineral Lakukan Reklamasi Seiring Operasional Penambangan",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+24,2023-03-24,"Pembangunan Smelter Tembaga Amman Mineral Capai 51,63 Persen",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+25,2023-04-14,Salah Satu PLTS Terbesar di RI Kini Dukung Operasional Tambang Amman Mineral Lebih Hijau,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+26,2023-04-14,"Amman Mineral Operasikan PLTS 26,8 MW, Targetkan Kurangi Emisi CO2 hingga 40.000 Ton Per Tahun",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+27,2023-04-14,"Amman Mineral integrasikan PLTS 26,8 MW di Tambang Batu Hijau",positif,Lingkungan & Sosial,latih,positif,Produksi & Operasi
+28,2023-04-14,Amman Mineral Segera Operasikan PLTS Terbesar di Indonesia,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+29,2023-04-17,"Rampung pada Mei 2024, Pembangunan Smelter Amman Mineral Sudah Mencapai 56%",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+30,2023-04-17,Presdir AMNT terima penghargaan Most Popular CEO Award,positif,Lainnya,latih,netral,Lainnya
+31,2023-04-19,"AMNT Dilaporkan, Diduga Kongkalikong Sama Pemkab Bikin Bandara Mangkrak",negatif,Regulasi & Ekspor,uji,netral,Lingkungan & Sosial
+32,2023-05-08,Komisi VII DPR: Berikan Sanksi Tegas PTFI dan Amman Jika Terlambat Bangun Smelter,negatif,Regulasi & Ekspor,latih,positif,Smelter & Hilirisasi
+33,2023-05-09,"Soal Pembangunan Smelter, Bos Amman Mineral: Kami Serius",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+34,2023-05-09,Inilah Proyek Raksasa Amman Mineral Rp 45 Triliun,netral,Smelter & Hilirisasi,latih,netral,Keuangan & Saham
+35,2023-05-09,Amman Ekspansi Fasilitas Processing Plant Tambang Batu Hijau Jadi 250 Ribu Ton per Hari,positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+36,2023-05-10,"Investasi US$ 3,1 Miliar, Tiga Proyek Raksasa Amman Beroperasi Tahun Depan",positif,Smelter & Hilirisasi,latih,netral,Produksi & Operasi
+37,2023-05-10,Alexander Ramlie Jabarkan Kinerja Luar Biasa AMMAN: Mulai World-Class Efficiency Hingga Safety,positif,Produksi & Operasi,uji,netral,Lainnya
+38,2023-05-11,PT Amman Mineral's US$3 Billion Investment in Smelter and Power Plants,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+39,2023-05-22,PT MPX Raih Kontrak di Smelter Sumbawa,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+40,2023-05-22,PT MPX Logistics International Tbk (MPXL) Digandeng dalam Mega Project Amman Smelter,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+41,2023-05-22,MPX Logistics (MPXL) Raih Kontrak Pengangkutan dari Smelter Amman Mineral,netral,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+42,2023-05-22,Anak Perusahaan Power China Gandeng MPX Logistics International untuk Garap Mega Project Smelter Amman Mineral,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+43,2023-05-22,Kemenaker Segera Tinjau Rencana IPO AMMAN Mineral Buntut Banyaknya Laporan Masyarakat,negatif,Lingkungan & Sosial,latih,netral,Keuangan & Saham
+44,2023-05-22,Rencana Amman Mineral IPO Disoroti Banyak Pihak,negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+45,2023-05-23,"Kemiskinan di Sumbawa Masih Tinggi, IPO PT Amman Mineral Dipertanyakan",negatif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+46,2023-05-31,"Kembangkan Bisnis, PT Amman Mineral Internasional Tbk Umumkan Rencana Penawaran Umum Perdana Saham",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+47,2023-05-31,"Sejarah Amman Mineral, Dari Divestasi Newmont, Kini Akan Go Public",netral,Lainnya,uji,netral,Lingkungan & Sosial
+48,2023-05-31,"FOTO: Kembangkan Bisnis, Amman Mineral Umumkan Rencana IPO",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+49,2023-05-31,"Amman Mineral Internasional (AMMN) IPO Hari Ini, Simak Prospeknya",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+50,2023-05-31,Ini Rencana Pengembangan Bisnis Amman Mineral Internasional (AMMN) Setelah IPO,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+51,2023-05-31,"Amman Mineral Siap IPO Juli 2023, Bidik Dana Segar Rp12,93 Triliun",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+52,2023-05-31,"Ada Bakrie, Salim & Panigoro di Balik IPO Amman Mineral Rp12 T",netral,Keuangan & Saham,latih,netral,Lainnya
+53,2023-05-31,Amman Mineral Internasional (AMMN) Umumkan Rencana Penawaran Umum Perdana Saham,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+54,2023-05-31,"Amman Mineral (AMMN) Tawarkan Harga IPO Rp1.650-Rp1.775 per saham, Incar Rp12,9 Triliun",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+55,2023-05-31,Terungkap! Rencana di Balik IPO Amman Mineral,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+56,2023-05-31,"Amman Mineral Mau IPO Rp12,93 T, Harga Rp 1.650-Rp 1.775",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+57,2023-05-31,PT Amman Mineral Internasional menyelenggarakan Investor Gathering,netral,Keuangan & Saham,latih,netral,Lainnya
+58,2023-06-01,"IPO di Bursa Efek Indonesia, Amman Mineral Internasional Berpotensi Raup Dana Segar Rp12,93 Triliun",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+59,2023-06-01,Amman Mineral Targetkan Pembangunan Smelter Rampung pada 2024,netral,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+60,2023-06-01,"Kembangkan Bisnis, Amman Mineral Gelar IPO",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+61,2023-06-03,"Selain Smelter, AMNT Targetkan Pembangunan Bandara Tuntas 2024",netral,Lainnya,latih,netral,Smelter & Hilirisasi
+62,2023-06-13,"IPO Amman Rp1.650-Rp1.775, Layak Beli Nggak?",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+63,2023-06-19,Amman Mineral (AMMN) Tetapkan Harga IPO Rp1.695 per Saham,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+64,2023-06-20,"Berita Saham Hari Ini : Asing Borong SBN Rp10,8 Triliun Sepekan, AMMN IPO Jumbo US$715 Juta",netral,Keuangan & Saham,uji,positif,Keuangan & Saham
+65,2023-06-20,Jokowi Minta Smelter Milik Amman Mineral di Sumbawa Barat Rampung Pertengahan 2024,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+66,2023-06-20,Jokowi Kejar Smelter Amman Mineral Industri Selesai Paruh 2024,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+67,2023-06-20,"Smelter Amman Habiskan Biaya Rp7,6 T, Ditarget Rampung Mei 2024",netral,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+68,2023-06-20,Jokowi Jamin Smelter Amman Mineral di NTB Kelar 2024!,positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+69,2023-06-20,"Jokowi Tinjau Pembangunan Smelter Amman Mineral, Yakin Rampung Pertengahan 2024",positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+70,2023-06-20,"Presiden Tinjau Progress Proyek Smelter AMMAN, Optimis Rampung Pertengahan 2024",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+71,2023-06-20,Jokowi Cek Proyek Smelter Amman Mineral di NTB,netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+72,2023-06-20,Jokowi Optimistis Smelter Amman Mineral Rampung Pertengahan 2024,positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+73,2023-06-20,Penampakan Proyek Smelter Amman Mineral yang Dipantau Jokowi,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+74,2023-06-20,"Jokowi: Kalau Smelter Freeport dan Amman Mineral Rampung, RI Tak Ekspor Tembaga",netral,Regulasi & Ekspor,latih,netral,Smelter & Hilirisasi
+75,2023-06-20,Gaya Jokowi Blusukan Cek Proyek Smelter Amman Mineral di NTB,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+76,2023-06-20,Keterangan Pers Presiden Joko Widodo usai Peninjauan Smelter PT Amman Mineral Nusa Tenggara (AMNT),netral,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+77,2023-06-20,"Kunjungi Proyek Smelter Amman Mineral, Jokowi Optimistis Rampung Medio 2024",positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+78,2023-06-21,Smelter Amman Mineral Nusa Tenggara (AMNT) Ditargetkan Rampung Pertengahan 2024,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+79,2023-06-21,Presiden Jokowi Dorong Smelter Amman Mineral Nusantara Tenggara Harus Selesai Pertengahan 2024,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+80,2023-06-25,Pembangunan Smelter AMMAN Libatkan 68 Pekerja Asing,netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+81,2023-06-26,2.300 Ton Semen Proyek Amman Smelter Mulai Dikirim ke Sumbawa,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+82,2023-06-26,MPXL Memulai Pengapalan 2.300 Ton Semen Curah Untuk Proyek Amman Mineral,netral,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+83,2023-07-03,"Amman Mineral to Go Public at Rp 1,695 per Share",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+84,2023-07-03,Amman Mineral Tetapkan Harga IPO Rp 1.695 Per Saham,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+85,2023-07-03,"Amman Mineral Patok Harga IPO Rp1.695, Segini Target Dananya",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+86,2023-07-03,"Amman Mineral Tetapkan Harga IPO Rp 1.695, Bidik Dana Segar Rp 10,73 Triliun",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+87,2023-07-03,"Peroleh Pernyataan Efektif OJK, PT Amman Mineral Internasional Tbk. (AMMN) akan IPO Rp10,73 Triliun",positif,Keuangan & Saham,uji,netral,Keuangan & Saham
+88,2023-07-04,Amman Mineral Tetapkan Harga Perdana Rp 1.695 per Saham,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+89,2023-07-05,"Penawaran Saham IPO Amman Mineral (AMMN) Berakhir Hari Ini, Oversubscribed?",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+90,2023-07-06,"Hijaukan Area Bekas Tambang, Amman Gunakan Pendekatan Etnobotani dan Libatkan IPB",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+91,2023-07-06,Amman Mineral Internasional Reklamasi Bekas Tambang untuk Perbaiki Lingkungan,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+92,2023-07-06,Anthoni Salim Pegang Saham Amman Mineral (AMMN) Lewat Perusahaan Ini,netral,Lainnya,uji,netral,Keuangan & Saham
+93,2023-07-06,Fix! Ada Anthoni Salim di Balik Amman Mineral (AMMN),netral,Lainnya,latih,netral,Lainnya
+94,2023-07-06,"IPO Amman Mineral Kelebihan Permintaan 13,6 Kali",positif,Keuangan & Saham,uji,netral,Keuangan & Saham
+95,2023-07-06,IPO Jumbo Amman Mineral Gabung 4 Besar Bareng BUKA dan GOTO,positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+96,2023-07-06,Analis Ini Sebut PER dan PBV Amman Mineral (AMMN) di Bawah Rata-Rata Industri,positif,Keuangan & Saham,uji,netral,Keuangan & Saham
+97,2023-07-06,Begini Duet Keluarga Panigoro dan Salim di Amman Mineral Internasional (AMMN),netral,Lainnya,latih,netral,Lainnya
+98,2023-07-06,"Terkuak, Ini Alasan Agus Projo Jadi Pengendali Amman Mineral",netral,Lainnya,latih,netral,Lainnya
+99,2023-07-06,"IPO Amman Mineral Internasional Oversubscribed hingga 13,6 Kali",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+100,2023-07-06,"Agus Projo Pengendali, Begini Tentakel Salim di Amman Mineral",netral,Lainnya,uji,netral,Lainnya
+101,2023-07-07,"Resmi Tercatat di Papan Utama, Saham AMMN Naik ke Rp1.720",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+102,2023-07-07,Amman Mineral Internasional Optimis Pembangunan Smelter di Sumbawa Barat Rampung Mei 2024,positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+103,2023-07-07,Ternyata Ini Pemilik Amman Mineral yang Punya Harta Karun Emas Jutaan Ton,netral,Lainnya,latih,netral,Lainnya
+104,2023-07-07,"Sukses Bawa AMMN IPO, Ini Saham Tercuan Grup Salim",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+105,2023-07-07,"FOTO: Resmi Melantai di BEI, IPO Amman Mineral Internasional Terbesar di Indonesia Tahun 2023",positif,Keuangan & Saham,uji,netral,Keuangan & Saham
+106,2023-07-07,"Melantai Hari Ini, Bagaimana Posisi Amman Mineral (AMMN) di Pertambangan RI?",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+107,2023-07-07,Agoes Projosasmito hingga Anthoni Salim di Belakang Amman Mineral,netral,Lainnya,latih,netral,Lainnya
+108,2023-07-07,"Raup Dana Hampir Rp11 Triliun, BEI Sebut IPO Amman Mineral Terbesar Tahun Ini",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+109,2023-07-07,"Gelar IPO Terbesar di BEI, Begini Progres Pembangunan Smelter Amman Mineral",netral,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+110,2023-07-07,Amman Mineral (AMMN) Punya Banyak Pekerjaan Rumah Usai IPO,negatif,Keuangan & Saham,uji,netral,Keuangan & Saham
+111,2023-07-07,Amman Mineral Resmi Melantai di BEI,netral,Keuangan & Saham,uji,positif,Keuangan & Saham
+112,2023-07-07,"Resmi IPO, Kapitalisasi Pasar Amman Mineral Internasional Tembus Rp 129,45 T",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+113,2023-07-07,"Usai IPO, Amman Mineral Mau Ngapain?",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+114,2023-07-07,Ini Dia Daftar Calon Crazy Rich Baru dari IPO Amman Mineral,netral,Lainnya,latih,netral,Lainnya
+115,2023-07-07,"Jadi Pemilik, Ini Proyeksi Medco untuk Amman Mineral (AMMN)",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+116,2023-07-07,"Terbesar Sepanjang 2023, IPO Amman Mineral Mencapai Rp 10,7 Triliun",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+117,2023-07-07,Profil Amman Mineral (AMMN) IPO Hari Ini: Duet Keluarga Salim dan Panigoro,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+118,2023-07-08,"Resmi Jadi Emiten BEI, Amman Mineral (AMMN) Genjot Bisnis Tambang",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+119,2023-07-08,"Jadi IPO Terbesar 2023, Ini Profil Amman Mineral Internasional (AMMN)",netral,Keuangan & Saham,latih,netral,Lainnya
+120,2023-07-08,"Laba Amman Mineral (AMMN) Melesat, Belum Komitmen Bagi Dividen",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+121,2023-07-09,"Top! Kelar IPO, Amman Mineral Siapkan Ini",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+122,2023-07-09,Sederet Rencana Ekspansi Amman Mineral (AMMN) Usai IPO,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+124,2023-07-09,"Usai IPO, Begini Rencana Pengembangan Bisnis Amman Mineral Internasional",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+126,2023-07-11,"Peta Bisnis Raja Emas AMMN, UNTR, MDKA, ANTM, BRMS",netral,Lainnya,latih,netral,Keuangan & Saham
+127,2023-07-21,Menelusuri Grup Salim di Tambang Raksasa Amman Mineral Internasional,netral,Lainnya,latih,netral,Lainnya
+128,2023-07-24,Amman Dapat Izin Ekspor Konsentrat Tembaga Hingga Mei 2024,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+129,2023-07-24,AMNT Peroleh Izin Ekspor Konsentrat Tembaga hingga Mei 2024,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+130,2023-07-27,Transformasi AMMAN Menjadi Produsen Tembaga Kelas Dunia,positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+131,2023-07-28,"Alexander Ramlie, CEO AMMN yang Cetak IPO Terbesar 2023",netral,Lainnya,uji,positif,Keuangan & Saham
+132,2023-07-30,Amman perkuat transformasi pertambangan tembaga,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+133,2023-07-31,"Dukung Indonesia di Industri Tembaga Dunia, Amman Perkuat Transformasi",netral,Produksi & Operasi,latih,positif,Produksi & Operasi
+134,2023-08-01,Saham AMMN Grup Salim Sudah Terbang 85% Lebih Sejak IPO,positif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+135,2023-08-02,Amman Mineral (AMMN) Ungkap Info terkait audit Lapkeu,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+136,2023-08-02,"Buat Modal Kerja, Amman Mineral (AMMN) Raih Pinjaman USD350 Juta dari Perbankan",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+137,2023-08-02,"Amman Mineral Dapat Kucuran Pinjaman Rp 5,3 T",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+138,2023-08-02,"Anak Usaha Amman Mineral (AMMN) Raih Pinjaman Bank Rp5,29 Triliun",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+139,2023-08-02,Ada Update dari Amman Mineral (AMMN),netral,Lainnya,latih,netral,Lainnya
+141,2023-08-15,PT AMNT akan Setor Bagi Hasil Rp 104 Miliar September 2023,netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+142,2023-08-23,"Saham AMMN Salim Masih Ngacir, Sejak IPO Terbang 123%",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+143,2023-08-26,Daftar 103 Saham Basic Materials di Pasar Modal dari AMMN hingga INCO,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+144,2023-08-28,"Saham Amman Mineral (AMMN) Terus Menanjak meski Volatilitas Tinggi, Cek Rekomendasinya",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+145,2023-08-29,"Bukan Salim, Sosok Misterius Ini Investor Terbesar AMMN",netral,Lainnya,latih,netral,Keuangan & Saham
+146,2023-09-01,"Bukan Salim, Sosok Misterius Ini Punya Harta Rp41 T di AMMN",netral,Lainnya,latih,netral,Lainnya
+147,2023-09-05,Tawaran AMNT Membeli Bandara Sekongkang Perlu Dipertimbangkan,netral,Lainnya,latih,positif,Lainnya
+148,2023-09-12,"Amman Mineral (AMMN) Populer, Ini Rekomendasi Terbaru Sahamnya",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+149,2023-09-12,"MEDC-AMMN Lagi Dicecar & Ditato Bursa, Kok Sahamnya Ngacir?",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+150,2023-09-13,"Saham AMMN Mulai Nyerah, Ambles Lebih 2% di Sesi II",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+151,2023-09-20,"Berita Saham Hari Ini : Fed Lebih Hawkish Buat Pasar Rontok, AMMN Amankan Pasokan LNG, LOPI IPO",positif,Smelter & Hilirisasi,latih,netral,Keuangan & Saham
+152,2023-09-20,Amman Mineral (AMMN) Gandeng Pertamina untuk Pasok LNG Smelter Tembaga,positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+153,2023-09-21,Amman (AMMN) Targetkan PLTGU 450 MW Beroperasi 2024,netral,Produksi & Operasi,latih,positif,Produksi & Operasi
+154,2023-09-28,Freeport & Bos Sawit Keok! Amman Jadi Raja Baru Untuk Ini,positif,Keuangan & Saham,latih,netral,Lainnya
+155,2023-09-29,Ini Dia Laporan Lengkap Kinerja Amman Mineral pada Semester Pertama 2023,netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+156,2023-09-29,AMMAN Raih Penghargaan Subroto Award 2023,positif,Lainnya,latih,positif,Lainnya
+157,2023-09-30,"Amman Mineral (AMMN) Cetak Laba Bersih Rp 1,8 Triliun",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+158,2023-10-03,Beda Nasib Amman & Freeport yang Terimbas Penundaan Izin Ekspor,negatif,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+159,2023-10-04,"Saham AMMN Terbang, Agoes Projo Cuan Rp42 T!",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+160,2023-10-04,"Amman Mineral Masih Bisa Raup Laba Rp1,83 Triliun Meski Ada Pembatasan Ekspor",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+161,2023-10-06,UPI Lakukan Kerjasama dengan Perusahaann Amman Mineral Internasional (AMMAN),positif,Lingkungan & Sosial,uji,netral,Lainnya
+162,2023-10-07,"Saham AMMN Meroket, Harta Agoes Projo Bertambah Jadi Rp42 T",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+163,2023-10-16,"3 Direksi Asing Amman Mineral (AMMN) Borong Saham Rp670,39 M",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+164,2023-10-17,Tiga Direksi Amman Mineral Borong Saham Rp 670 M di Bawah Harga Pasar,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+165,2023-10-18,"BREN dan AMMN Newbie di 10 Big Caps, Bisa Sampai Kapan?",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+167,2023-10-29,"Tak Cuma Pembangkit Listrik, Amman Mineral Manfaatkan Lahan PLTS untuk Budidaya Tumbuhan",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+168,2023-10-30,Cermati Strategi Ekspansi Amman Mineral (AMMN) dari Hulu ke Hilir,netral,Smelter & Hilirisasi,latih,netral,Keuangan & Saham
+169,2023-10-30,Pembangunan Smelter Amman Mineral di KSB Capai 70 Persen,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+170,2023-10-30,Ini Kemajuan Smelter Tembaga Amman Mineral (AMMN),netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+171,2023-10-30,"Gelontorkan USD 3,48 M, AMMAN Ekspansi Besar-besaran Bangun Smelter hingga PLTGU",positif,Smelter & Hilirisasi,latih,netral,Produksi & Operasi
+172,2023-10-31,"Laba Bersih Amman Mineral Rp 995,84 M di Kuartal III 2023, Terpangkas 91,57%",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+173,2023-11-01,Inilah Langkah Pengembangan Amman Mineral Internasional Dari Hulu Ke Hilir,netral,Smelter & Hilirisasi,uji,positif,Lainnya
+174,2023-11-01,"AP Investment borong 5 miliar lembar saham Amman Mineral Internasional (AMMN), kini kendalikan 15,47% saham",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+175,2023-11-01,"Amman Mineral Kantongi Laba Bersih USD 62,67 Juta, Susut 91% hingga Kuartal III 2023",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+176,2023-11-01,"AMMAN Bukukan Penjualan USD 570 Juta, Progres Smelter Tembaga Mencapai 67,1 Persen",netral,Keuangan & Saham,latih,positif,Smelter & Hilirisasi
+177,2023-11-02,AMMAN Mineral Punya PLTS Terbesar di RI: Panen Listrik dan Semangka Sekaligus,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+178,2023-11-02,"Misteri Amman Mineral (AMMN), Laba Ambles Tapi Saham Terbang",netral,Keuangan & Saham,uji,positif,Keuangan & Saham
+179,2023-11-02,"Sosok Alexander Ramlie, Bos AMMN yang Hartanya Naik Rp 35,7 T",netral,Lainnya,latih,netral,Lainnya
+180,2023-11-03,Efek Besar IPO Amman (AMMN) Bagi Medco (MEDC),netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+181,2023-11-08,Pembangunan Bandara PT Amman Ditargetkan Rampung 2025,netral,Lainnya,latih,netral,Lainnya
+182,2023-11-11,Saham AMMN Bergerak di Bidang Apa?,netral,Keuangan & Saham,uji,negatif,Keuangan & Saham
+184,2023-11-15,Universitas Gadjah Mada dan PT Amman Mineral Nusa Tenggara Jalin Kerja Sama,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+185,2023-11-15,"AMMN-ARTO-EMTK Masuk Indeks MSCI, Sahamnya Terbang",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+186,2023-11-16,"Amman Mineral (AMMN) Geser INCO Masuk Indeks MSCI, Intip Prospek Sahamnya",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+187,2023-11-20,AMMAN Tegaskan Komitmen Jadi Produsen Tembaga dan Emas Terkemuka,netral,Produksi & Operasi,latih,positif,Produksi & Operasi
+188,2023-11-27,"Perkuat Penyelenggaran Kabupaten Layak Anak, AMMAN Tandatangani Perjanjian Kerja Sama Pembangunan RPTRA dengan Pemerintah KSB",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+189,2023-11-30,Universitas Gadjah Mada and PT Amman Mineral Nusa Tenggara Strengthen Collaboration,positif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+190,2023-12-01,"Resmi Masuk Indeks MSCI, Kok Saham AMMN Ambles Parah?",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+191,2023-12-05,Ketua DPRD Sumbawa Desak Amman Mineral Terbuka soal Progres Eksplorasi di Blok Elang,negatif,Regulasi & Ekspor,latih,netral,Produksi & Operasi
+192,2023-12-07,"Dipimpin Agoes Projo, Geng AMMN Kompak Jadi Orang Terkaya RI",netral,Lainnya,uji,positif,Keuangan & Saham
+193,2023-12-08,2 Orang Ini Masuk Daftar Orang Terkaya Indonesia berkat IPO Amman Mineral,netral,Lainnya,latih,netral,Lainnya
+194,2023-12-08,"Berkat Amman Mineral (AMMN), 2 Sosok Ini Masuk Daftar Orang Terkaya Bareng Anthoni Salim",netral,Lainnya,latih,netral,Lainnya
+195,2023-12-12,"Analisis Saham Pilihan: ISAT, AMMN Hingga BFIN",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+196,2024-01-11,"Sepanjang Kuartal IV 2023, AMMAN Alokasikan Biaya Eksplorasi Sebesar USD6,27 Juta",netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+197,2024-01-12,267 Perusahaan Sub kontraktor PT Amman Belum Kantongi Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) Kabupaten Sumbawa Barat,negatif,Regulasi & Ekspor,latih,positif,Lingkungan & Sosial
+198,2024-01-15,Dua pelaku penipuan pengadaan BBM PT Amman Mineral dari Sumbawa dan Jatim ditangkap,netral,Lainnya,latih,positif,Lingkungan & Sosial
+199,2024-02-02,"Borong 15 miliar lembar saham Amman Mineral (AMMN), Medco Energi Internasional kontrol 20,92% saham",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+200,2024-02-05,Pembangunan smelter tembaga Amman di NTB sudah 76 persen,netral,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+201,2024-02-05,"Rampung Mei 2024, Begini Progres Pembangunan Smelter AMMAN",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+202,2024-02-05,"Terbesar Dunia, Apa Kabar Proyek Katoda Tembaga Freeport & Amman?",netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+203,2024-02-05,"Keren, Kemajuan Smelter Tembaga AMMAN Lampaui Target",positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+204,2024-02-05,"Pembangunan Smelter Amman Capai 76 Persen, Uji Fungsi Mulai Juni 2024",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+205,2024-02-06,Amman Mineral Internasional Harap Pembangunan Smelter Selesai Mei 2024,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+206,2024-02-06,Smelter Amman Mineral Sudah Capai 76%,netral,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+207,2024-02-08,"Ada Aksi Konkret, Saham AMMN Terus Menguat",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+208,2024-02-20,PT AMNT Setor Dana Bagi Hasil Keuntungan Bersih ke NTB Sebesar Rp 432 Miliar,netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+209,2024-02-21,"Gantikan Batu Hijau, Amman Mineral (AMMN) Bidik Eksploitasi Cebakan Elang",netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+210,2024-02-21,Ratusan Miliar Dana Bagi Hasil Tambang AMNT Dibagi-bagi ke 11 Pemda,netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+211,2024-02-24,Membangun Kesejahteraan Jangka Panjang Melalui Komitmen K3 di Tambang Batu Hijau,positif,K3 & Insiden,latih,positif,Produksi & Operasi
+213,2024-02-29,"Amman Mineral (AMMN) Sahamnya Cetak Rekor, Ada Apa?",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+214,2024-03-01,Disnakertrans KSB Perjuangkan Nasib Eks Karyawan PT AMNT,negatif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+215,2024-03-06,"Dukung Pembangunan Daerah, AMMAN Setorkan Dana Bagi Hasil Porsi Daerah Rp 437 Miliar",netral,Regulasi & Ekspor,uji,netral,Regulasi & Ekspor
+216,2024-03-06,Amman setor dana bagi hasil ke NTB Rp437 miliar,netral,Regulasi & Ekspor,uji,netral,Regulasi & Ekspor
+217,2024-03-07,Anak Usaha AMMN Setor Dana Bagi Hasil Rp 437 Miliar ke NTB,netral,Regulasi & Ekspor,uji,netral,Regulasi & Ekspor
+218,2024-03-07,Amman Mineral Setor Dana Bagi Hasil Rp437 Miliar untuk Pemprov NTB,netral,Regulasi & Ekspor,uji,netral,Regulasi & Ekspor
+219,2024-03-18,AMMAN bentuk satgas PPKS dukung kesetaraan dan tempat kerja aman bagi karyawan,positif,Lingkungan & Sosial,latih,negatif,Lingkungan & Sosial
+220,2024-03-21,AMMAN Sumbang Pajak Terbesar bagi Sumbawa dan KSB,positif,Regulasi & Ekspor,latih,positif,Lingkungan & Sosial
+221,2024-03-27,"Laba Bersih Amman Mineral Ambles 76,44 Persen, Ini Penyebabnya",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+222,2024-03-27,"Laba Amman Mineral (AMMN) Salim Anjlok 54,36%, Ini Penyebabnya",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+223,2024-03-27,"Amman Mineral (AMMN) Raup Laba Bersih Rp 3,99 T di 2023, Anjlok 76,94 Persen",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+224,2024-03-28,"Amman Mineral (AMMN) Beberkan Kinerja, Target, hingga Capex Bernilai Jumbo",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+225,2024-03-28,"Amman Mineral Gelontorkan Capex USD2 Miliar di 2024, Ini Rincian Penggunaanya",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+226,2024-03-28,Ini Alasan Produksi Tembaga dan Emas AMMAN Jeblok Sepanjang Tahun 2023,negatif,Produksi & Operasi,uji,positif,Produksi & Operasi
+227,2024-03-29,"Harus Rampung Mei 2024, Sampai Mana Progres Pembangunan Smelter Tembaga dan Pemurnian Emas AMMAN?",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+228,2024-03-29,"Terdampak Cuaca Ekstrem, Produksi Emas dan Tembaga AMMN 2023 Terkikis 30 Persen Lebih",negatif,Produksi & Operasi,latih,positif,Produksi & Operasi
+229,2024-03-30,"SKK Migas Pastikan Pasokan Gas untuk Smelter Freeport, Amman dan Vale Sudah Diamankan",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+233,2024-04-12,"Amman Mineral Gelontorkan USD 6,38 Juta untuk Eksplorasi di Kuartal 1 2024",netral,Produksi & Operasi,uji,netral,Produksi & Operasi
+234,2024-04-23,Pemanfaatan Teknologi Tingkatkan Efektivitas Reklamasi Tambang AMMAN,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+235,2024-04-23,Amman efektifkan program reklamasi dengan manfaatkan teknologi terkini,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+236,2024-04-24,"Harga Tembaga Menggila, 5 Saham Ini Bisa Buat Anda Cuan: AMMN - ANTM",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+237,2024-04-25,Amman Mineral siap dukung kontingen NTB di PON Aceh-Sumut 2024,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+238,2024-04-25,"Masuk Indeks LQ45, Saham AMMN dan ISAT Melambung",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+240,2024-04-30,"Amman (AMMN) Gelar RUPST Juni 2024, Ini Penjelasan Soal Dividen",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+241,2024-05-06,Data Kinerja Keuangan Amman Mineral (AMMN) pada Kuartal I/2024,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+242,2024-05-15,Smelter Tembaga Amman Bakal Produksi Penuh di Kuartal I 2025,netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+243,2024-05-16,"Tren Bullish Tembaga, Saham MDKA vs AMMN, Pilih Mana?",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+244,2024-05-28,Waspada Berbalik Arah Usai Saham Amman Mineral (AMMN) Capai All Time High,negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+245,2024-05-29,"Harga Saham Amman (AMMN) Sempat Sentuh Rp 15.000, Simak Rekomendasi Berikut",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+246,2024-05-29,Waspada Pembalikan Arah Saham AMMN Usai Harga Melejit,negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+247,2024-05-31,"Smelter Amman Masuk Tahap Commissioning, Produksi Semester II 2024",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+248,2024-06-01,Proyek Smelter Amman Mineral (AMMN) Masuki Tahap Komisioning,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+249,2024-06-02,Proyek Smelter Anak Usaha Amman Mineral Masuk Tahap Komisioning,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+250,2024-06-02,Proyek Smelter Tembaga Amman Mineral (AMMN) Masuk Tahap Komisioning,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+251,2024-06-04,Proyek Smelter AMMAN di NTB Masuk Tahap Komisioning,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+252,2024-06-04,Smelter Tembaga Amman Mineral Masuk Tahap Commissioning,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+253,2024-06-05,"Masuk Tahap Komisioning, Smelter Amman Ditarget Produksi Semester II-2024",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+254,2024-06-06,Update mengenai Amman Mineral (AMMN),netral,Lainnya,latih,netral,Keuangan & Saham
+255,2024-06-09,"Bedah Saham AMMN, Prospek 2024 Amat Cerah Seiring Ekspansi Strategis",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+256,2024-06-24,"Usai Ada Keputusan Ini, Saham Amman Mineral (AMMN) Anjlok",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+257,2024-06-25,"Amman Mineral (AMMN) Blak-blakan Terkait Transaksi Saham Rp17,44 T",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+258,2024-06-25,"Crossing Saham AMMN Rp17,44T, Manajemen Amman Mineral Jelaskan Ini",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+259,2024-06-25,"Dirut Amman Mineral, Alexander Ramlie, Konfirmasi Transaksi Saham Rp 16,95 T",netral,Keuangan & Saham,uji,netral,Lainnya
+260,2024-06-25,Amman Mineral Internasional Executes $1 Billion Share Transfer for President Director's Estate Planning,netral,Keuangan & Saham,latih,netral,Lainnya
+261,2024-06-25,"Profil Alexander Ramlie, Orang Terkaya ke-10 dari Amman Mineral (AMMN) yang Boyong Asetnya Rp50 T ke Luar Negeri",netral,Lainnya,latih,netral,Lainnya
+262,2024-06-25,Dirut Alihkan Saham Amman Mineral (AMMN) ke Perusahaan Asing,netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+263,2024-06-26,"Alexander Ramlie Alihkan 5,1 Miliar Saham AMMAN ke Perusahaan Asing",netral,Keuangan & Saham,uji,negatif,Lainnya
+264,2024-06-26,"Alasan Bos AMMN Crossing Saham Jumbo Rp 17,4 Triliun",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+265,2024-07-02,Ini Sosok 2 Orang Terkaya RI yang Kompak Borong Saham AMMN,positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+266,2024-07-03,"Direktur Utama dan Komisaris Amman Mineral Beli Saham AMMN, Segini Nilainya",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+267,2024-07-05,"Amman (AMMN) Dikabarkan Cari Dana Rp24,43 T Buat Ekspansi Tambang",netral,Keuangan & Saham,latih,netral,Produksi & Operasi
+268,2024-07-07,"Amman (AMMN) Disebut Cari Pinjaman Rp24,47 Triliun untuk Ekspansi Tambang",netral,Keuangan & Saham,latih,netral,Produksi & Operasi
+269,2024-07-10,PT Amman Mineral Nusa Tenggara Terus Mengembangkan Potensi Pariwisata di NTB,positif,Lingkungan & Sosial,latih,positif,Lainnya
+270,2024-07-10,"Amman Dikabarkan Mau Ekspansi Tambang, Bakal Saingi Freeport?",netral,Produksi & Operasi,uji,netral,Produksi & Operasi
+271,2024-07-10,"Amman Dikabarkan Mau Ekspansi Tambang, Bakal Saingi Freeport? - Energi",netral,Produksi & Operasi,uji,netral,Produksi & Operasi
+272,2024-07-11,"Amman (AMMN) Bangun Bandara, Intip Progres Terkini",netral,Lainnya,latih,netral,Lainnya
+273,2024-07-11,"Amman Mineral Punya Prospek Tambang Jumbo Belum Terjamah, Ini Isi Kandungannya",positif,Produksi & Operasi,latih,netral,Lingkungan & Sosial
+274,2024-07-12,"Bos AMNT Rachmat Makkasau, Smelter Amman, dan Proyek Elang",netral,Lainnya,latih,netral,Smelter & Hilirisasi
+276,2024-07-13,"Smelter Tembaga Amman Sudah 95,5%, Mulai Produksi Kuartal IV-2024",netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+277,2024-07-13,"Progres Smelter AMNT Capai 95,5 Persen, Ditarget Beroperasi Kuartal IV 2024",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+278,2024-07-13,"Smelter AMNT Ditarget Mulai Produksi Kuartal IV-2024, Progres Capai 95,5 Persen",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+279,2024-07-13,"Gantikan Batu Hijau, Amman Garap Cebakan Elang Tahun 2027",netral,Produksi & Operasi,uji,netral,Produksi & Operasi
+280,2024-07-15,Smelter Amman Mineral Mulai Produksi di Kuartal IV 2024,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+281,2024-07-16,"Beroperasi di Kuartal IV 2024, Smelter Tembaga Amman Mineral Mulai Tahap Komisioning",positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+282,2024-07-16,Update Amman Mineral (AMMN) soal Proyek Smelter Tembaga di NTB,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+283,2024-07-16,DPR RI kunjungi PT AMMAN pantau kemajuan proyek smelter tembaga,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+284,2024-07-17,Smelter Tembaga AMMAN di Sumbawa Barat Penuhi Syarat TKDN,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+285,2024-07-18,"Hatta Taliwang: AMNT Terlalu Abai, Urusan Pasir Saja Perusahaan Luar yang Kerjakan -",negatif,Lingkungan & Sosial,uji,positif,Lainnya
+286,2024-07-24,"Saham AMMN Menguat 1,73% Saat IHSG Koreksi, Segini Transaksinya",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+287,2024-07-25,Amman Mineral Kantongi Izin Ekspor Konsentrat Tembaga hingga Desember 2024,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+288,2024-07-26,"Amman Mineral (AMMN) Kantongi Izin Ekspor Konsentrat Tembaga, Segini Kuotanya",positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+289,2024-07-26,AMNT Dapat Izin Ekspor Konsentrat Tembaga hingga Desember 2024,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+290,2024-07-26,"Pembangunan Smelter Sesuai Target, Amman Mineral Dapat Izin Ekspor Konsentrat hingga 31 Desember 2024",positif,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+291,2024-07-26,Amman Mineral Pockets Export Permits For Copper Concentrat Until December 2024,positif,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+292,2024-07-26,AMMN Milik Keluarga Panigoro dan Grup Salim Cetak Laba USD475 Juta di Semester I 2024,positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+293,2024-07-29,Laba Amman Mineral (AMMN) Meroket 300% Berkat Tambang Batu Hijau,positif,Keuangan & Saham,latih,positif,Produksi & Operasi
+294,2024-08-01,Setoran Amman Mineral Topang Laba MEDC Naik 68 Persen di Semester I 2024,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+295,2024-08-08,"Mejeng di Festival LIKE 2, AMMAN Pamer Upaya Jaga Lingkungan-Genjot Wisata",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+296,2024-08-08,AMMAN Pamer Upaya Jaga Lingkungan di Festival LIKE 2,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+297,2024-08-09,Perusahaan Tambang AMMAN Terima Penghargaan The Copper Mark,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+298,2024-08-09,Amman earns The Copper Mark certification for Batu Hijau mine,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+299,2024-08-09,Perusahaan Tambang AMMAN Hutankan Kembali Area Bekas Tambang,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+300,2024-08-09,"Profil Agoes Projosasmito, Orang Terkaya Ke-6 di Indonesia Kantongi Rp3 Triliun Saham AMMN",netral,Lainnya,latih,negatif,Keuangan & Saham
+301,2024-08-09,"Lestarikan Alam, AMMAN Pakai Teknologi Modern buat Efektivitas Reklamasi",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+302,2024-08-10,AMMAN Majukan Wisata Bahari Sumbawa Barat Jadi Surga buat Peselancar,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+303,2024-08-10,"Jadikan Gili Balu Daerah Wisata, Ini Upaya AMMAN Jaga Kelestariannya",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+304,2024-08-11,AMMAN Kenalkan Sederet Upaya Jaga Kelestarian Lingkungan ke Menteri LHK,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+305,2024-08-12,"Saham AMMN Bergerak Volatil Akibat Outflow Asing, Masih Berpotensi Menguat Lagi?",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+306,2024-08-12,Smelter AMNT di NTB Bakal Hasilkan 18 Ton Emas Batangan Per Tahun,positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+307,2024-08-27,"Resmi Mundur dari Amman, Ahmad Salim Siap Bertarung di Pilkada KSB",netral,Lainnya,latih,netral,Lainnya
+308,2024-08-27,Detail Pihak yang Menyerap Crossing Saham AMMN Rp26 T,netral,Keuangan & Saham,uji,negatif,Keuangan & Saham
+309,2024-08-29,"Pengendali Amman Mineral (AMMN), Agus Projosasmito Lepas 10 Juta Saham",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+310,2024-08-29,"Agus Projo Jual Saham AMMN 10 Juta Lembar, Ini Alasannya",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+311,2024-09-09,AMMAN masuk daftar perusahaan paling terpercaya di dunia,positif,Lainnya,latih,positif,Lainnya
+312,2024-09-09,Foto : Amman Mineral Masuk Daftar Perusahaan Paling Tepercaya di Dunia Versi Newsweek,positif,Lainnya,latih,positif,Lainnya
+313,2024-09-09,AMMAN Mineral Masuk Daftar Perusahaan Paling Terpercaya di Dunia,positif,Lainnya,latih,positif,Lainnya
+314,2024-09-09,Amman Mineral Masuk Daftar Perusahaan Paling Tepercaya di Dunia Versi Newsweek,positif,Lainnya,latih,positif,Lainnya
+315,2024-09-11,PLN Pasok Listrik untuk Bandara Khusus PT Amman Mineral Nusa Tenggara,netral,Lainnya,latih,positif,Lainnya
+316,2024-09-11,PLN NTB aliri listrik bandara khusus PT Amman Mineral di Sumbawa Barat,netral,Lainnya,latih,positif,Lainnya
+317,2024-09-12,PT Amman Mineral Jadi Pilot Project Implementasi Bisnis dan HAM di NTB,positif,Lingkungan & Sosial,latih,netral,Lainnya
+318,2024-09-19,Jokowi Resmikan Smelter Amman Mineral di Sumbawa Pekan Depan,positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+319,2024-09-22,Presiden Jokowi dijadwalkan meresmikan smelter AMNT di NTB Senin,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+320,2024-09-23,"Jokowi Resmikan Smelter Amman Rp21 T, Terbesar Setelah Freeport",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+321,2024-09-23,"Smelter AMMAN di NTB Diresmikan, Salah Satu Proyek Tercepat di Dunia",positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+322,2024-09-23,Jokowi Launches Amman Mineral’s $1.4 Billion Copper Smelter in W. Sumbawa,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+323,2024-09-23,"9 Fakta Megaproyek Smelter Amman & Freeport, Telan Investasi Rp79 Triliun",netral,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+324,2024-09-23,"Smelter Amman Serap 37 Ribu Pekerja, 98 Persen Warga Lokal",positif,Lingkungan & Sosial,latih,positif,Smelter & Hilirisasi
+325,2024-09-23,Presiden Jokowi Resmikan Smelter Tembaga dan Pemurnian Logam Mulia di Sumbawa Barat,positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+326,2024-09-23,Jokowi Resmikan Smelter Tembaga Amman Mineral Senilai Rp21 Triliun,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+327,2024-09-23,Pj Gubernur NTB Dampingi Presiden Jokowi Resmikan Smelter PT. AMNT,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+328,2024-09-23,"Smelter Amman Murni Punya Orang RI, Bahlil: No Asing, No Aseng!",positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+329,2024-09-23,"Presiden Joko Widodo Resmikan Smelter PT Amman Mineral dan PT Freeport Indonesia, Dorong Hilirisasi Industri Tembaga",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+330,2024-09-24,"Buktikan Hilirisasi, Jokowi Resmikan Smelter Freeport & Amman dalam Sehari",positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+331,2024-09-24,"Smelter Amman Tuntas dalam 14 Bulan, Diklaim Proyek Tercepat di Dunia",positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+332,2024-09-24,Presiden Joko Widodo Resmikan Smelter Tembaga dan Pemurnian Logam Mulia PT Amman Mineral Internasional,positif,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+333,2024-09-24,Presiden Joko Widodo Resmikan Smelter Tembaga dan Pemurnian Logam Mulia AMMAN,positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+334,2024-09-24,Pembangunan Smelter Amman Mineral Diklaim Tercepat di Dunia,positif,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+335,2024-09-24,"Presiden Resmikan Smelter Amman Mineral, Berharap Mampu Beri Efek Berganda bagi Perekonomian",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+336,2024-09-24,"PT Amman Smelter Inaugurated, GDP Growth Expected Not to Depend on Consumption",positif,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+337,2024-09-25,"Kementerian ESDM RI - Media Center - Galeri Foto - Menteri ESDM Mendampingi Presiden Joko Widodo Meresmikan Smelter Katoda Tembaga dan Smelter Precious Metal Refinery PT Amman Mineral Nusa Tenggara di Kabupaten Sumbawa Barat, Provinsi",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+338,2024-09-26,"Menguak Investasi Freeport dan Amman, Segini Biaya Bangun Smelter di NTB dan Gresik",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+339,2024-09-26,"Reklamasi Tambang AMMAN, Menyatukan Lingkungan dan Ekonomi",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+340,2024-09-26,"📈 Evaluasi Minor IHSG: Bobot AMMN Naik, BBRI Turun",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+341,2024-09-27,"Alexander Ramlie Dkk Jual Beli AMMN Rp1,01 Triliun Harga Diskon",netral,Keuangan & Saham,latih,negatif,Keuangan & Saham
+342,2024-09-27,Bos Amman Mineral (AMMN) Borong 105 Juta Saham di Harga Rp 9.631,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+343,2024-09-27,Bos Amman Mineral Borong Saham 4 Direkturnya Dengan Harga Diskon,netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+344,2024-10-03,Begini Strategi AMMN Terapkan Prinsip Berkelanjutan dalam Operasional Tambang,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+345,2024-10-09,Dana Bagi Hasil dari PT. AMNT ke Pemprov NTB Menyusut jadi Rp115 Miliar,negatif,Regulasi & Ekspor,uji,netral,Regulasi & Ekspor
+346,2024-10-10,"Kementerian ESDM RI - Media Center - Photo Gallery - Menteri ESDM Mendampingi Presiden Joko Widodo Meresemikan Smelter Katoda Tembaga dan Smelter Precious Metal Refinery PT Amman Mineral Nusa Tenggara di Kabupaten Sumbawa Barat, Provi",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+347,2024-10-11,Sepak Bola AMMAN Tumbuhkan Optimisme Anak Penyandang Disabilitas KSB,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+348,2024-10-15,"Sinyal Cuan Saham Ini Menyala Akibat Program Prabowo, Ada JPFA, ULTJ, CTRA, BBTN, ANTM hingga AMMN",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+349,2024-10-16,"Saham AMMN Balik ke Rp 10.000, Seminggu Melejit 10%",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+350,2024-10-21,"Lobar Dapat Bagi Hasil Perusahaan Tambang PT AMNT Rp16,9 Miliar",netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+351,2024-10-31,"Kunjungi Tiga Kecamatan, Pjs Bupati Lihat Perkembangan UMKM Binaan Amman Mineral",positif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+352,2024-10-31,Smelter tembaga dan pemurnian logam mulia PT AMNT di Sumbawa Barat,netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+353,2024-11-01,"Medco Energi Raih Laba Bersih US$273,37 Juta, Hampir Setengah Kontribusi Amman",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+354,2024-11-02,Unram and PT Amman Mineral Nusa Tenggara Collaborate for Sustainable Mining Research,positif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+355,2024-11-02,Unram dan PT AMMAN Mineral Nusa Tenggara Berkolaborasi untuk Riset Pertambangan Berkelanjutan,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+356,2024-11-15,"Norfolk jadi Pengendali Baru Amman Mineral (AMMN), Serap Right Issue Perusahaan Anthoni Salim Cs",netral,Keuangan & Saham,latih,netral,Lainnya
+357,2024-11-22,"Tembaga Amman di Tambang Batu Hijau Disebut Habis 2030, ESDM Cek",negatif,Produksi & Operasi,latih,positif,Produksi & Operasi
+358,2024-11-23,Profil Tambang Tembaga Batu Hijau AMNT yang Diramal Habis 2030 - Energi,negatif,Produksi & Operasi,latih,netral,Produksi & Operasi
+359,2024-11-23,Profil Tambang Tembaga Batu Hijau AMNT yang Diramal Habis 2030,negatif,Produksi & Operasi,latih,netral,Produksi & Operasi
+360,2024-11-26,Nasib Smelter dan IUPK Amman Saat Cadangan Batu Hijau Menipis - Energi,negatif,Produksi & Operasi,latih,positif,Smelter & Hilirisasi
+361,2024-11-26,Rencana Amman Usai Tambang Tembaga Batu Hijau Habis 2030,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+362,2024-11-26,Nasib Smelter dan IUPK Amman Saat Cadangan Batu Hijau Menipis,negatif,Produksi & Operasi,latih,positif,Smelter & Hilirisasi
+363,2024-11-28,Bos Emiten Tambang Emas (AMMN) Alexander Ramlie Borong Saham Rp13 M,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+364,2024-11-28,"Beli 1,41 Juta Saham AMMN, Bos Amman Mineral Internasional Rogoh Kocek Segini",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+365,2024-11-28,"Amman Mineral Cetak Laba Bersih Rp 11,43 Triliun sampai September 2024",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+366,2024-11-28,"Ditopang Penjualan Emas, Laba Amman Mineral Melesat 958 Persen Jadi Rp 11,42 T",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+367,2024-11-30,Produksi Amman Mineral Cetak Rekor Tertinggi,positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+368,2024-12-02,"IHSG Rawan Terkoreksi, Cermati Saham AMMN, ARTO, BBCA, dan PANI",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+369,2024-12-05,"Hoaks, Rekrutmen Karyawan Perusahaan Tambang PT AMMAN",netral,Lainnya,latih,netral,Lingkungan & Sosial
+370,2024-12-10,AMMAN-Pemkab Sumbawa Barat Dukung Surfing Jadi Ekskul Baru di Sekolah,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+372,2024-12-24,"Smelter Tembaga di Dunia Banyak Kolaps, Amman (AMMN) Terdampak?",netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+373,2025-01-03,"Sesuai Aturan, Ekspor Konsentrat Freeport-Amman Berhenti Per 1 Januari",negatif,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+374,2025-01-24,Polda NTB dan PT. AMNT Perkuat Kerja Sama Keamanan Obvitnas,netral,Lainnya,latih,netral,Lingkungan & Sosial
+375,2025-01-31,"AMMAN Berikan Program Pendampingan Intensif, Sekolah Ini Sukses Ubah Sampah Jadi ‘Cuan’",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+376,2025-02-02,"Profil Agoes Projosasmito (Komisaris AMMN): Agama, Karier, Bisnis, Kekayaan, dan Fakta Menarik",netral,Lainnya,latih,netral,Lainnya
+377,2025-02-07,MT Lady Eva: Kapal Raksasa yang Membawa Sumber Energi Bersih ke Tambang AMMAN,positif,Lingkungan & Sosial,uji,positif,Produksi & Operasi
+378,2025-02-07,PT AMMAN Sukses Uji Coba Sandar Kapal LNG Raksasa MT Lady Eva di Pelabuhan Benete,positif,Produksi & Operasi,uji,positif,Lingkungan & Sosial
+379,2025-02-07,"Kapal LNG Besar Berlabuh di Benete, AMMAN Mantapkan Langkah Menuju Energi Bersih",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+380,2025-02-08,"Langkah Besar Amman Mineral untuk Energi Bersih, LNG Gantikan Batu Bara di Tambang",positif,Lingkungan & Sosial,uji,positif,Produksi & Operasi
+381,2025-02-08,"Kapal Tanker LNG Raksasa MT Lady Eva Berhasil Sandar, Amman Mineral Siapkan Pasokan Perdana",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+382,2025-02-08,"Melihat MT Lady Eva, Kapal Raksasa yang Bawa Energi Bersih ke Tambang AMMAN",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+383,2025-02-09,Kapal MT Lady Eva Bawa Sumber Energi ke Tambang AMMAN di Sumbawa Barat,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+384,2025-02-10,"AMMAN Unjuk Gigi Kapal Raksasa MT Lady Eva, Bawa Sumber Energi Bersih",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+385,2025-02-12,Amman Mineral (AMMN) Amankan Pasokan Energi Lewat Proyek LNG dan PLTGU,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+386,2025-02-19,PT Amman Mineral Internasional Ungkap Pabrik di NTB Hasilkan 48% Konsentrat,netral,Produksi & Operasi,uji,positif,Regulasi & Ekspor
+387,2025-02-19,"Tak Hanya Freeport, Amman Minta Relaksasi Ekspor Konsentrat Tembaga",negatif,Regulasi & Ekspor,latih,negatif,Regulasi & Ekspor
+388,2025-02-19,Keselamatan Berkendara Jadi Fokus Sosialisasi PT Amman Mineral Nusa Tenggara di Sumbawa Barat,positif,K3 & Insiden,latih,positif,Lingkungan & Sosial
+389,2025-02-20,AMMN Ajukan Izin Ekspor Konsentrat Tembaga,netral,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+390,2025-02-21,Bahlil Tepis Kabar Amman Mineral (AMMN) Minta Relaksasi Ekspor Konsentrat,netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+391,2025-02-21,"Regarding The Request For Export Of The Amman Mineral Copper Concentrat, Bahlil: Not Yet",negatif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+392,2025-03-05,"Bus Pengangkut Karyawan AMNT Terbalik di Lunyuk, Dua Orang Meninggal",negatif,K3 & Insiden,latih,negatif,K3 & Insiden
+393,2025-03-06,AMMAN Berbelasungkawa dan Investigasi Kasus Kecelakaan di Lunyuk,negatif,K3 & Insiden,uji,negatif,Lingkungan & Sosial
+394,2025-03-06,"Bus Karyawan Terbalik, Dua Pekerja Tambang Subkontraktor PT Amman Mineral Meninggal",negatif,K3 & Insiden,uji,negatif,K3 & Insiden
+395,2025-03-09,Smelter jadi pintu masuk industri berkelanjutan di Sumbawa Barat,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+396,2025-03-10,"Gubernur Iqbal Kunjungi PT AMNT, Berharap Smelter Beroperasi Penuh dan Hadirkan Industri Baru",netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+397,2025-03-12,"Terbang 48.852% dalam 4 Tahun, Saham DCI Indonesia (DCII) Kini Salip Market Cap AMMN Usai BMRI",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+398,2025-03-14,AMMAN Target Smelter Berproduksi Tahun Ini,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+399,2025-03-20,"Melonjak 148%, Amman Mineral Cetak Laba Bersih US$642 Juta",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+400,2025-03-20,[PENIPUAN] Tautan Lowongan Kerja Amman Mineral Internasional,netral,Lainnya,latih,netral,Lingkungan & Sosial
+401,2025-03-21,AMMAN Bukukan Kinerja Solid Di Sepanjang 2024,positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+402,2025-03-21,"Produksi Emas AMMAN 2024 Meningkat, Laba Bersih Naik Jadi US$ 642 Juta",positif,Keuangan & Saham,uji,positif,Produksi & Operasi
+403,2025-03-21,Amman Targetkan Produksi Katoda Tembaga Mulai Akhir Maret 2025,netral,Smelter & Hilirisasi,latih,netral,Produksi & Operasi
+404,2025-03-22,Produksi Emas Amman Mineral (AMMN) Capai Rekor Tertinggi,positif,Produksi & Operasi,uji,netral,Produksi & Operasi
+405,2025-03-23,[HOAKS] Tautan Lowongan Kerja Mengatasnamakan Amman Mineral Internasional,netral,Lainnya,latih,netral,Lingkungan & Sosial
+406,2025-03-23,"Laba Amman Mineral (AMMN) Meroket 148 Persen, Ini Faktor Pendorongnya",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+407,2025-03-24,Ini Panduan Kinerja AMMAN Di 2025,netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+408,2025-03-24,"Amman Mineral Minta Relaksasi Ekspor Konsentrat, Ini Respons ESDM",negatif,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+409,2025-03-25,Cadangan Tembaga dan Emas di Proyek Elang Amman Mineral Melonjak 79 Persen,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+410,2025-03-25,Proyek Elang Amman Mineral Jadi Salah Satu Sumber Daya Tambang Terbesar di Dunia,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+411,2025-03-25,AMMAN Umumkan Cadangan Bijih Proyek Elang Melonjak Signifikan,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+412,2025-03-25,"Umur Tambang Amman Makin Panjang, Cadangan Elang Meningkat Signifikan",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+413,2025-03-26,Amman Mineral (AMMN) Ungkap Cadangan Tembaga dan Emas di Cebakan Elang Melonjak,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+414,2025-03-26,Amman (AMMN) Klaim Cadangan Bijih di Cebakan Elang Melonjak 79% - Energi,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+415,2025-03-28,Rafiq Berharap Pemda Sumbawa Dapat Saham Gratis PT SJR dan Amman Mineral,netral,Regulasi & Ekspor,latih,netral,Lingkungan & Sosial
+416,2025-03-28,"Zohran Orek : Daripada Main di Saham PT SJR dan Amman Mineral, Lebih Baik Perkuat PERDA CSR",netral,Lingkungan & Sosial,latih,netral,Keuangan & Saham
+417,2025-03-31,"Saham AMMN Longsor, Kekayaan Agoes Projosasmito Tergerus di Awal 2025",negatif,Keuangan & Saham,latih,netral,Lainnya
+418,2025-04-04,"Kartika Octaviana, VP CorCom PT Amman Mineral Internasional Tbk: Enggan Bermimpi",netral,Lainnya,uji,netral,Lainnya
+419,2025-04-04,"Kartika Octaviana, VP CorCom PT Amman Mineral Internasional: Jalani Hidup Sebaik-baiknya",netral,Lainnya,latih,netral,Lainnya
+420,2025-04-07,"Cebakan Elang di NTB Punya Cadangan Emas-Tembaga 2,5 Miliar Metrik Ton",positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+421,2025-04-16,PK Institute Mendesak Pemerintah Lakukan Evaluasi Menyeluruh terhadap PT Amman Mineral Nusa Tenggara,negatif,Regulasi & Ekspor,latih,netral,Lingkungan & Sosial
+422,2025-04-21,Inovasi Teknologi AMMAN Membangun Masa Depan Tambang,positif,Produksi & Operasi,latih,positif,Lingkungan & Sosial
+423,2025-04-22,"Saham Antam dan Amman Melesat, IHSG Naik ke Level 6.506 Jelang Sesi I",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+424,2025-05-02,"Pengusaha Lokal di KSB Hilang Pekerjaan, Alarm NTB Laporkan Dugaan Penggelapan Pajak dan Penggunaan BBM Bersubsidi AMNT dan Subkon ke Jaksa dan Polisi",negatif,Regulasi & Ekspor,latih,positif,Lingkungan & Sosial
+425,2025-05-06,"Amman Mineral (AMMN) Rugi Triliunan di Kuartal I-2025, Kenapa?",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+426,2025-05-13,"AMMAN Lanjutkan Fase 8 Tambang Batu Hijau, Cebakan Elang Siap Jadi Proyek Raksasa Berikutnya",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+427,2025-05-13,"Top 10 big market cap, pertumbuhan AMMN paling moncer",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+428,2025-05-13,"Amman Mulai Fase Baru Tambang Batu Hijau, Usia Produksi Tembaga Diperpanjang hingga 2030",positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+429,2025-05-13,Strategi Amman Mineral (AMMN) Memperpanjang Usia Tambang Batu Hijau,netral,Produksi & Operasi,uji,netral,Produksi & Operasi
+430,2025-05-13,"Tambang Batu Hijau Masuk Fase 8, Bukti Kesuksesan Konservasi Mineral PT AMMAN",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+431,2025-05-13,"Tambang Batu Hijau Amman Masuk Fase 8, Total Cadangan 460 Juta Ton hingga 2030",positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+432,2025-05-14,Usia Tambang Batu Hijau Bertambah Lima Tahun,positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+433,2025-05-14,Rencana Besar AMMAN di Tambang Batu Hijau,netral,Produksi & Operasi,latih,positif,Produksi & Operasi
+434,2025-05-19,Begini Kabar Panambangan Tembaga dan Emas Tambang Batu Hijau Milik AMMN,netral,Produksi & Operasi,latih,positif,Produksi & Operasi
+435,2025-06-02,"Laba Menurun, Medco: Faktor Commissioning Smelter Baru AMMAN Mineral",negatif,Keuangan & Saham,latih,positif,Smelter & Hilirisasi
+436,2025-06-03,AMMAN Buka Pendaftaran Beasiswa SMK Unggulan 2025 untuk Putra-Putri Sumbawa Barat dan Sumbawa,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+437,2025-06-12,"Profil Alexander Ramlie (Presiden Direktur AMMN): Karier, Keluarga, Prestasti, hingga Fakta Menarik",netral,Lainnya,latih,netral,Lainnya
+438,2025-06-13,Cerita di Balik Tim Tanggap Darurat PT AMMAN -,positif,K3 & Insiden,latih,netral,Lainnya
+439,2025-06-14,Mereka Yang Selalu Siap Siaga: Cerita di Balik Tim Tanggap Darurat AMMAN,positif,K3 & Insiden,latih,netral,Lainnya
+440,2025-06-15,"Alexander Ramlie Mundur dari Posisi Dirut AMMN, Akan Diangkat Jadi Komisaris",netral,Lainnya,latih,netral,Lainnya
+441,2025-06-15,"Alexander Ramlie Tiba - Tiba Mundur, Ini Sosok Pengganti Dirut PT Amman Mineral Internasional Tbk (AMMN): Ternyata Arief Widyawan Sidarto Warga Singapura",netral,Lainnya,latih,netral,Lainnya
+442,2025-06-16,"Profil Singkat Arief Sidarto, Dirut Baru AMMAN",netral,Lainnya,uji,netral,Lainnya
+443,2025-06-16,Arief Sidarto Resmi Gantikan Alexander Ramlie sebagai Dirut PT AMMAN,netral,Lainnya,latih,netral,Lainnya
+444,2025-06-16,"Profil Arief Widyawan, Calon Dirut Amman Mineral yang Baru",netral,Lainnya,latih,netral,Lainnya
+445,2025-06-16,Profil Arief Widyawan Sidarto Calon Dirut Amman Mineral (AMMN) yang Baru,netral,Lainnya,latih,netral,Lainnya
+446,2025-06-16,"Jelang RUPST, Alexander Ramlie Mengundurkan Diri dari Dirut AMMN",netral,Lainnya,latih,netral,Lainnya
+447,2025-06-16,"Alexander Ramlie Mundur dari Dirut Amman (AMMN), Ini Penggantinya",netral,Lainnya,latih,netral,Lainnya
+448,2025-06-16,"AMMN Milik Agoes Projo dan Kolega RUPST Hari Ini, Ada Agenda Penting!",netral,Lainnya,latih,netral,Keuangan & Saham
+449,2025-06-16,Grup Salim dan Keluarga Panigoro Usulkan Arief Widyawan Sidarto Pimpin AMMN,netral,Lainnya,uji,netral,Lainnya
+450,2025-06-16,"Alexander Ramlie mundur dari Dirut AMMN, diusulkan jadi komisaris",netral,Lainnya,latih,netral,Lainnya
+451,2025-06-16,"IHSG Dibuka Menguat ke 7.182, Saham ANTM, AMMN dan ENRG Pimpin Kenaikan",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+452,2025-06-16,"Alexander Ramlie Mundur, Amman Mineral Tunjuk Arief Sidarto Jadi Direktur Utama",netral,Lainnya,latih,netral,Lainnya
+453,2025-06-16,"Angkat Arief Sidarto Jadi Dirut Baru, Saham AMMN Jeblok 7,62%",negatif,Keuangan & Saham,latih,netral,Lainnya
+454,2025-06-16,Alasan Amman Mineral (AMMN) Tak Bagi Dividen Tahun Ini,negatif,Keuangan & Saham,uji,netral,Keuangan & Saham
+455,2025-06-16,"Amman Mineral (AMMN) Putuskan Tak Bagi Dividen, Ini Alasannya",negatif,Keuangan & Saham,uji,netral,Keuangan & Saham
+456,2025-06-16,"Arief Widyawan Sidarto Resmi Jadi Dirut Amman Mineral (AMMN), Ini Profilnya",netral,Lainnya,latih,netral,Lainnya
+457,2025-06-16,Arief Sidarto Resmi Diangkat Jadi Dirut Baru Amman Mineral,netral,Lainnya,uji,netral,Lainnya
+458,2025-06-16,Arief Sidarto Ditunjuk Jadi Dirut Amman Mineral Gantikan Alexander Ramlie,netral,Lainnya,latih,netral,Lainnya
+459,2025-06-16,"Terungkap, Ini Alasan Bos Amman Mineral Alexander Ramlie Mengundurkan Diri",netral,Lainnya,latih,netral,Lainnya
+460,2025-06-16,Alexander Ramlie Mendadak Mundur Jadi Direktur Utama Amman Mineral Jelang RUPST,netral,Lainnya,latih,netral,Lainnya
+461,2025-06-16,Alexander Ramlie Mundur dari Jabatan Dirut Amman Mineral Internasional,netral,Lainnya,uji,netral,Lainnya
+462,2025-06-16,"Amman Mineral Putuskan Tidak Bagi Dividen, Saham AMMN Merosot 7,62%",negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+463,2025-06-16,Rumor Dibalik Mundurnya Alexander Ramlie dari Jabatan Dirut Amman Mineral (AMMN),netral,Lainnya,uji,netral,Lainnya
+464,2025-06-16,"RUPST Digelar Hari ini, Amman Mineral Internasional Bakal Ubah Susunan Pengurus",netral,Lainnya,latih,netral,Lainnya
+465,2025-06-16,"Amman Mineral Rombak Jajaran Direksi, Arief Sidarto Sebagai Direktur Utama",netral,Lainnya,latih,netral,Lainnya
+466,2025-06-16,"Amman Mineral Resmi Punya Bos Baru, Ini Sosoknya",netral,Lainnya,latih,positif,Lainnya
+467,2025-06-16,Arief Sidarto Jadi Dirut Baru Amman Internasional Mineral,netral,Lainnya,uji,netral,Lainnya
+468,2025-06-17,Amman (AMMN) Tahan Dividen Meski Laba Melesat 152% di 2024,negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+469,2025-06-17,Bos AMMN Agus Projosasmito: Alexander jadi komisaris itu suksesi saja,netral,Lainnya,latih,netral,Lainnya
+470,2025-06-17,"RUPS Amman Mineral 2025, Ganti Dirut hingga Putuskan Tak Bagi Dividen",netral,Lainnya,uji,negatif,Keuangan & Saham
+471,2025-06-18,Rekam Jejak Alexander Ramlie Direktur Utama PT AMMAN yang Mengundurkan Diri,netral,Lainnya,latih,netral,Lainnya
+472,2025-06-18,Pemprov NTB Terima Dana Bagi Hasil PT AMNT 2024 Sebesar Rp 87 Miliar,netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+473,2025-06-18,"Profil Arief Sidarto, Pemimpin Baru AMMAN yang Sarat Pengalaman",netral,Lainnya,latih,netral,Lainnya
+474,2025-06-20,"Tahun 2025, AMMAN Tengah Menjalani Fase Transformasi Besar",netral,Lainnya,latih,netral,Produksi & Operasi
+475,2025-06-23,"AMMN-ARCI, Contoh Kasus Tak Selamanya Investasi Grup Besar Cuan",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+476,2025-06-23,"AMMN-ARCI, Contoh Kasus Tak Selamanya Investasi Grup Besar Cuan - Market",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+477,2025-06-25,"PT AMMAN Masuk Fase 8, Pemda Sumbawa Diminta Bersiap",netral,Produksi & Operasi,latih,positif,Lingkungan & Sosial
+478,2025-07-11,Salim Tiba-Tiba Lepas 160 Juta Saham Amman Mineral (AMMN),negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+480,2025-07-31,"Menghidupkan Lahan, Menggerakkan Ekonomi: Reklamasi Kolaboratif AMMAN dan Masyarakat KSB",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+481,2025-08-01,"Kinerja Amman Mineral Tak Aman, Cetak Rugi Rp 2,4 T",negatif,Keuangan & Saham,uji,positif,Keuangan & Saham
+482,2025-08-03,Menpora Dito: AMMAN Mineral Men’s World Tennis Championship 2025,netral,Lainnya,uji,netral,Lainnya
+483,2025-08-03,"Amman Mineral Internasional (AMMN) Catat Kerugian di Semester I-2025, Ini Penyebabnya",negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+484,2025-08-04,"Saham Amman Mineral (AMMN) Ambles Hingga ARB, Ada Apa?",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+485,2025-08-08,"Bongkar Skandal PT Amman Mineral: Tambang Raksasa, Janji Manis, dan Luka Panjang Sumbawa Barat",negatif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+486,2025-08-09,"Eks Pemilik Lahan Tagih Janji Perekrutan di Smelter PT Amman, Tokoh Pemuda Rizal Asbari Tegaskan Jaga Kondusifitas",negatif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+487,2025-08-10,"Lewat Semester I-2025, Amman Mineral (AMMN) Telah Gelontorkan Capex US$ 719 Juta",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+488,2025-08-15,"Kinerja Smelter Amman Mineral (AMMN) Meningkat, Simak Rekomendasi Sahamnya",positif,Smelter & Hilirisasi,latih,positif,Keuangan & Saham
+489,2025-08-18,"Irwin Wan ikut aksi direksi AMMN lepas saham, kantongi Rp343,8 miliar",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+490,2025-08-29,"Alexander Ramlie kantongi Rp2,28 triliun dari jual saham AMMN",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+491,2025-08-30,"Lepas Ratusan Juta Lembar, Pentolan AMMN Dulang Rp2,28 Triliun",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+492,2025-09-01,"Ada Transaksi Jumbo di Saham AMMN, di Atas Harga Pasar",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+493,2025-09-02,"Kisah Perjuangan Arafat, Pelajar AMMAN Academy yang Mengukir Sejarah di Istana Negara",positif,Lingkungan & Sosial,uji,positif,Lainnya
+494,2025-09-02,"Jual Saham Amman Mineral (AMMN), Alexander Ramlie Dapat Rp2,3 Triliun",negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+495,2025-09-03,"Alexander Ramlie Kantongi Rp2,28 Triliun usai Jual Saham AMMN",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+496,2025-09-11,Tiga Proyek Ekspansi Amman Mineral (AMMN) di Tengah Tantangan,netral,Produksi & Operasi,latih,netral,Smelter & Hilirisasi
+497,2025-09-18,AMMAN Kembali Masuk Daftar Perusahaan Paling Terpercaya di Dunia,positif,Lainnya,latih,positif,Lainnya
+498,2025-09-18,"Tersisa 3 Ekor di Cagar Alam Jereweh, BKSDA Gandeng AMMAN Konservasi Kakatua Jambul Kuning",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+499,2025-09-19,"Rekomendasi Saham Hari Ini BRMS, AMMN & PANI, IHSG Diprediksi Melemah",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+500,2025-09-20,Amman Mineral Internasional (AMMN) Naik Peringkat di Daftar Perusahaan Paling Terpercaya Dunia,positif,Lainnya,latih,positif,Lainnya
+501,2025-09-22,PT AMNT Susun FS Perluas Eksploitasi ke Kawasan Blok Elang,netral,Produksi & Operasi,uji,netral,Regulasi & Ekspor
+502,2025-09-25,"Tambang Elang di Sumbawa, Masa Depan Industri Tembaga dan Emas Indonesia",positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+503,2025-09-30,Kyai Zul Suarakan Dukungan Relaksasi Ekspor bagi PT AMNT,positif,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+504,2025-10-01,Mengagumi Inovasi Teknologi Modern Pertambangan PT Amman Mineral Nusa Tenggara yang Meningkatkan Efisiensi dan Keselamatan,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+505,2025-10-01,"Hi-tech Smelting AMMAN, Jalan Mulus Indonesia Rajai Produsen Tembaga Dunia -",positif,Smelter & Hilirisasi,uji,positif,Produksi & Operasi
+506,2025-10-01,"Jual saham AMMN, Alexander Ramlie raup Rp153,5 miliar",negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+508,2025-10-03,"NTB Ekspor Perdana 345 Kg Emas Batangan ke Swiss, Hasil Smelter AMNT",positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+509,2025-10-04,"Divestasi saham, Komisaris AMMN kantongi Rp536,6 miliar",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+510,2025-10-05,"Komisaris Amman Mineral Lepas 45 Juta Saham AMMN, Segini Nilainya",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+511,2025-10-06,"Komisaris Amman Mineral Alexander Ramlie Jual 75 Juta Saham AMMN, Raup Rp 536 M",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+512,2025-10-09,"Tunjukkan Konsistensi, Bale Berdaya Amman Mineral, Pajang Produk UMKM di Etalase Bandara Sumbawa",positif,Lingkungan & Sosial,latih,positif,Lainnya
+513,2025-10-11,"Bangun Depot Air Minum, Langkah AMMAN Cegah Stunting di Lingkar Tambang",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+514,2025-10-12,AMMAN Raih Penghargaan Praktik Pengolahan Mineral Terbaik Se-ASEAN,positif,Produksi & Operasi,latih,positif,Lainnya
+515,2025-10-13,"Rekomendasi Trading Saham Hari Ini ANTM, AMMN & AADI, IHSG Diprediksi Positif",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+516,2025-10-14,"Smelter AMNT Operasi Penuh 2026, NTB Mulai Ekspor 345 Kg Emas ke Swiss",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+517,2025-10-15,"Bahas Tahap Prakonstruksi Amman Mineral di Elang Dodo, Bupati Sumbawa Tekankan Kepatuhan Aturan dan Manfaat Ekonomi",netral,Produksi & Operasi,latih,netral,Lingkungan & Sosial
+518,2025-10-16,Miliarder Termuda Indonesia dengan Kekayaan Rp39 Triliun di Balik Amman Mineral,netral,Lainnya,latih,positif,Lainnya
+519,2025-10-17,Hilirisasi Amman Group dan Investasi MRT Dongkrak PMDN di Kuartal III,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+520,2025-10-17,"Rekomendasi Trading Saham Hari Ini AMMN & ANTM, Didorong Sentimen Harga Emas Melesat",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+521,2025-10-18,"Melihat dari Dekat Smelter AMMAN, Wujud Nyata Penerapan Hilirisasi Industri Pertambangan (1)",positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+522,2025-10-19,"Melihat dari Dekat Smelter AMMAN, Wujud Nyata Penerapan Hilirisasi Industri Pertambangan (3)",positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+523,2025-10-19,Pemerintah Pusat Izinkan Ekspor Konsentrat PT AMNT,positif,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+524,2025-10-21,Menyulam Kembali Hutan Batu Hijau,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+525,2025-10-21,"SAJIR 9 LLC borong 3,87 miliar saham AMMN, pegang 5,34%",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+526,2025-10-21,"Ketika Ekspor Konsentrat AMMAN Dihentikan, Ekonomi NTB dan KSB Tertekan",negatif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+527,2025-10-24,Amman Mineral Dapat Izin Ekspor Konsentrat Tembaga Selama 6 Bulan,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+528,2025-10-24,"Kondisi Kahar, Amman Mineral Bakal Dapat Relaksasi Ekspor Konsentrat",positif,Regulasi & Ekspor,latih,negatif,Regulasi & Ekspor
+529,2025-10-24,Kementerian ESDM Izinkan Amman Mineral Ekspor Konsentrat Tembaga,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+530,2025-10-24,Menteri Bahlil Restui Relaksasi Ekspor Konsentrat Tembaga Amman Mineral Akibat Kebakaran Smelter,positif,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+531,2025-10-27,Amman Mineral (AMMN) Setop Operasi Smelter Sejak Juli karena Kondisi Kahar,negatif,K3 & Insiden,latih,negatif,Smelter & Hilirisasi
+532,2025-10-27,Smelter Amman Mineral (AMMN) Stop Operasi Sejak Juli Gegara Kahar,negatif,K3 & Insiden,latih,positif,Smelter & Hilirisasi
+533,2025-10-28,"Rumusan Baru MSCI, Market Cap AMMN hingga Grup Salim Rontok",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+534,2025-10-28,Bahlil: Surat Persetujuan Relaksasi Ekspor Konsentrat Amman Sudah Keluar,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+535,2025-10-28,Bahlil Lahadalia Sudah Beri Rekomendasi Ekspor Konsentrat Tembaga Buat Amman Mineral,positif,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+536,2025-10-28,Amman Ungkap Kondisi Kahar Fasilitas Smelter,negatif,K3 & Insiden,uji,positif,Smelter & Hilirisasi
+537,2025-10-29,Indonesia's Amman Mineral to Get Permit to Export Copper Concentrate,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+538,2025-10-29,"Setelah Setop Produksi Juli 2025, Amman Kini Bisa Ekspor Konsentrat Tembaga",positif,Regulasi & Ekspor,uji,netral,Regulasi & Ekspor
+539,2025-10-29,Bos Amman Mineral (AMMN) Buka Suara Soal Izin Konsentrat Anak Usaha,netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+540,2025-10-29,Pemerintah izinkan AMMN ekspor konsentrat tembaga,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+541,2025-10-30,"Smelter Setop Operasi, AMMN Rugi Bersih USD 175 Juta Kuartal III 2025",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+542,2025-10-30,"Catatkan penjualan emas murni, AMMN masih rugi Rp3 triliun",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+543,2025-10-30,AMMN Butuh Waktu Benahi Smelter Sampai Semester I-2026,negatif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+544,2025-10-30,"Amman Mineral (AMMN) Rugi Rp2,91 T hingga Kuartal III-2025, Kenapa?",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+545,2025-10-30,Amman Mineral (AMMN) Dapat Relaksasi Ekspor Konsentrat Tembaga hingga 400.000 Ton,positif,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+546,2025-10-30,Amman Mineral Targetkan Smelter yang Rusak Beroperasi Semester I 2026,netral,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+547,2025-10-30,"Kinerja Amman Mineral Lagi Tak Aman, Rugi Tembus Rp 2,9 T",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+548,2025-11-01,AMMAN Kantongi Rekomendasi Ekspor Konsentrat Tembaga dari ESDM Hingga April 2026,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+549,2025-11-02,"PERHAPI Usul Amman Mineral (AMMN) Pasok Konsentrat Tembaga ke Freeport, Ini Alasannya",netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+550,2025-11-02,Amman Mineral Bisa Ekspor Konsentrat Tembaga Hingga April 2026,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+551,2025-11-02,ESDM Izinkan Amman Ekspor Konsentrat Tembaga 480 Ribu Metrik Ton,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+552,2025-11-03,Amman Mineral Kantongi Izin Ekspor Konsentrat hingga April 2026,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+553,2025-11-04,Amman Mineral Nusa Tenggara Buka Potensi Pembelian Konsentrat Tembaga oleh Freeport,netral,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+554,2025-11-04,AMMN dapat lampu hijau ekspor konsentrat tembaga hingga April 2026,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+555,2025-11-05,Amman Klaim Siap Jualan Konsentrat Tembaga ke Smelter Freeport,netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+556,2025-11-05,"Kantongi Izin, Amman Mineral (AMNT) Bersiap Pacu Ekspor Konsentrat Tembaga",positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+557,2025-11-05,AMMN Mengamankan Ekspor Konsentrat Tembaga,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+558,2025-11-05,Amman Mineral Kantongi Izin Ekspor 480 Ribu Ton Tembaga dari Kementerian ESDM,positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+559,2025-11-14,Bahlil Dorong Konsentrat Amman Mineral Dijual ke Smelter Freeport,netral,Regulasi & Ekspor,uji,netral,Regulasi & Ekspor
+560,2025-11-15,Bahlil Dorong Amman Suplai Konsentrat ke Freeport,netral,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+561,2025-11-17,"Desa Benete Hidup dari Sektor Pertambangan, PT Amman Penyumbang Utama",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+562,2025-11-19,ESDM Persilakan Amman Mineral Jual Konsentrat Tembaga ke Smelter Freeport,positif,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+563,2025-11-20,"Tambang Batu Hijau Raih Sertifikasi The Copper Mark, AMMAN Resmi Masuk Kelas Elite Produsen Tembaga Dunia",positif,Lingkungan & Sosial,uji,positif,Produksi & Operasi
+564,2025-11-20,"Tambang Batu Hijau AMMAN Raih The Copper Mark, Jadi Contoh Produksi Tembaga Bertanggung Jawab",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+565,2025-11-20,"AMMAN Penuhi Seluruh Kriteria The Copper Mark, Tegaskan Komitmen Produksi Tembaga Bertanggung Jawab",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+566,2025-11-28,Konstruksi di Blok Elang Dodo Rinti Direncanakan Mulai Tahun 2027,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+567,2025-11-30,"Komisaris Amman Mineral Jual Saham 6,5 Juta Lembar, Ini Alasannya",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+568,2025-11-30,"Komisaris Amman Jual 6,5 Juta Saham AMMN, Ini Alasannya",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+569,2025-12-04,"Hari Menanam Pohon Indonesia, AMMAN Tanam Lebih dari 50 Ribu Bibit Pohon",positif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+570,2025-12-09,Amman Mineral (AMMN) Didepak dari Indeks Global Syariah FTSE,negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+571,2025-12-10,"Konstruksi di Blok Elang Dodo Rinti Direncanakan Mulai Tahun 2027, Beroperasi Tahun 2030",netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+572,2025-12-11,"DMO Emas Mungkin Dilakukan Terbatas, Tunggu Freeport-Amman Pulih",netral,Regulasi & Ekspor,latih,positif,Keuangan & Saham
+573,2025-12-11,"Warga Singapura dengan Gaji Miliaran, Ini Profil Arief Sidarto Bos PT Amman Mineral",netral,Lainnya,uji,netral,Lainnya
+574,2025-12-11,Siapa Pemilik Saham AMMN? Ini Struktur Pemegang Sahamnya,netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+575,2025-12-12,Pemprov NTB akan Poles Batu Hijau dan Dodo Rinti jadi Destinasi Strategis,netral,Lingkungan & Sosial,latih,netral,Produksi & Operasi
+576,2025-12-15,Phase 8 Tambang Batu Hijau Buka Fase Pertumbuhan Baru Amman Mineral (AMMN),positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+577,2025-12-18,AMMAN dan Mastercard Dorong Transformasi Digital UMKM dan Pemberdayaan Pengusaha PerempuanSumbawa Barat,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+578,2025-12-22,"Menakar Titik Balik AMMN: Asing Mulai Borong, Proyeksi Laba 2026 Tembus US$ 1 Miliar",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+579,2025-12-24,"AMMN Sudah Ekspor Konsentrat 142.887 Ton, Terbesar ke Korsel",positif,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+580,2025-12-30,Bagi Hasil PT AMMAN ke Pemprov NTB Diperkirakan Turun Rp 54 Miliar,negatif,Regulasi & Ekspor,uji,netral,Regulasi & Ekspor
+581,2025-12-31,"Alexander Ramlie Lego 67 Juta Saham AMMN, Raup Cuan Rp 419 Miliar",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+582,2025-12-31,"Fokus Keselamatan Kerja, AMMAN Tutup Tahun 2025 Dengan Capaian Zero Fatality",positif,K3 & Insiden,latih,netral,Lingkungan & Sosial
+583,2025-12-31,"Komisaris Amman Mineral Divestasi Saham AMMN Senilai Rp419,39 Miliar, Ini Tujuannya",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+584,2026-01-03,Amman Mineral Tutup Tahun 2025 dengan Zero Fatality,positif,K3 & Insiden,latih,netral,Lainnya
+585,2026-01-08,Menjemput Hijau dari Sekolah: Peran PT Amman Dalam Mewujudkan Sekolah Adiwiyata Nasional di Kabupaten Sumbawa Barat - Radio Arki,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+586,2026-01-08,"Saham AMMN terkerek 9,3% sejak buyback rampung",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+587,2026-01-15,"Rekomendasi Saham Hari Ini: AMMN, CTRA, CUAN & WIRG, Begini Arah IHSG Pasca Rekor ATH 9.033",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+588,2026-01-21,"Rekomendasi Saham Hari Ini: AMMN, EMTK, HEAL & INDF, IHSG Berpotensi Konsolidasi Jangka Pendek",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+589,2026-01-21,"Mandek Sejak Juli, Smelter Tembaga Amman Mulai Beroperasi Lagi",positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+590,2026-01-27,"Rekomendasi Saham Ajaib Sekuritas Hari Ini (MEDC, AMMN, KIJA)",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+591,2026-01-28,Menjemput Hijau dari Sekolah: AMMAN Dukung Sekolah Adiwiyata Nasional di KSB,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+592,2026-01-30,"Tak Cuma dari Freeport, Antam Juga Jajaki Pasokan Emas dari Amman-MDKA",positif,Produksi & Operasi,latih,netral,Lainnya
+593,2026-02-02,"AMMN Sempat Naik saat IHSG Merah: Kenali Profil, Lini Usaha, dan Kinerja Emiten",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+594,2026-02-07,"Konflik Tanah Adat Memanas, Pemerintah Didesak Batalkan Konsesi Tambang AMNT",negatif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+595,2026-02-09,"Ditopang Normalisasi AMMN & Tambahan PI Corridor, Kinerja MEDC Diproyeksikan Melesat",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+596,2026-02-20,"Saham Amman Mineral Menghijau, Cek Rekomendasi Sahamnya",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+597,2026-02-23,DPRD KSB Minta PT. AMMAN Segera Oprasikan Bandara Kiantar,netral,Lainnya,latih,negatif,Lainnya
+598,2026-02-23,Penambangan Phase 8 Batu Hijau Bikin Prospek Kinerja AMMN Berkilau,positif,Keuangan & Saham,latih,positif,Produksi & Operasi
+599,2026-02-24,"Profil Amman Mineral: Pemilik, Direksi, Komisaris, hingga Gaji Karyawan",netral,Lainnya,latih,netral,Lainnya
+600,2026-03-01,Direktur Amman Mineral Internasional David Alexander Gibbs Ajukan Pensiun,netral,Lainnya,latih,netral,Lainnya
+601,2026-03-03,"Produksi Tambang Batu Hijau Menuju Normal, Pendapatan AMMN Diproyeksi Meningkat",positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+602,2026-03-04,AMMAN Mineral Dorong Pentingnya Perlindungan Kekayaan Intelektual bagi Kemandirian Ekonomi Sumbawa,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+603,2026-03-06,Kajian LPEM FEB UI: PT AMMAN Genjot Ekonomi NTB 22% Selama 7 Tahun,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+604,2026-03-07,Kajian UI: AMMAN Sumbang hingga 22 Persen PDRB NTB dan Ciptakan Puluhan Ribu Lapangan Kerja,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+605,2026-03-11,"Kontribusi Amman Mineral ke Ekonomi RI Tembus Rp 173 T, Begini Hitungannya",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+606,2026-03-11,"Jelang Akhir Relaksasi Ekspor, Amman Mineral Fokus Percepat Operasi Smelter",netral,Smelter & Hilirisasi,uji,netral,Smelter & Hilirisasi
+607,2026-03-11,Bos Amman Mineral (AMMN) Buka Suara Soal Dampak Perang Iran VS Israel,netral,Lainnya,latih,netral,Keuangan & Saham
+608,2026-03-11,Aksi Amman Mineral AMMN Jelang Berakhirnya Relaksasi Ekspor Konsentrat April,netral,Regulasi & Ekspor,latih,positif,Regulasi & Ekspor
+609,2026-03-12,Amman Mineral (AMMN) Kejar Target,netral,Lainnya,latih,netral,Keuangan & Saham
+610,2026-03-12,"Riset LPEM UI: Aktivitas Tambang AMMAN Dorong PDB Nasional Rp173,4 Triliun » Berita energi & Minerba Hari Ini",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+611,2026-03-12,Grup Salim Tiba-tiba Lepas 29 Juta Saham Amman Mineral (AMMN),negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+612,2026-03-12,AMMN: Raksasa yang Bangkit,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+613,2026-03-13,"Bandara AMMAN Mineral Poto Tano Segera Dibuka, Siap Dongkrak Pariwisata dan Perdagangan KSB",positif,Lainnya,uji,positif,Lainnya
+614,2026-03-14,Bandara Amman Mineral Gerbang Baru Pariwisata dan Perdagangan NTB,positif,Lainnya,latih,positif,Lainnya
+615,2026-03-14,Bandara Amman Mineral Siap Dibuka untuk Penerbangan Umum,positif,Lainnya,latih,positif,Lainnya
+616,2026-03-15,Aktivitas Tambang AMMAN Dongkrak Ekonomi Nasional hingga Rp 173 Triliun,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+617,2026-03-26,AMMAN Cetak Sejarah: Melangkah Maju sebagai Produsen Tembaga dan Emas Terintegrasi Penuh,positif,Smelter & Hilirisasi,latih,positif,Produksi & Operasi
+618,2026-03-26,Laba Bersih AMMAN Merosot Jadi USD 258 Juta pada 2025 Imbas Penjualan Seret,negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+619,2026-03-26,"AMMN Raup Laba Bersih Rp 4,36 T di 2025, Smelter Beroperasi Penuh",positif,Keuangan & Saham,latih,positif,Smelter & Hilirisasi
+620,2026-03-26,"Kinerja 2025 lesu, AMMN siap kembangkan proyek akbar tambang Elang",negatif,Keuangan & Saham,uji,netral,Produksi & Operasi
+621,2026-03-26,Intip Target Produksi AMMN pada 2026,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+622,2026-03-26,Inilah Kinerja AMMAN Di Sepanjang 2025,netral,Keuangan & Saham,uji,positif,Keuangan & Saham
+623,2026-03-26,"Amman Mineral Catat Penjualan Bersih US$1,8 Miliar",netral,Keuangan & Saham,uji,positif,Keuangan & Saham
+624,2026-03-26,"Laba Amman Mineral (AMMN) Anjlok 60%, Ada Apa?",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+625,2026-03-27,Produksi Konsentrat Amman Berpotensi Dobel Tahun Ini,positif,Produksi & Operasi,uji,netral,Produksi & Operasi
+626,2026-03-27,"Kinerja Amman Mineral (AMMN) Berpeluang Pulih pada 2026, Begini Rekomendasi Sahamnya",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+627,2026-03-27,Agus Projo Lepas Saham Amman Mineral 190 Juta Lembar,negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+628,2026-03-29,Profil dan Daftar Pemegang Saham PT Amman Mineral Internasional Tbk (AMMN),netral,Keuangan & Saham,latih,netral,Lainnya
+629,2026-03-30,Bersiap Rebound Saham Amman (AMMN) Menuju Level Rp9.550,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+630,2026-04-02,"Laba Bersih Medco Turun Jadi US$101 Juta, Amman Jadi Salah Satu Faktor",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+631,2026-04-09,"HMI Badko Bali-Nusra Bersurat ke Kementerian Energi dan SDM, Minta Izin PT. AMNT Tidak Diperpanjang",negatif,Regulasi & Ekspor,uji,netral,Regulasi & Ekspor
+632,2026-04-10,"Dari Energi Surya hingga Limbah Kardus, Cara Amman Raih Proper Hijau",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+633,2026-04-20,Studi Rekolonisasi di Area Operasional AMMAN Tunjukkan Tren Positif bagi Ekosistem Laut,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+634,2026-04-21,"Intip Daftar Saham Konstituen Indeks MSCI Indonesia, Ada BBCA, AMMN, hingga GOTO",netral,Keuangan & Saham,latih,negatif,Keuangan & Saham
+635,2026-04-30,Amman Mineral Swings to $163 Million Q1 Profit,positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+636,2026-04-30,"AMMAN Raup Laba Rp 2,83 Triliun di Kuartal I 2026, Operasi Solid dari Tambang hingga Smelter",positif,Keuangan & Saham,uji,positif,Smelter & Hilirisasi
+637,2026-05-01,"Amman Cetak Laba Bersih US$168 Juta, Ini Tiga Faktor Pendorong",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+638,2026-05-01,"Tinggalkan Rugi, Amman Mineral (AMMN) Raih Laba Bersih US$ 163 Juta di Kuartal I-2026",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+639,2026-05-03,"MEDC Catat Laba Bersih Q1 2026 Melonjak 282%, Ditopang Harga Minyak & Kontribusi AMMN",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+640,2026-05-04,"Izin Ekspor Konsentrat Tembaga Amman Habis, Baru Terealisasi 56%",negatif,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+641,2026-05-04,"Sepanjang Kuartal I-2026, AMMAN Sukses Bukukan Laba Bersih sebesar US$163 juta",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+642,2026-05-04,"Berbalik Laba, Penjualan AMMN Meroket 38 Ribu Persen",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+643,2026-05-05,Amman Akui Tak Habiskan Kuota Ekspor: Buat Ramp Up Smelter,netral,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+644,2026-05-05,Lowongan Kerja di AMNT Diumumkan di Disnakertans,netral,Lingkungan & Sosial,uji,netral,Lainnya
+645,2026-05-06,AMMAN Jadi Perusahaan Pertama Di Asia Tenggara Bergabung Dengan International Copper Association,positif,Lainnya,latih,positif,Lingkungan & Sosial
+646,2026-05-06,AMNT Ajukan Perpanjangan Ekspor Konsentrat ke ESDM,netral,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+647,2026-05-07,Rontok Lagi Saham Amman Mineral (AMMN) di Kantong Grup Salim,negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+648,2026-05-07,AMNT Sebut Belum Ajukan Perpanjangan Izin Ekspor Konsentrat,netral,Regulasi & Ekspor,uji,positif,Regulasi & Ekspor
+649,2026-05-07,PT AMNT di NTB membuka rekrutmen tenaga kerja lintas daerah,netral,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+650,2026-05-07,"AMNT Buka Lowongan Kerja Tambang 2026, Prioritaskan Putra Daerah NTB",positif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+651,2026-05-08,"Bagi Hasil Tahun 2025, Pemprov NTB Kembali Surati PT AMNT",netral,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+652,2026-05-08,"AMMAN Fokus Percepat Produksi Smelter, Belum Ajukan Perpanjangan Izin Ekspor Konsentrat",netral,Smelter & Hilirisasi,uji,positif,Regulasi & Ekspor
+653,2026-05-08,"Pesona Sukses Cemerlang Lepas 646,46 Juta Saham Amman Mineral (AMMN) Senilai Rp3,19 Triliun",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+654,2026-05-11,"AMMN Tersengat Isu Royalti, Harga Rontok, Pesona Repo Rp3,19 Triliun",negatif,Regulasi & Ekspor,latih,negatif,Keuangan & Saham
+655,2026-05-11,"DBH AMNT Anjlok Rp 48 Miliar, Fiskal NTB Terancam Jebol",negatif,Regulasi & Ekspor,latih,negatif,Keuangan & Saham
+656,2026-05-12,"Rebalancing MSCI Mei 2026: Ini Data Foreign Flow AMMN, BREN, TPIA, DSSA dan CUAN",netral,Keuangan & Saham,latih,negatif,Keuangan & Saham
+657,2026-05-12,"MSCI Mei 2026: AMRT Turun ke Small Cap, AMMN hingga BREN Keluar dari MSCI Standard Index",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+658,2026-05-13,Rebalancing MSCI Mei 2026: Saham-saham Prajogo Pangestu hingga AMMN Terdepak,negatif,Keuangan & Saham,uji,positif,Keuangan & Saham
+659,2026-05-13,"Daftar Lengkap 19 Saham RI yang Ditendang MSCI, Ada CUAN hingga AMMN",negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+660,2026-05-13,"Bersih-bersih MSCI: 18 Saham RI Terdepak, AMMN hingga BREN Keluar Barisan",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+661,2026-05-13,"MSCI Kocok Ulang Indeks: AMMN, BREN hingga TPIA Keluar dari Global Standard, Outflow Berpotensi Rp31 Triliun",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+662,2026-05-13,"Terbebani Saham AMMN yang Turun 11%, IHSG Melemah 1,81%",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+663,2026-05-13,"Saham AMMN-BREN-DSSA Dicoret MSCI, Pengamat: Sektor Energi Pertambangan RI Tetap Strategis",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+664,2026-05-13,"AMMN, TPIA, CUAN, AMRT Keluar dari Indeks MSCI Global Standard, Kok Bisa?",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+665,2026-05-13,"MSCI Keluarkan 6 Saham dari Global Standard Index, Ada BREN, AMMN, dan DSSA",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+666,2026-05-13,Saham AMMN hingga BREN Terancam Forced Selling Usai Dicoret MSCI,negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+667,2026-05-13,"Amman Ramal Dunia Defisit Tembaga pada 2029, Jadi Peluang Buat RI",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+668,2026-05-13,"Freeport, Arutmin, Amman Berjibaku Hadapi Lonjakan Harga Diesel",negatif,Produksi & Operasi,latih,netral,Keuangan & Saham
+669,2026-05-17,"AMMN Didepak dari MSCI, Fundamentalnya Masih Kuat?",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+670,2026-05-18,Direktur AMMN Irwin Wan mundur usai saham anjlok 50%,negatif,Keuangan & Saham,uji,netral,Keuangan & Saham
+671,2026-05-18,Direksi Emiten Tambang Emas AMMN Mundur,netral,Lainnya,latih,netral,Produksi & Operasi
+672,2026-05-18,Direktur Amman Irwin Wan Pilih Mundur di Tengah Volatilitas Saham AMMN,netral,Lainnya,latih,netral,Keuangan & Saham
+673,2026-05-18,"Tinggalkan MSCI, Ini Cara Elegan AMMN Dongkrak Loyalitas Karyawan",netral,Keuangan & Saham,latih,negatif,Keuangan & Saham
+674,2026-05-18,"Ada Kabar Terbaru dari Amman Mineral (AMMN) usai MSCI, ini Detailnya",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+675,2026-05-18,Irwin Wan Mundur dari Kursi Direktur Amman Mineral Internasional,netral,Lainnya,uji,netral,Lainnya
+676,2026-05-18,Irwin Ka Pui Wan Mundur dari Jabatan Direktur Amman Mineral (AMMN),netral,Lainnya,uji,netral,Lainnya
+677,2026-05-19,"Direksi Amman Mineral Mundur, Tunggu Restu RUPST",netral,Lainnya,latih,netral,Lainnya
+678,2026-05-19,Direktur Amman Mineral Irwin Ka Pui Wan Mundur di Tengah Anjloknya Harga Saham AMMN,negatif,Keuangan & Saham,uji,netral,Lainnya
+679,2026-05-19,Bisnis AMMN Aman? Saham Konsorsium Para Taipan yang Dihempas MSCI,negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+680,2026-05-19,"Rekomendasi Saham Hari Ini: AMMN, BMRI, PGAS & PSAB, IHSG Diprediksi Rebound Terbatas",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+681,2026-05-19,"IHSG Dibuka Turun ke 6.563, Top Losers LQ45:CUAN, AMMN, HRTA, Selasa (19/5)",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+682,2026-05-20,"Asing Catat Net Sell Rp 131 Miliar, Saham BBCA, BBRI Hingga AMMN Jadi Sasaran",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+683,2026-05-20,"IHSG Dibuka Anjlok ke 6.291, Top Losers LQ45: AMMN, DEWA, ADMR, Rabu (20/5)",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+684,2026-05-21,"AMMN Kembali Absen Bagi Dividen, Terima Pengunduran Diri Dua Petinggi",negatif,Keuangan & Saham,uji,netral,Lainnya
+685,2026-05-25,"IHSG Hari Ini (25/5) Menguat ke 6.206, AMMN dan BBTN Top Gainers LQ45",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+686,2026-05-26,Rebalancing MSCI Mei 2026: Peluang Saham Bank & AMMN,positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+687,2026-05-26,"Inovasi Pengolahan Tembaga AMMAN, Lahir di Sumbawa- Diakui Dunia",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+688,2026-05-29,"AMMAN Jadi Tempat Kerja Favorit, Apa yang Dinilai Karyawan?",positif,Lainnya,latih,netral,Lingkungan & Sosial
+689,2026-05-29,"IHSG Menguat 1,43% ke 6.217 di Sesi I Jumat (29/5), CUAN, BRPT, AMMN Top Gainers LQ45",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+690,2026-05-30,AMMN: When Passive Selling Creates an Active Opportunity,positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+691,2026-05-31,"Asing Net Sell Rp 12,43 Triliun Sepekan, TPIA, BBCA dan AMMN Paling Banyak Dijual",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+692,2026-05-31,"TPIA, BBCA, hingga AMMN Jadi Sasaran Jual Investor Asing",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+693,2026-06-02,AMMAN Masuk Daftar Tempat Kerja Terbaik di Indonesia,positif,Lainnya,latih,positif,Lainnya
+694,2026-06-03,"Posisi Anyar Grup Salim di Amman Mineral Usai Lego 1,15 Miliar Saham AMMN",negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+695,2026-06-03,"IHSG Turun 4,3%, Terbeban Saham AMMN Hingga BRMS",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+696,2026-06-03,"IHSG Ditutup Melemah 254 Poin ke 5.941, AMMN Paling Merana",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+697,2026-06-05,"Bagi Hasil PT Amman Anjlok, NTB Cuma Kebagian US$ 3,3 Juta",negatif,Regulasi & Ekspor,latih,negatif,Regulasi & Ekspor
+698,2026-06-08,"Pastikan Kelancaran Pengolahan Mineral, Kegiatan Tambang di Batu Hijau Gunakan Laser 3D",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+699,2026-06-11,"IHSG Hari Ini Berpotensi Menguat, Pantau Pergerakan Saham AMMN, MINA hingga WIFI",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+700,2026-06-11,"IHSG Melemah 0,28% ke 5.886 pada Kamis (11/6), HRTA, CUAN, AMMN Jadi Top Losers LQ45",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+701,2026-06-11,"IHSG Turun 0,3% ke 5.886,032 Dipicu Harga Saham 419 Emiten, Ada BREN, CUAN dan AMMN",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+702,2026-06-15,"IHSG Terbang Pagi Ini Setelah Perang AS-Usai, Pantau Saham AMMN dan DEWA",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+703,2026-06-15,"IHSG Menguat 5,03% ke 6.309 di Sesi I Senin (15/6), DEWA, BUMI, AMMN Top Gainers LQ45",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+704,2026-06-15,"Rekrutmen Karyawan PT. AMNT, Bupati Jamin Tidak Ada Titipan",netral,Lingkungan & Sosial,latih,negatif,Lingkungan & Sosial
+705,2026-06-15,RAPOR MERAH PENYALURAN PPM AMNT: KONSORSIUM AKTIVIS NTB DESAK AUDIT INDEPENDEN DAN EVALUASI TOTAL DEPARTEMEN SOCIAL IMPACT,negatif,Lingkungan & Sosial,latih,negatif,Lingkungan & Sosial
+706,2026-06-17,"Menakar Peluang Kebangkita Saham AMMN, Begini Prospeknya",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+707,2026-06-17,"Awal Perdagangan, IHSG Naik 1,28% ke 6.335,122 Diungkit Saham BBCA, BBRI, BMRI, TLKM, UNVR, AMMN dan CDIA",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+708,2026-06-18,AMMAN Gelar Tiga Lomba Kreatif Peringati Hari Lingkungan Hidup Sedunia,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+709,2026-06-19,"Perluas Akses Kerja, Disnakertrans NTB Apresiasi Roadshow Rekrutmen PT Amman Mineral",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+710,2026-06-19,"IHSG Turun 0,73% ke 6.127 Sesi I, Top Losers LQ45: TLKM, TOWR, AMMN, Jumat (19/6)",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+711,2026-06-20,"Didepak MSCI, Bisakah AMMN, BREN, dan TPIA Kembali Masuk Indeks?",netral,Keuangan & Saham,latih,negatif,Keuangan & Saham
+712,2026-06-22,"Berakhir di 6.116,690, IHSG Turun 0,98% Dipicu Saham TPIA, AMMN, BREN, CUAN, BBCA, BBNI dan TLKM",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+713,2026-06-22,"Turun 1,3%, IHSG Sesi I ke 6.099,925 Terbebani Saham BBCA, BBRI, BMRI, UNVR, TLKM, BREN, CUAN dan AMMN",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+714,2026-06-23,"IHSG Sesi I Ditutup Anjlok 1,29 Persen, Saham DSSA, AMMN, Hingga BBCA Jadi Pemberat",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+715,2026-06-23,"Kinerja Amman Mineral (AMMN) Diprediksi Positif, Cermati Rekomendasi Sahamnya",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+716,2026-06-25,Nasib AMMN-BRMS Saat Harga Emas Hilang Pijakan,negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+717,2026-06-26,"Amman Mineral Perkuat Aksi Iklim, Reklamasi Lahan Capai 859,61 Hektare hingga 2025",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+718,2026-06-26,Strategi Amman Mineral (AMMN) Perkuat Bisnis Tambang Batu Hijau,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+719,2026-06-29,"Target Harga Rp6.000, Saham Emiten Tambang AMMN Layak Dibeli?",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+720,2026-06-29,"Rekomendasi Saham Hari Ini: AMMN, BBNI, BRMS & TLKM, IHSG Diprediksi Bergerak Terbatas",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+721,2026-06-29,Rebalancing MSCI: Mengapa AMMN dan DSSA Lebih Tangguh dari Saham Prajogo Pangestu?,positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+722,2026-06-29,"IHSG Koreksi, Cermati Ini! BBCA 'Penjaga Indeks' | Exit MSCI, AMMN & DSSA Aman?",netral,Keuangan & Saham,uji,negatif,Keuangan & Saham
+723,2026-06-29,Di Balik Hijaunya Tambang Batu Hijau,positif,Lingkungan & Sosial,uji,positif,Produksi & Operasi
+724,2026-06-30,"IHSG Longsor 1,4% ke 5.738 di Pagi Ini (30/6), Top Losers LQ45: HRTA, AMMN, SMGR",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+725,2026-06-30,Beda Arah Proyeksi Saham AMMN & ANTM Kala Harga Emas Mendingin,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+726,2026-06-30,Kisah Jorina Waworuntu Memimpin Pengelolaan Lingkungan di Tambang Batu Hijau,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+727,2026-06-30,"AMMAN Perkuat Komitmen Lingkungan, Reklamasi Lahan Capai 859 Hektare",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+728,2026-07-01,"Direktur Utama Amman Mineral Beli 1,6 Juta Saham",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+729,2026-07-01,"Laba Diproyeksi Naik 2 Kali Lipat, Simak Rekomendasi Saham AMMN",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+730,2026-07-02,"AMMN Diproyeksi Masuk Masa Kejayaan Baru, Berpotensi Raup Laba Jumbo di 2026",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+731,2026-07-02,Nasib Warga Sumbawa Barat Ketika Tambang dan Smelter Tembaga Datang,netral,Lingkungan & Sosial,latih,positif,Smelter & Hilirisasi
+732,2026-07-02,"Rekomendasi Saham Hari Ini: AMMN, ESSA, MNCN & TLKM, IHSG Berpotensi Rebound Terbatas",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+733,2026-07-03,Bandara AMMAN Poto Tano Bisa Layani Masyarakat Umum,positif,Lainnya,latih,positif,Lainnya
+734,2026-07-03,"Direktur Amman Mineral International Borong 1,4 Juta Saham",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+735,2026-07-03,"Direktur baru AMMN Anthony Mathias perdana borong 1,4 juta saham",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+736,2026-07-05,"10 Saham Penopang IHSG Sepekan: AMMN, DCII hingga BREN Pimpin Top Leaders",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+737,2026-07-06,"IHSG Berpeluang Lanjut Penguatan Senin (6/7), Cermati Saham BUMI, PADI, AMMN",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+738,2026-07-06,"Direksi Amman Mineral (AMMN) Borong Saham, Berikut Target Harga Konsensus Analis",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+739,2026-07-06,"Investasi Pribadi, Direktur Amman Mineral Beli Saham Rp 3 Miliar",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+740,2026-07-07,"IHSG Sesi I Naik 0,5% ke 5.943,532 Diungkit Saham BBCA, BBRI, BBNI, AMMN dan CUAN",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+741,2026-07-07,"Potensi Cuan Terbesar di Saham BUMI, Diikuti AMMN, ANTM, TINS",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+742,2026-07-07,"Saham Tambang Kembali Bersinar, AMMN, ANTM, Hingga BUMI Potensi Cuan Gede",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+743,2026-07-08,"IHSG Dibuka Turun 0,75% ke 5.941, Saham AMMN, MORA hingga TPIA Kompak Merah",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+744,2026-07-08,"AI Bantu Amman Tingkatkan Perolehan Mineral hingga 2,5 Persen",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+745,2026-07-08,"IHSG Ditutup Anjlok 1,89% ke 5.873 pada Rabu (8/7), SMGR, MBMA, AMMN Top Losers LQ45",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+746,2026-07-08,Aksi Borong Berlanjut! Anthony Robert Mathias Kembali Serok Ratusan Ribu Saham AMMN di Tengah Pergerakan Harga,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+747,2026-07-08,AMMN hingga Grup Barito Picu Pelemahan IHSG Hari Ini,negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+748,2026-07-08,AMMAN Gunakan AI untuk Tingkatkan Efisiensi Pengolahan Mineral,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+749,2026-07-08,"AMMN, ANTM, hingga BRMS: Saham Mana yang Prioritas?",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+750,2026-07-08,"Direksi AMMN Serok Saham Rp17 Miliar saat Harga Anjlok, Ada Apa?",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+751,2026-07-08,"Harga masih di bawah Rp4.000, tiga Direktur AMMN borong saham",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+752,2026-07-08,"AMMAN Deploys AI to Boost Mineral Recovery, Improve Mining Efficiency",positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+753,2026-07-08,"Direksi Borong Saham AMMN Saat Turun, Ini Kata Analis",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+754,2026-07-09,AMMAN Manfaatkan Kecerdasan Buatan untuk Optimalkan Perolehan Mineral,positif,Produksi & Operasi,uji,positif,Lingkungan & Sosial
+755,2026-07-09,"Harga Anjlok, Direksi AMMN Malah Serok Saham Rp17 Miliar, Ada Apa?",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+756,2026-07-09,Aksi Borong Saham Bos AMMN: Anthony Robert Tambah Kepemilikan di Harga Rp3.380-Rp3.460,positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+757,2026-07-10,"Anak Usaha AMMN gelontorkan US$2,84 juta untuk eksplorasi tambang",netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+758,2026-07-10,Rantai Ekologis: Jalan Baru Reklamasi AMMAN dari Lahan Tambang ke Hutan Mandiri,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+759,2026-07-10,"Saham Komoditas Mulai Bangkit, Samuel Sekuritas Jagokan AMMN, ANTM, BUMI, dan TINS",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+760,2026-07-10,"Rekomendasi Saham 10 Juli 2026: BRMS, AMMN, BNBR, CPIN, HRTA",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+761,2026-07-12,Amman Mineral (AMMN) Dikabarkan Jajaki Rencana Listing Saham di Bursa Hong Kong,netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+762,2026-07-13,"Rekomendasi Saham 13 Juli 2026: CUAN, DSSA, BUMI, AMMN, ASII, AADI",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+763,2026-07-13,Bos AMMN Sebut Belum Ada Rencana Dual Listing,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+764,2026-07-13,"Nilai Capai Rp254 Triliun, AMMN Bidik Pendanaan Lebih Besar di Hong Kong",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+765,2026-07-13,AMMN Dikabarkan Pertimbangkan Dual Listing di Hong Kong,netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+766,2026-07-13,"Rumor Dual Listing AMMN di Hong Kong Mencuat, Agoes Projosasmito: Belum Ada Rencana",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+767,2026-07-13,Amman (AMMN) Dikabarkan Jajaki Dual Listing di Bursa Hong Kong,netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+768,2026-07-13,"Rumor IPO AMMN di Hong Kong Kian Kencang, Seperti ini Mekanismenya",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+769,2026-07-14,"Rekomendasi Saham 14 Juli 2026: BRPT, TPIA, BUMI, AMMN, hingga CDIA",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+770,2026-07-14,Bocoran Info Emiten Grup Sinar Mas (DSSA) dan Afiliasi Salim (AMMN),netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+771,2026-07-14,"IHSG Dibuka Turun 0,18% ke 6.026, Saham BMRI, AMMN hingga DSSA Kompak Merah",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+772,2026-07-14,"Adu Kuat Freeport vs Amman, Siapa Unggul di Hilirisasi Tembaga RI?",netral,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+773,2026-07-14,Smelter Tembaga AMNT Capai Kapasitas Maksimum Per Juni 2026,positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+774,2026-07-14,AMNT Bidik Produksi 16 Ton Emas & 162.000 Ton Katoda Tembaga - Energi,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+775,2026-07-14,Amman Mineral Sebut Smelter yang Rusak Sudah Beroperasi Penuh sejak Juni 2026,positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+776,2026-07-14,"Ada Kans Lanjutkan Rebound, Ini Enam Saham Berstatus Buy: BRPT, TPIA, BUMI, MINA, AMMN, dan CDIA",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+777,2026-07-14,"Amman Mineral target produksi emas tembus 16,1 ton pada akhir 2026",netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+778,2026-07-14,Amman Mineral Bidik Produksi 16 Ton Emas dan 162.000 Ton Tembaga di 2026,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+779,2026-07-14,"Sempat Telat Beroperasi, Ini Kendala Proyek Smelter Milik Amman",negatif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+780,2026-07-14,Amman Mineral Targetkan Produksi Emas Naik Empat Kali Lipat pada 2026,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+781,2026-07-14,"Smelter pulih, Amman genjot produksi katoda tembaga hingga emas",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+782,2026-07-14,Amman Mineral Targetkan Produksi 16 Ton Emas di 2026,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+783,2026-07-14,Smelter Tembaga Amman Mineral Sudah Berproduksi di Juni 2026,positif,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+784,2026-07-15,"IHSG Ditutup Naik Tipis 0,04% ke 6.041,9 Rabu (15/7), Top Gainers: ESSA, ANTM, AMMN",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+785,2026-07-15,"Manuver AMMN, NCKL hingga ANTM Pacu Eksplorasi demi Mesin Pertumbuhan Baru",netral,Produksi & Operasi,latih,netral,Keuangan & Saham
+786,2026-07-15,Amman Mineral Nusa Tenggara Bidik Produksi Emas Capai 16 Ton di Tahun 2026,netral,Produksi & Operasi,uji,netral,Produksi & Operasi
+787,2026-07-15,"Babak Pembuktian Hilirisasi Tembaga, Smelter Freeport dan Amman Diuji",netral,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+788,2026-07-16,Amman Mineral (AMMN) Anggap Spekulatif Isu Dual Listing di Bursa Saham Hong Kong,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+789,2026-07-16,AMMAN Targetkan Produksi 16 Ton Emas Tahun 2026,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+790,2026-07-16,Bos AMMN Buka Suara soal Rumor Listing di Bursa Hong Kong,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+791,2026-07-16,"IHSG Menguat Berkat Saham AMMN, BMRI dan BBRI",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+792,2026-07-16,"IHSG Sesi I Ditutup ke Zona Hijau, Ditopang Saham AMMN, WIFI, Hingga TINS",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+793,2026-07-16,"IHSG Naik 0,37% ke 6.064 di Sesi I, Top Gainers LQ45: WIFI, HRTA, AMMN, Kamis (16/7)",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+794,2026-07-16,"IHSG Dibuka Menguat ke 6.058, Top Gainers LQ45: SMGR, AMMN dan ISAT, Kamis (16/7)",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+795,2026-07-17,"Ada Kabar Dual Listing di Hong Kong, Berikut Penjelasan Bos Amman Mineral (AMMN)",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+796,2026-07-17,"Efek MSCI Kian Pudar, IHSG Lanjut Rally | Momen Grup Prajogo, Update AMMN & SSIA",netral,Keuangan & Saham,latih,negatif,Keuangan & Saham
+797,2026-07-18,100 Tahun Setelah Batu Hijau,netral,Lingkungan & Sosial,latih,positif,Produksi & Operasi
+798,2026-07-18,"Amman Mineral Bantah Isu Dual Listing di Hong Kong, Ini Faktanya",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+799,2026-07-20,"Alexander Ramlie Borong 3,14 Juta Saham AMMN, Kepemilikan Naik Jadi 188,92 Juta Saham",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+800,2026-07-20,"Alexander Ramlie Borong 3,13 Juta Saham AMMN, Cek Harganya Hari Ini",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+801,2026-07-20,"Komisaris Serok 3,14 Juta Saham AMMN, Nilai Tembus Rp 12,26 Miliar",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+802,2026-07-21,"IHSG Hari Ini Melesat ke Level 6.319,85 Ditopang Saham AMMN dan BBRI",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+803,2026-07-21,"Komisaris Amman Mineral Borong Saham Rp12,18 Miliar, Sinyal Percaya Diri ke Prospek Tambang",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+804,2026-07-22,"IHSG Ditutup Melemah usai BI Tahan Suku Bunga, Saham AMMN hingga UNTR Lesu",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+805,2026-07-22,"Rapor IPO Jumbo RI: Beda Nasib Saham BUKA, GOTO, MTEL, hingga AMMN",netral,Keuangan & Saham,latih,negatif,Keuangan & Saham
+806,2026-07-22,"IHSG Sesi I Ditutup ke Zona Merah, Saham BRMS, BRPT, Hingga AMMN Jadi Pemberat",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+807,2026-07-22,"Alexander Ramlie Borong Lagi 1,47 Juta Saham Amman Mineral (AMMN)",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+808,2026-07-22,"Harga kembali ke Rp4.000, Alexander Ramlie borong AMMN Rp18,16 miliar",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+809,2026-07-22,"Alexander Ramlie Borong 1,47 Juta Saham Amman Mineral (AMMN)",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+810,2026-07-22,"Komisaris Borong Saham AMMN 1,47 Juta Lembar Saat Harga Bergejolak",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+811,2026-07-23,"Menengok Tren Naik Harga Saham AMMN, Efek Sentimen Sesaat atau Perbaikan Fundamental?",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+812,2026-07-23,"Alexander Ramlie Borong Saham AMMN Rp 18,16 Miliar",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+813,2026-07-23,"IHSG Sesi I Ditutup Melonjak 1,51 Persen, Ditopang Saham DSSA, AMMN, hingga BREN",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+814,2026-07-24,"Smelter Tembaga AMMAN Resmi Tuntas, Indonesia Tambah Senjata Baru Kuasai Hilirisasi Mineral Dunia",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+815,2026-07-24,"Akhirnya Smelter Tembaga Milik AMMAN Resmi Rampung, Topang Hilirisasi dan Nilai Tambaga Mineral",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+816,2026-07-24,"ATM Emas, Bukti Nyata Integrasi Hulu-Hilir Pertambangan AMMAN di Batu Hijau",positif,Smelter & Hilirisasi,uji,positif,Produksi & Operasi
+817,2026-07-24,Amman Mineral (AMMN) Resmi Merampungkan Pembangunan Smelter Tembaga,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+818,2026-07-24,"Smelter Rampung, Babak Baru Hilirisasi AMMAN Resmi Dimulai",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+819,2026-07-24,"Smelter Tembaga AMMAN Resmi Rampung, Olah 900 Ribu Ton Konsentrat Setahun",positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+820,2026-07-24,Proyek Smelter Tembaga AMMAN Rampung Dibangun di Sumbawa Barat,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+821,2026-07-24,"Kans Masih di Zona Merah, Analis Sarankan Buy Saham Ini: AKRA, LSIP, AMMN, BRMS, PTRO, dan INTP",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+822,2026-07-24,"Cek Deretan Saham Rekomendasi Hari Ini, dari AMMN hingga INTP",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+823,2026-07-25,"Selesai Uji Kinerja, Smelter Tembaga 900 Ribu Ton Milik AMMAN Siap Pacu Hilirisasi Nasional",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+824,2026-07-25,Smelter Tembaga AMMAN di Sumbawa Barat Selesai Dibangun,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+825,2026-07-25,"Smelter Tembaga Amman Rampung, Kapasitas 900 Ribu MT per Tahun",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+826,2026-07-25,"Tercanggih Dunia, ini Keunggulan Smelter Tembaga AMMN",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+827,2026-07-26,Jejak Keberlanjutan AMMAN: Saat Tambang Mengubah Nasib Warga,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+828,2026-07-26,Proyek smelter Amman berkapasitas 900 ribu ton siap dukung hilirisasi,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+829,2026-07-27,"Tuntaskan Pembangunan Smelter Tembaga, Begini Rekomendasi Saham AMMN",positif,Keuangan & Saham,latih,netral,Smelter & Hilirisasi
+830,2026-07-27,"AMMAN Dukung PORPROV XII NTB 2026, Dorong Kemajuan Olahraga, Budaya, dan UMKM Lokal",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+831,2026-07-27,"Smelter AMMAN Resmi Beroperasi Penuh, Setahun Bisa Olah 900.000 Metrik Ton Konsentrat Hasil Tambang",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+832,2026-07-28,"Rampungkan Proyek Smelter, Kinerja AMMN Bakal Moncer",positif,Keuangan & Saham,latih,positif,Smelter & Hilirisasi
+833,2026-07-28,"KONI Sumbawa Apresiasi Dukungan Pemda, PT Amman Mineral dan Sponsor untuk Kontingen PORPROV XII NTB 2026",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+834,2026-07-29,Seri Kedua M-15 Amman Mineral Men's World Tennis Championship 2026 Digelar di Bali,netral,Lainnya,uji,netral,Lainnya
+835,2026-07-30,"Dari Perut Bumi ke Ruang Usaha, Amman Merajut Nilai Tambah di Sumbawa",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+836,2026-07-31,"Dari Batu Hijau ke Hilirisasi, Smelter AMMAN Ubah Masa Depan Mineral",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+837,2026-07-31,"Ditopang Saham ASII dan AMMN, IHSG Menguat 0,48%",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+838,2026-07-31,"IHSG Ditutup Menguat ke 6.236, Ditopang Laju BREN, BBRI hingga AMMN Cs",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+839,2026-07-31,Secercah Harapan di Balik Rampungnya Smelter AMMAN di Sumbawa Barat,positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+840,2026-08-01,Dekarbonisasi Industri AMMAN melalui Energi Bersih dan Smart Grid Berbasis AI,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+841,2026-08-03,"Rekomendasi Saham Hari Ini: Ada BBRI, AMMN, hingga SGER",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+842,2026-08-03,"IHSG Berpeluang Melanjutkan Reli, Analis Rekomendasikan PTRO, TPIA, ELSA, AMMN, RAJA, dan BUMI",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+843,2026-08-03,"Rekomendasi Saham Ajaib Sekuritas Hari Ini (MDKA, AMMN, ARCI)",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+844,2026-08-03,"Saham Pilihan Hari Ini: BMRI, AMMN, BRPT, dan EMTK Saat Pasar Masih Bullish",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+845,2026-08-03,"IHSG Bersinar, Serok Saham ASII, BRPT, INCO, dan AMMN",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+846,2026-08-04,"Smelter AMMAN Dibuka ke Publik, Warga Sumbawa Barat Diberi Ruang",positif,Lingkungan & Sosial,latih,positif,Smelter & Hilirisasi
+847,2026-08-04,Arah IHSG Agustus 2026: Prospek Saham AMMN dan DSSA,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+848,2026-08-04,"IHSG Stagnan, Katalis Lainnya? Momentum Lanjutan AMMN, Menarikkah? Update DSSA!",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+849,2026-08-05,"Reliance Sekuritas Prediksi Penguatan IHSG dengan Saham Pilihan AMMN, BRMS, hingga SCMA",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+850,2026-08-05,"Ada Kans Lanjutkan Rebound, Empat Saham Ini: AMMN, BRMS, HMSP, dan SCMA Berstatus Buy",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+851,2026-08-05,"IHSG Naik ke 6.351, Saham BUMI, BBCA, ANTM hingga AMMN Diburu Investor",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+852,2026-08-05,"Menjaga Air Tanah Dimulai dari Laut, Cara AMMAN Merawat Masa Depan dari Teluk Benete",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+853,2026-08-05,"IHSG Menguat Usai Data PDB, Saham DCII hingga AMMN Melonjak",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+854,2026-08-06,"Sinyal Saham Emas: AMMN, SIMP, BRMS Siap Rally?",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+855,2026-08-06,"Asing Jual Bersih Rp 631,7 Miliar, Saham AMMN Justru Melonjak 26%, Apa Pendorongnya?",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+856,2026-08-06,"Rekomendasi Saham Ajaib Sekuritas Hari Ini (AMMN, RATU, MYOR)",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+857,2026-08-06,"IHSG Sesi I Ditutup Datar, Ditekan Saham BBCA, AMMN, hingga TINS",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+858,2026-08-07,Rekor Harga Tembaga dan Prospek Saham Amman Mineral (AMMN),positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+859,2026-08-07,"Harga Tembaga Dunia Cetak Rekor, Saham AMMN Diprediksi Paling Diuntungkan",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+860,2026-08-07,"BNI Sekuritas Jagokan Saham BMRI, BUMI, AMMN,BIPI, VKTR, dan BRPT",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+861,2026-08-10,"Rekomendasi Saham Ajaib Sekuritas Hari Ini (AMMN, INET, CDIA)",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+862,2026-08-10,"Pasar bisa Berbalik Menguat, Analis Sarankan Buy Saham Ini: BMRI, BUMI, AMMN, BIPI, VKTR, dan BRPT",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+863,2026-08-10,"Laporan Bulanan AMMN: Manajemen Kompak Pertebal Kepemilikan, Free Float Menyusut Tipis",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+864,2026-08-10,Jejak Amman Mineral di Pesisir Jerowaru; Perjuangan Pelaku UMKM Berbasis Rumahan Memanfaatkan Potensi Bahari dan Perikanan,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+865,2026-08-12,"AMMAN Bawa Literasi AI Berstandar ASEAN ke UTS, 100 Mahasiswa dan Dosen Ikuti Pelatihan",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+866,2026-08-12,"Awas Kembali Koreksi, Enam Saham Ini Jadi Pilihan: INDF, JPFA, ULTJ, AMMN, ELSA, dan ADRO",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+867,2026-08-12,"Rekomendasi Saham 12 Agustus 2026: INDF, JPFA, ULTJ, AMMN, ELSA, ADRO",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+868,2026-08-13,Amman Gelar Pelatihan AI bagi Dosen dan Mahasiswa di UTS,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+869,2026-08-13,"IHSG Ditutup di 6.301, Saham AMMN Jadi Pemberat",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+870,2026-08-16,"BEI Catat 5 Saham Pemberat IHSG, ASII hingga AMMN Masuk Daftar",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+871,2026-08-18,Urat Nadi Ekonomi di Bayang-Bayang Smelter: Menakar 'Multiplier Effect' AMMAN bagi Ketahanan UMKM Sumbawa Barat,netral,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+872,2026-08-18,AMMAN Boyong Program Internasional AI Ready ASEAN ke UNRAM untuk Dorong Transformasi Digital NTB,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+873,2026-08-18,"Tertekan di Awal Sesi II, ini Dua Skenario AMMN hingga Akhir",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+874,2026-08-19,"Perkuat Literasi AI, Unram Bersama AMMAN dan Kaizen Collaborative Impact Dorong Kesiapan Civitas melalui Kelas AI Ready ASEAN",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+875,2026-08-20,"IHSG menguat 1,47% ke 6.487 Sesi I Kamis (20/8), MBMA, HRTA, AMMN Top Gainers LQ45",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+876,2026-08-20,"IHSG Ditutup Menanjak ke 6.501, Saham Tambang AMMN, BUMI, BRMS Melesat",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+877,2026-08-20,"Asing Gelontorkan Rp648 Miliar di Sesi I IHSG, Saham AMMN dan BBRI Diborong",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+878,2026-08-20,"IHSG Melonjak 1,68% ke 6.501, Top Gainers LQ45: MBMA, AMMN, HRTA, Kamis (20/8)",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+879,2026-08-20,"IHSG Menguat pada Perdagangan Kamis (20/8) Pagi, AMMN, HRTA, DEWA Top Gainers LQ45",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+880,2026-08-20,"IHSG Naik 1,47% ke 6.488, Saham AMMN-BBRI Diborong Asing",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+881,2026-08-20,"Net Buy Melesat Rp 680,46 Miliar, Pemodal Asing Buru Saham Komoditas Emas Dipimpin AMMN",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+882,2026-08-20,"IHSG Naik Kembali Tembus Level 6.500, Saham AMMN Melonjak 7,97%",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+883,2026-08-20,Pernyataan Tegas : Presidium Keturunan Asli Dodo Desak PT Amman Patuhi Perjanjian 2004,negatif,Lingkungan & Sosial,latih,negatif,Lingkungan & Sosial
+884,2026-08-20,Nasib Laporan Keuangan Amman Mineral (AMMN),netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+885,2026-08-20,"IHSG Dibuka Menguat ke 6.447, Saham AMMN, ANTM, hingga EMAS Naik ke Zona Hijau",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+886,2026-08-20,Gubernur Berharap Operasi Penuh Smelter AMNT Beri Efek Ganda bagi Ekonomi NTB,netral,Smelter & Hilirisasi,latih,netral,Smelter & Hilirisasi
+887,2026-08-20,"Ada BSI, Pegadaian, Hingga Amman, Asosiasi Bank Emas Nasional Dibentuk",netral,Lainnya,latih,positif,Keuangan & Saham
+888,2026-08-20,"Perdagangan asing hijau, AMMN catat top buy Rp408 miliar",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+889,2026-08-21,Beasiswa SMK Unggulan AMMAN Bantu Anak Lingkar Tambang Menggapai Impian,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+890,2026-08-21,Membangun Jembatan Masa Depan Dari Bawah Perut Bumi Batu Hijau -,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+891,2026-08-21,"Sebelum Bahaya Menjadi Bencana, AMMAN Membaca Risiko dengan Teknologi",positif,K3 & Insiden,uji,positif,Produksi & Operasi
+892,2026-08-21,"Investor Asing Borong Saham AMMN, BBRI, dan ANTM Ratusan Miliar",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+893,2026-08-21,"Rekomendasi Saham Hari Ini: AMMN, BUMI, hingga UNVR",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+894,2026-08-21,"Asing Borong Saham Tambang AMMN, ANTM, hingga INCO Kerek IHSG Tembus 6.500",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+895,2026-08-21,"Rekomendasi Saham Hari Ini 21 Agustus 2026: AMMN, BUMI, TAPG, LSIP hingga UNVR",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+896,2026-08-22,Menambang dengan Hati : Misi AMMAN – BKSDA Jaga Si Jambul Kuning,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+897,2026-08-23,Melihat Babak Baru Hilirisasi Smelter 'Pintar' AMMAN di Sumbawa Barat,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+898,2026-08-24,"IHSG Menguat ke 6.535,2 di Pagi Ini (24/8), Top Gainers LQ45: WIFI, ANTM, AMMN",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+899,2026-08-24,"Rekomendasi Saham Ajaib Sekuritas Hari Ini (PGEO, ANTM, AMMN)",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+900,2026-08-24,"IHSG Dibuka Menguat ke 6.528, Saham TPIA, DSSA dan AMMN Kompak Hijau",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+901,2026-08-24,Emas di Ujung Rantai Produksi Batu Hijau,netral,Smelter & Hilirisasi,latih,positif,Produksi & Operasi
+902,2026-08-24,"Smelter AMMAN Rampung 100 Persen, KSB Bersiap Masuki Era Industri",positif,Smelter & Hilirisasi,uji,positif,Smelter & Hilirisasi
+903,2026-08-24,PT AMMAN di Penghujung Pengharapan Sumbawa Barat,netral,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+904,2026-08-24,Menambang Masa Depan: Transisi Strategis AMNT dari Batu Hijau ke Elang-Dodo Rinti,netral,Produksi & Operasi,latih,positif,Produksi & Operasi
+905,2026-08-26,"Rekomendasi Saham Tim Analis Bareksa Hari Ini: MIKA, AMMN & UNVR, IHSG Uji 6.450-6.500",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+906,2026-08-27,"Rekomendasi Saham Hari Ini: AMMN, BRIS, EXCL",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+907,2026-08-28,"Dari Sumbawa, AMMAN Menjaga Mimpi Anak Bangsa Lewat Beasiswa",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+908,2026-08-28,"IHSG Diprediksi Sideways, Cermati DEWA, ENRG, ICBP, PTRO hingga AMMN",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+912,2026-08-31,"IHSG Melemah Tipis ke 6.515,8 di Pagi Ini (31/8), Top Losers LQ45: HRTA, AMMN, MDKA",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+913,2026-09-01,"IHSG Dibuka Naik 0,43% ke 6.553, Saham BYAN, BMRI, dan AMMN Melaju",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+914,2026-09-03,"Kembalikan Kesuburan Tanah Maluk, Amman Mineral Bangkitkan Ekonomi Lokal",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+915,2026-09-03,"Warga Desa Jamu Resah!Diduga Ada ""Perburuan Lahan""Konveyor PT AMMAN Mineral Tanpa Sosialisasi Resmi",negatif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+916,2026-09-03,Amman Mineral Memulai Babak Baru Ekspansi Tambang Emas Sumbawa,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+917,2026-09-03,Babak Baru Raksasa Tambang Emas–Tembaga Amman Mineral (AMMN) dari Tanah Sumbawa,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+919,2026-09-03,"IHSG Sesi I Menguat 1,03% ke 6.663 Ditopang Saham BBRI, AMMN & DSSA",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+920,2026-09-04,"Reliance Sekuritas Jagokan 4 Saham Hari Ini, Ada AMMN hingga FILM",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+921,2026-09-04,"Rekomendasi Saham Hari Ini: ASII, AMMN, hingga RATU",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+922,2026-09-04,AMMAN Bersiap Jadi Mesin Hilirisasi,positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+923,2026-09-05,"Top 50 Tambang Terbesar Dunia Tambah Kapitalisasi US$ 357 Miliar, AMMN Masuk",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+925,2026-09-08,Angin Buritan Bertiup ke Amman Mineral (AMMN),positif,Keuangan & Saham,uji,netral,Keuangan & Saham
+926,2026-09-08,"IHSG Ditutup Naik 1,01% ke 6.686, Saham AMMN, BBRI hingga MDKA Melaju",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+927,2026-09-08,"IHSG Dibuka Menguat 0,41% ke 6.646, Saham Komoditas BUMI AMMN Tancap Gas",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+928,2026-09-08,"IHSG Tembus Level 6.600, Saham AMMN Terbang",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+929,2026-09-09,"Saham AMMN Tersengat Rekor Harga Tembaga, Simak Proyeksi Terbaru",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+930,2026-09-09,"Harga Tembaga Dunia Cetak Rekor, Saham AMMN dan MDKA Berpotensi Kecipratan Cuan",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+931,2026-09-09,"Saham AMMN & MDKA Menguat, Harga Tembaga Cetak Rekor",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+932,2026-09-09,"Ogah Lepas Saham AMMN, Medco (MEDC) Ungkap Prospek Emas-Tembaga",positif,Keuangan & Saham,uji,netral,Keuangan & Saham
+933,2026-09-09,"Ditanya Kemungkinan Jual Saham Amman (AMMN), Ini Jawaban Bos Medco (MEDC)",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+934,2026-09-09,MedcoEnergi (MEDC) Buka Suara Soal Peluang Divestasi Saham Amman (AMMN),netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+935,2026-09-09,"MedcoEnergi Pertahankan Saham AMMN, Prospek Emas dan Tembaga Jadi Pertimbangan",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+936,2026-09-09,"Terdorong Reli Harga Tembaga, Saham AMMN Diborong Banyak Broker",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+937,2026-09-09,Bakal Jual Saham AMMN? Ini Penjelasan Medco,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+938,2026-09-09,Respons Medco Soal Potensi Divestasi Saham AMMN,netral,Keuangan & Saham,latih,negatif,Keuangan & Saham
+939,2026-09-09,Kode Keras Emiten Panigoro MEDC di Saham Amman Mineral (AMMN),netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+940,2026-09-09,Nasib AMMN di Tangan Medco Energi,netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+941,2026-09-10,"AMMN Dirumorkan Bidik Bursa Hong Kong, Incar Dana Minimal Rp17,5 Triliun",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+942,2026-09-10,"IHSG Naik 15,63% dalam 2 Bulan, Ini Jejak Akumulasi Broker BBCA, BBRI, dan AMMN",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+943,2026-09-10,Lotim Terima Dividen Rp8 Miliar dari PT Amman Mineral,netral,Regulasi & Ekspor,uji,negatif,Lainnya
+944,2026-09-10,"Harga Tembaga Rally Hingga Mencapai Rekor, AMMN Lebih Diuntungkan Dibanding MDKA?",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+945,2026-09-10,"Jelang Rebalancing GDX dan GDXJ, AMMN Diprediksi Masuk, PSAB Keluar",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+946,2026-09-11,"Diam-Diam Grup Salim Lego 1,01 Miliar Saham Amman Mineral (AMMN)",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+947,2026-09-11,"Amman Mineral (AMMN) Disebut Incar Dana Rp 17,6 Triliun Lewat IPO di Hong Kong",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+948,2026-09-11,"Harga Tembaga & Timah Meroket, AMMN, MDKA atau TINS?",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+949,2026-09-12,"Outflow Rp3,36 triliun bebani IHSG, AMMN hingga MDKA jadi penopang",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+950,2026-09-12,"Saham Tambang AMMN, MDKA, UNTR, ANTM Topang IHSG Sepekan",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+951,2026-09-12,"Daftar Saham Paling Laris Sepekan: ANTM dan AMMN Diburu, Big Caps Perbankan Meredup",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+954,2026-09-13,"AMMN Terdepan, Ini Jajaran Saham Paling Dominan",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+955,2026-09-14,"Rekomendasi Saham Tim Analis Bareksa Hari Ini: IMPC, AMMN dan UNTR",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+956,2026-09-14,"Arus Dana Besar Mengarah ke AMMN dan BRMS, EMAS Hadapi Outflow",positif,Keuangan & Saham,uji,netral,Keuangan & Saham
+957,2026-09-14,AMMN dan BRMS Jadi Duet Maut,positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+958,2026-09-14,"Rekomendasi Saham Tim Analis Bareksa Hari Ini: TAPG, IMPC & AMMN, IHSG Berpotensi Rebound",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+959,2026-09-14,"IHSG Dibuka Turun 0,25% ke 6.525, Saham MEDC, AMMN dan UNTR Justru Melaju",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+960,2026-09-15,"IHSG Dibuka Turun 0,63% ke 6.493 Dibebani Saham AMMN, BYAN, hingga BBNI",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+961,2026-09-15,"IHSG Bangkit, Serok Saham ASII, BMRI, dan AMMN",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+962,2026-09-15,"Daftar Saham PER Terendah & Tertinggi LQ45 (14 September 2026), MDKA dan AMMN Disorot",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+963,2026-09-15,AMMN dan BRMS Menguat di Peta Indeks Emas Global,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+964,2026-09-16,"IHSG Berpeluang Lanjutkan Pelemahan Uji Support 6.390, Sebaliknya Saham AMMN hingga BRMS Layak Dilirik",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+965,2026-09-16,"Rekomendasi Saham Hari Ini, Rabu 16 September 2026: AMMN, BRMS, SRSN",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+966,2026-09-16,"Rekomendasi Saham Jelang Keputusan The Fed: BUMI, MEDC, AMMN hingga RAJA",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+967,2026-09-16,"Market Recap Sesi 1: IHSG Naik 0,36%, BYAN Melonjak 15,44%, Simak AMMN dan DSSA",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+968,2026-09-16,"Rekomendasi Saham Bareksa Tim Analis Bareksa Hari Ini: AMMN, BBRI & JPFA",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+969,2026-09-16,"Rekomendasi Saham Hari Ini: UNVR, AMMN, dan DSSA di Tengah IHSG Fluktuatif Jelang FOMC",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+970,2026-09-16,Amman Mineral Internasional (AMMN) Disorot,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+971,2026-09-16,"Rekomendasi Saham Pilihan 2027 dari BUMI, ANTM, INCO, Hingga AMMN, Cek Komoditas Andalan di BEI",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+972,2026-09-16,"Jadi Top Foreign Buy, Saham AMMN dan BRMS Masih Layak Dilirik?",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+973,2026-09-17,"Daftar Saham PER Terendah & Tertinggi LQ45 (16 September 2026), DEWA dan AMMN Disorot",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+974,2026-09-17,"IHSG Kamis Melesat ke 6.462,43, AMMN dan INCO Top Losers LQ45",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+975,2026-09-18,"Daftar Saham PER Terendah & Tertinggi LQ45 (17 September 2026), CUAN dan AMMN Disorot",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+976,2026-09-18,"Asing Jual Saham Tambang Rp229 Miliar, AMMN Paling Banyak Dilepas",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+977,2026-09-18,"IHSG Rebound & Asing Net Buy | BYAN akan Dijual, Efeknya? Koreksi AMMN, Menarik?",netral,Keuangan & Saham,uji,positif,Keuangan & Saham
+978,2026-09-19,"AMMN Paling Dilirik Pekan ini, BUMI dan BBCA Banyak Dilepas",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+979,2026-09-21,"AMMN hingga BRMS Jadi Incaran Jual UBS Sekuritas (AK), Cek Rinciannya",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+980,2026-09-21,"Penjualan dan Laba Meroket di Semester I 2026, Begini Proyeksi dan Target Saham AMMN",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+981,2026-09-21,Amman Mineral Raih Laba US$504 Juta di Semester I 2026,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+982,2026-09-21,Amman Mineral Swings to $498 Million Profit as Sales Surge,positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+983,2026-09-21,"Kinerja Amman Mineral (AMMN) Semester I/2026: Penjualan Tembus US$2,05 Miliar, Berbalik Cetak Laba",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+984,2026-09-21,"AMMN di Luar Perkiraan, Cuan Sahamnya ke Depan Bisa 50%",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+985,2026-09-21,AMMN Balik Cetak Laba US$504 Juta pada Semester I/2026,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+986,2026-09-21,"AMMN Cetak Laba Bersih Rp8,89 Triliun Semester I-2026",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+987,2026-09-21,"Penjualan Amman (AMMN) Melesat 1.0024%, Laba Bersih Capai US$ 497 Juta",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+988,2026-09-21,Amman (AMMN) Kerek Target Produksi Emas 2026 jadi 775.000 Ons,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+989,2026-09-21,"Laba AMMN Melonjak ke Rp8,89 Triliun, Ini Kinerja Semester I 2026 dan Faktor yang Perlu Dipantau",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+990,2026-09-21,"Laba AMMN melonjak 435%, siapkan Elang untuk gantikan Batu Hijau",positif,Keuangan & Saham,latih,positif,Produksi & Operasi
+991,2026-09-21,"Amman Mineral (AMMN) Cetak Laba Bersih Rp8,6 Triliun pada Semester I-2026",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+992,2026-09-21,PENGUMUMAN PENYUSUNAN STUDI AMDAL PT AMMAN MINERAL NUSA TENGGARA,netral,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+993,2026-09-21,"📈 AMMN 1H26: Laba Bersih US$498 Juta pada 1H26, Sejalan Ekspektasi",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+994,2026-09-21,"AMMN Karungkan Laba USD504 Juta H1 2026, Utang Bersih Drop 13 Persen",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+995,2026-09-22,Amman Naikkan Target Produksi Konsentrat Emas 2026 hingga 34%,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+996,2026-09-22,"AMMN Menambang Momentum, Cuan Diburu",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+997,2026-09-22,"Manuver Amman Mineral (AMMN) Siapkan Tambang Elang, Apa Penopang Laba Rp 8,9 T?",netral,Produksi & Operasi,uji,positif,Produksi & Operasi
+998,2026-09-22,AMMAN Buka Konsultasi Publik AMDAL Proyek Elang,netral,Lingkungan & Sosial,latih,netral,Produksi & Operasi
+999,2026-09-22,PT Amman Tingkatkan Target Produksi Emas 2026 jadi 775.000 Ons,positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+1000,2026-09-22,"FTSE Resmi Naikkan Kelas Vietnam, Apa Artinya bagi IHSG? Potensi AMMN Berlanjut?",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+1001,2026-09-22,"IHSG Dibuka Rebound 0,35%, Saham MEDC, ADMR, hingga AMMN Ngegas",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1002,2026-09-22,"IHSG Melemah Jelang Pengumuman BI Rate, Saham AMMN-CUAN Masih Hot",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1003,2026-09-22,"Tersingkir dari MSCI Mei 2026, Rapor AMMN Berbalik Laba Berkat Tembaga",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1004,2026-09-22,"AMMN Catat Laba US$ 497,9 Juta, BYAN Dapat Tambahan Kuota Batu Bara",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1005,2026-09-22,"Produksi Tinggi, AMMN Balikkan Posisi Rugi Jadi Laba",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1006,2026-09-22,Amman Mineral (AMMN) Belum Aman,negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1007,2026-09-22,Investasi tambang Blok Elang Sumbawa diperkirakan Rp8 triliun,netral,Produksi & Operasi,latih,positif,Produksi & Operasi
+1008,2026-09-22,"AMMAN Gelar Konsultasi Publik Studi AMDAL Proyek Elang, Dorong Partisipasi Masyarakat dalam Proses Kajian Lingkungan",netral,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+1009,2026-09-22,Prospek Anyar Saham AMMN dan Pertaruhan Amman Mineral di Tambang Elang,netral,Produksi & Operasi,latih,positif,Keuangan & Saham
+1010,2026-09-22,"AMMN: Cadangan Bijih di Tambang Elang Naik 2,6%, Batu Hijau 10,2%",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+1011,2026-09-22,"Kinerja Amman (AMMN) Melejit, Analis Pasang Target Harga hingga Level Ini",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1012,2026-09-22,"Produksi Konsentrat Tembaga Amman (AMMN) Naik 136%, Emas 481%",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+1013,2026-09-22,AMMN Ubah Rugi Jadi Laba Berkat Peningkatan Produksi,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1014,2026-09-22,Intip Outlook Kinerja Amman Mineral (AMMN) Usai Sukses Cetak Laba di Semester I-2026,positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1015,2026-09-23,Digitalisasi Dan AI Topang Efisiensi dan Produktivitas Kinerja AMMAN,positif,Produksi & Operasi,latih,positif,Keuangan & Saham
+1016,2026-09-23,"Uji Publik Blok Elang, Pemkab Sumbawa Harapkan Partisipasi Aktif Masyarakat",netral,Lingkungan & Sosial,uji,netral,Lingkungan & Sosial
+1017,2026-09-23,Investasi Tambang Blok Elang Sumbawa Ditaksir Capai Rp8 Triliun,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+1018,2026-09-23,"Reliance Sekuritas Jagokan 4 Saham Hari Ini, Ada AMMN hingga SMGR",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1019,2026-09-23,"Kecenderungan Berbalik Menguat, Analis Rekomendasikan Empat Saham Ini: AMMN, UNVR, PGEO, dan SMGR",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1020,2026-09-24,"IHSG Sesi 1 Anjlok 1 Persen, Terbebani Saham BUMI, AMMN, Hingga TLKM",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1021,2026-09-24,"Jelang Proyek Blok Elang, DPRD Agendakan Audiensi Khusus Bersama PT AMNT",netral,Regulasi & Ekspor,latih,netral,Produksi & Operasi
+1022,2026-09-25,"Perburuan Logam Mulia Berlanjut, Peluang Emas AMMN, HRTA, BRMS",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1023,2026-09-26,"PT AMNT Menuju Konstruksi, Pemda Sumbawa Siapkan Tenaga Kerja Lokal hingga 20 Ribu",positif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+1024,2026-09-27,"Laba Amman Mineral (AMMN) Melonjak 111%, UOB KayHian Pasang Target di Rp 7.000",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1025,2026-09-28,"Laba AMMN Meroket 111 Persen, Target Saham Dipatok Segini",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1026,2026-09-28,"Proyeksi Masih Merah, BNI Sekuritas Rekomendasikan Saham: CUAN, INKP, AMMN, ANTM, TPIA, dan RAJA",netral,Keuangan & Saham,uji,positif,Keuangan & Saham
+1027,2026-09-28,"Rekomendasi Saham 28 September 2026: CUAN, INKP, AMMN, ANTM, TPIA, RAJA",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1028,2026-09-29,Kinerja Keuangan AMMN Melonjak di Semester I 2026,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1029,2026-09-29,"Bupati Sumbawa Tegaskan Investasi AMNT Harus Berpihak pada Rakyat, Hak Daerah Penghasil Tak Bisa Ditawar",netral,Regulasi & Ekspor,latih,netral,Lingkungan & Sosial
+1030,2026-09-29,Tersangka ke-5 Kasus Nikel CNI Ternyata Komisaris Amman Mineral,negatif,Lainnya,latih,negatif,Lainnya
+1031,2026-09-29,"Amman Mineral (AMMN) Mengebor Cuan Baru, Sahamnya Bisa Melonjak 55%",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1032,2026-09-30,"Tersangka Kelima Kasus Korupsi Nikel Rp401M, Ternyata Komisaris AMMN",negatif,Lainnya,latih,negatif,Lainnya
+1033,2026-09-30,Komisaris AMMN Teguh Pamuji jadi Tersangka Korupsi Nikel Sultra - Nasional,negatif,Lainnya,uji,negatif,Lainnya
+1034,2026-09-30,"Jangan Terlewat Pasar bisa Rebound Hari Ini, Koleksi Enam Saham Ini: CUAN, BUMI, AMMN, DEWA, TPIA, dan INCO",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1035,2026-09-30,"10 Saham Penggerak IHSG September 2026, UNTR, AMMN & SINI Puncaki Top Leaders",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1036,2026-09-30,"Rekomendasi Saham 30 September 2026: CUAN, BUMI, AMMN, DEWA, TPIA, INCO",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1037,2026-10-01,"Simak Rekomendasi Teknikal Saham AMMN, INDF, dan BBRI untuk Kamis (1/10)",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1038,2026-10-01,"IHSG Dibuka Turun 0,06% ke 6.062, Saham GOTO, TLKM, hingga AMMN Ambrol",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1039,2026-10-01,IUP AMNT Blok Elang-Dodo Didorong Beralih ke Sumbawa,netral,Regulasi & Ekspor,uji,netral,Produksi & Operasi
+1040,2026-10-01,AMMN Nonaktifkan Komisaris M. Teguh Pamuji di Tengah Proses Hukum,negatif,Lainnya,latih,negatif,Lainnya
+1041,2026-10-01,AMMN Siap Perkuat Tata Kelola Terkait Susunan Dewan Komisaris,netral,Lainnya,uji,netral,Lainnya
+1042,2026-10-01,"Pertambangan Emas Ilegal Kian Marak di Kecamatan Jereweh KSB, Masuk Kawasan Konsesi PT SBM - PT AMMAN",negatif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1043,2026-10-01,"Nomura Kerek Proyeksi Laba AMMN, Simak Target Harga Terbaru",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1044,2026-10-01,"Terseret Kasus Korupsi Nikel, AMMAN Nonaktifkan Komisaris Teguh Pamuji",negatif,Lainnya,uji,negatif,Lainnya
+1045,2026-10-01,"Teguh Pamuji jadi Tersangka Kasus Nikel, AMMAN Siapkan Langkah Strategis",negatif,Lainnya,uji,negatif,Lainnya
+1046,2026-10-01,"Komisaris Jadi Tersangka Kasus Nikel PT CNI, Amman Mineral Buka Suara",negatif,Lainnya,latih,negatif,Lainnya
+1047,2026-10-02,"IHSG Sesi I Melemah ke 5.990, AMMN dan GOTO Jadi Penekan",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1048,2026-10-02,"IHSG Turun 0,32% ke 5.990 Sesi I Jumat (2/10), Saham WIFI, AMMN, AMRT Top Losers LQ45",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1049,2026-10-02,"Daftar Saham PER Terendah & Tertinggi LQ45 (1 Oktober 2026), GOTO dan AMMN Disorot",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1050,2026-10-02,"Komisaris Tersangkut Kasus Hukum, AMMAN Pertimbangkan Bahas Evaluasi di RUPS",negatif,Lainnya,latih,negatif,Lainnya
+1051,2026-10-02,"Proses Hukum Teguh Pamuji, AMMAN Siapkan Opsi hingga RUPS » Berita energi & Minerba Hari Ini",negatif,Lainnya,latih,negatif,Lainnya
+1052,2026-10-02,"IHSG Melemah 0,32%, Saham WIFI dan Amman Mineral Jadi Pemberat",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1053,2026-10-02,"M. Teguh Pamuji jadi tersangka, begini respons manajemen AMMN",negatif,Lainnya,uji,negatif,Lainnya
+1054,2026-10-02,"Soal Teguh Pamuji, Amman (AMMN) Ambil Langkah Tata Kelola Terkait Susunan Dewan Komisaris",netral,Lainnya,uji,negatif,Lainnya
+1055,2026-10-02,"Teguh Pamuji Jadi Tersangka, AMMAN Siapkan Langkah Terkait Susunan Dewan Komisaris",negatif,Lainnya,uji,negatif,Lainnya
+1056,2026-10-03,"Daftar Saham PER Terendah & Tertinggi LQ45 (2 Oktober 2026), GOTO dan AMMN Disorot",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1057,2026-10-04,Kejagung Tetapkan Komisaris AMMAN M. Teguh Pamuji Tersangka Korupsi Nikel Kolaka,negatif,Lainnya,uji,negatif,Lainnya
+1058,2026-10-04,"Tersandung Kasus Hukum, Komisaris AMMN Ini Dinonaktifkan Sementara",negatif,Lainnya,uji,negatif,Lainnya
+1059,2026-10-04,Kata AMMN Usai Komisarisnya Jadi Tersangka Nikel Sultra -,negatif,Lainnya,uji,negatif,Lainnya
+1060,2026-10-05,"IHSG Sesi I Ditutup Menguat Tipis, Dihadang Saham GOTO Hingga AMMN",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1061,2026-10-06,"BYAN dan AMMN angkat IHSG naik 1,21% saat saham bank turun",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1062,2026-10-06,"IHSG Ditutup Kembali Melesat 1,26%, Saham BYAN hingga AMMN Jadi Penggerak",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1063,2026-10-06,"IHSG Hari Ini Menguat 1,21% ke 6.192,93, GOTO hingga AMMN Jadi Top Gainers",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1064,2026-10-06,"IHSG Menguat 1,21% ke 6.192 pada Selasa (6/10), GOTO, AMMN, INDY Top Gainers LQ45",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1065,2026-10-06,"IHSG Ditutup Naik 1,21% ke 6.192, Saham GOTO, AMMN, INDY Melaju",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1066,2026-10-07,"IHSG Berpeluang Naik Lagi, Analis Jagokan Saham AMMN, ANTM, ELSA, INDF",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1067,2026-10-07,"Daftar Saham PER Terendah & Tertinggi LQ45 (6 Oktober 2026), GOTO dan AMMN Melesat",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1068,2026-10-07,Saham GOTO dan AMMN Melesat Pada Perdagangan 6 Oktober 2026,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1069,2026-10-07,Gerak Lincah Amman (AMMN) Tangkap Peluang Bullish Permintaan Tembaga,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1070,2026-10-07,"Bos AMMN Bicara Listing di Hong Kong, Saham Bisa Segini",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1071,2026-10-08,"IHSG Lanjut Koreksi, Serok Saham AMMN, CMRY, ADRO, dan MEDC",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1072,2026-10-08,"Selektif Trading Saat Pasar Fluktuatif, Koleksi Saham Ini: MDKA, AMMN, PTRO, JPFA, SGER, dan UVCR",positif,Keuangan & Saham,uji,netral,Keuangan & Saham
+1073,2026-10-08,"IHSG Ditutup Ambles 1,88% ke Level 6.031,28, Saham CUAN, AMMN, hingga EMTK Tertekan",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1074,2026-10-08,"IHSG Anjlok 1,88% ke 6.031, BBRI dan AMMN Jadi Pemberat di Tengah Jual Bersih Asing",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1075,2026-10-08,BERITA POPULER: Haji Isam Kuasai BYAN hingga AMMN Eksplorasi Listing di Hong Kong,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1076,2026-10-08,"IHSG Anjlok 1,88% ke 6.031 pada Kamis (8/10/2026), CUAN, AMMN, EMTK Top Losers LQ45",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1077,2026-10-08,"Rekomendasi Saham 8 Oktober 2026: MDKA, AMMN, PTRO, JPFA, SGER, UVCR",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1078,2026-10-09,"IHSG Sesi I Ditutup Hijau, Ditopang Saham TLKM, AMMN, hingga BBRI",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1079,2026-10-09,"HRTA dan AMMN Pimpin Top Gainers LQ45, IHSG Uji Penguatan di Awal Perdagangan",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1080,2026-10-09,"AMMN Kedatangan 5.791 Investor pada September 2026, Free Float Naik Tipis",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1081,2026-10-09,"AMMN Genjot Pengeboran di NTB, Perkuat Cadangan Tembaga dan Emas",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+1082,2026-10-09,"Artikel ""Dari Lapangan Sumbawa Barat, Menjemput Mimpi di Panggung Sepak Bola"" Sabet Juara I Cerita Sasambo AMMAN 2026",netral,Lainnya,latih,netral,Lainnya
+1083,2026-10-11,"Amman Mineral (AMMN) Masuki Fase Produksi Menguntungkan, Target Saham di Rp 7.000",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1084,2026-10-11,"Ini Daftar Lengkap Pemenang Cerita Sasambo AMMAN 2026, Ada Wartawan Dunia Energi Sabet Juara 1",netral,Lainnya,uji,netral,Lainnya
+1085,2026-10-12,"Kisah Inspiratif di Balik Industri Pertambangan, Pemenang Cerita Sasambo AMMAN 2026 Diumumkan",netral,Lainnya,latih,netral,Lainnya
+1086,2026-10-12,"IHSG Berpeluang Naik Awal Pekan, Analis Jagokan Saham AMMN, BUMI hingga INKP",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1087,2026-10-12,"10 Saham LQ45 dengan PER Terendah & Tertinggi (9 Oktober 2026), INDY dan AMMN Melesat",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1088,2026-10-12,"Mirae Prediksi MSCI Masih Bekukan Saham RI, BREN, DSSA & AMMN Perlu Penuhi Syarat",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1089,2026-10-12,"IHSG Dibuka Menguat ke 6.113,86. Saham ANTM, AMMN, hingga BUMI Melaju",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1090,2026-10-12,Amman (AMMN) Perluas Kompetisi Cerita Sasambo ke Tingkat Nasional dengan Ratusan Karya,netral,Lainnya,latih,netral,Lainnya
+1091,2026-10-12,Saham Amman Mineral (AMMN) Diramal ke Sini,netral,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1092,2026-10-12,"Daftar 36 Pemenang Cerita Sasambo AMMAN 2026, Jurnalis Majalah TAMBANG Raih Juara",netral,Lainnya,latih,netral,Lainnya
+1093,2026-10-12,"AMMAN Umumkan 36 Pemenang Cerita Sasambo 2026, 277 Karya Jurnalis Bersaing",netral,Lainnya,latih,netral,Lainnya
+1094,2026-10-14,"Kisi-Kisi Terbaru Saham AMMN, ANTM Cs di Tengah Ledakan AI & Data Center",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1095,2026-10-15,"Cek Rekomendasi Teknikal Saham CTRA, AMMN, dan ESSA untuk Jumat (16/10)",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1096,2026-10-16,"IHSG Anjlok 11,25 persen, Saham DSSA, BBCA, hingga AMMN Rontok",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1097,2026-10-16,"Daftar Saham PER Terendah & Tertinggi LQ45 (15 Oktober 2026), PGAS dan AMMN Menguat",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1098,2026-10-17,Awas!! AMNT Melibatkan Calo Tanah Bebaskan Proyek Belt Comfeyor Dodo,negatif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+1099,2026-10-18,"Ramalan Kinerja AMMN, INCO, hingga BRMS plus Target Harga Saham",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+1100,2026-10-18,Analis Menilai Prospek Saham INCO ANTM dan AMMN,netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1101,2026-10-18,Operasional Smelter PT Amman Mineral Nusa Tenggara (AMNT) Harus Berjalan Konsisten Sesuai Perencanaan,netral,Smelter & Hilirisasi,uji,netral,Lingkungan & Sosial
+1102,2026-10-19,Investor Selektif Memilih Saham AMMN ANTM BRMS dan INCO,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1103,2026-10-19,"Prospek AMMN, ANTM, BRMS, dan INCO hingga 2027, Mana yang Menarik?",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1104,2026-10-19,"IHSG Anjlok 3,64% ke 4.996 pada Senin (19/10/2026), MDKA, AMMN, MBMA Top Losers LQ45",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1105,2026-10-22,Amman Mineral (AMMN) Siap Buyback Saham Rp 1 T,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1106,2026-10-22,Amman Mineral (AMMN) Siapkan Buyback Saham Rp 1 Triliun,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1107,2026-10-22,Emiten Afiliasi Salim (AMMN) Berencana Buyback Saham hingga Rp1T,positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1108,2026-10-22,"BRIDS Pangkas Target IHSG Jadi 6.000, Jagokan Saham AMMN, BBNI, hingga TINS",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1109,2026-10-22,"Rekomendasi Saham Analis 22 Oktober 2026: AMMN, DSSA, INCO, MAPA, KLBF, PGEO",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1110,2026-10-23,Amman Mineral (AMMN) Berencana Buyback Saham hingga Rp1 Triliun,positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1111,2026-10-23,"IHSG Naik Betah di Level 5.400 pada Sesi I, Saham BYAN hingga AMMN Jadi Pendorong",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1112,2026-10-23,AMMN Mulai Eksekusi Aksi Buyback Saham Rp 1 Triliun,positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1113,2026-10-23,"Daftar Saham PER Terendah & Tertinggi LQ45 (22 Oktober 2026), AMMN dan ANTM Melesat",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1114,2026-10-24,"Amman Mineral (AMMN) Buyback Rp 1 Triliun, Ini Rekomendasi Analis",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1116,2026-10-25,"Siapkan Dana Rp1 Triliun, AMMN Gelar Buyback Saham",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1117,2026-10-25,"Potensi Asam Sulfat AMMAN Mineral, Bagaimana Peluang Hilirisasi Pupuk di NTB?",positif,Smelter & Hilirisasi,latih,positif,Smelter & Hilirisasi
+1118,2026-10-25,"Buyback AMMN Rp 1 Triliun, Simak Rekomendasi dan Target Harganya",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1119,2026-10-25,AMMN Siapkan Buyback Saham Rp1 Triliun hingga Januari 2027,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1120,2026-10-26,"Rekomendasi Saham Analis 26 Oktober 2026: INET, AMMN, CUAN, EMAS, DEWA, TOBA",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1121,2026-10-26,"IHSG Berpeluang Tembus 5.458, MNC Sekuritas Rekomendasikan AMMN, BULL, ENRG, dan GGRM",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1122,2026-10-26,"Kans Lenjutkan Rebound Tetap Masih Ada, Enam Saham Ini Disarankan: INET, AMMN, CUAN, EMAS, DEWA, dan TOBA",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1123,2026-10-26,"Gandeng AMMAN, PWI Sumbawa Sukses Gelar OKK Perdana se-Pulau Sumbawa",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1124,2026-10-26,"Rogoh Kocek Rp 1 Triliun, AMMN Eksekusi Buyback",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1125,2026-10-26,"Kemitraan PWI–AMMAN, Dukung Peningkatan Kualitas Wartawan se-Pulau Sumbawa",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1126,2026-10-27,"AMMAN Buka Lowongan di 13 Bidang untuk Tambang Batu Hijau, Pelamar Asal KSB Diutamakan",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1127,2026-10-28,"Rekomendasi Saham Hari Ini: ADMR, MBMA, dan AMMN",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1128,2026-10-28,"IHSG Ditutup Naik 0,31% ke 5.282 pada Rabu (28/10), ASII, BBCA, AMMN Top Gainers LQ45",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1129,2026-10-29,"Daftar Saham PER Terendah & Tertinggi LQ45 (28 Oktober 2026), PGAS dan AMMN Menguat",positif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1130,2026-10-29,"Saham IDX Commodity 20: BRMS Catat Rasio Free Float Tertinggi, AMMN Miliki Bobot Terbesar",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1131,2026-10-30,"BEI Luncurkan Indeks IDX Commodity 20, Diisi AMMN Sampai ANTM",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1132,2026-10-30,"AMMAN (AMMN) Cetak Laba Bersih Rp15,8 Triliun, Balik Rugi Jadi Untung",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1133,2026-10-30,"Saham Koreksi Lebar, Amman Mineral (AMMN) Mulai Intervensi Pasar",negatif,Keuangan & Saham,uji,netral,Keuangan & Saham
+1134,2026-10-30,"Amman Mineral (AMMN) Cetak Laba US$ 880 Juta hingga September, Berbalik dari Rugi",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1135,2026-10-30,"BEI Luncurkan IDX Commodity 20, Bobot Saham AMMN Terbesar",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1136,2026-10-30,Amman Mineral (AMMN) Catat Laba US$880 Juta di Kuartal III-2026,positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1137,2026-10-30,"Produksi smelter makin optimal, kinerja AMMN meroket triple digit",positif,Keuangan & Saham,uji,positif,Smelter & Hilirisasi
+1138,2026-10-30,"Amman Mineral Raup Laba Bersih Rp 15,9 Triliun hingga September 2026",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1139,2026-10-30,"Amman Mineral (AMMN) Bukukan Laba Bersih Rp15,56 Triliun per Kuartal III/2026",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1140,2026-10-30,Amman Mineral (AMMN) Berbalik Untung,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1141,2026-10-31,"Laba AMMN Melonjak Jadi US$880 Juta, Produksi Emas Naik 616%",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1142,2026-11-02,"Laba Amman Mineral (AMMN) Melonjak, Prospek Produksi Tembaga dan Emas Jadi Katalis",positif,Keuangan & Saham,uji,positif,Produksi & Operasi
+1143,2026-11-02,"Prospek 4 Saham Emas: Adu Ekspansi MDKA, AMMN, EMAS dan BRMS, Mana yang Menarik?",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1144,2026-11-03,Amman Minerals (AMMN) Genjot Kapasitas Katoda Tembaga,positif,Smelter & Hilirisasi,uji,positif,Keuangan & Saham
+1145,2026-11-03,"IHSG Dibuka Menguat ke 5.125, Top Gainers LQ45: GOTO, MBMA, AMMN, Selasa (3/11)",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1146,2026-11-04,"Saham BRPT hingga AMMN Jadi Pemberat, IHSG Kembali Merah di Sesi I",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1147,2026-11-04,"Pasar bisa Lanjutkan Koreksi, Analis Sarankan Buy and Sell Saham Ini: INDF, ISAT, AMMN, dan EMAS",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+1148,2026-11-04,"Laba Amman Mineral (AMMN) Melonjak, Mengapa Sahamnya Tertekan?",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+1149,2026-11-04,Kilau Amman Mineral (AMMN) Berlanjut,positif,Keuangan & Saham,uji,netral,Keuangan & Saham
+1150,2026-11-04,"Didepak MSCI, Penjualan Ekspor Q3 Tumbuh, AMMN Cetak Laba Melesat!",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1151,2026-11-05,"Rekomendasi Saham 5 November 2026: BRMS, HRTA, INCO,AMMN, CPIN, IATA",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1152,2026-11-05,"Kinerja AMMN Melonjak, Ramp Up Smelter Jadi Katalis Pertumbuhan Berikutnya",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1153,2026-11-05,"AMMN, MDKA hingga ANTM: Siapa Paling Gemuk Potensi Cuannya?",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1154,2026-11-05,"Harga Emas Dunia Melonjak, Saham MDKA, ARCI, dan AMMN Terbang hingga 14%",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1155,2026-11-05,"IHSG Ditutup Naik 2,25% ke 5.030, Saham BBCA, BBRI & AMMN Kompak Hijau",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1156,2026-11-05,"IHSG Menguat 2,25% ke 5.030 pada Kamis (5/11), MDKA, AMMN, AMRT Top Gainers LQ45",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1157,2026-11-05,"10 Saham BBCA, TLKM, dan AMMN Paling Banyak Dibeli Asing Saat IHSG Menguat",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1158,2026-11-06,"IHSG Menguat 2,25% ke Level 5.030, Saham BBCA, BBRI, dan AMMN Kompak Menghijau",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1159,2026-11-06,"Saham Tambang Emas ANTM, MDKA, dan AMMN di Tengah Harga US$4.000",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1160,2026-11-07,"Penjualan Melejit Tiga Digit, AMMN Membalikkan Kerugian Menjadi Laba",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1161,2026-11-07,"Adu Strategi Emiten Komoditas AMMN, ADRO Cs Bidik Pertumbuhan 2027",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1162,2026-11-09,Ahmad Salim: Investasi Pembangunan Belt Conveyor AMNT Rp90 Triliun Harus Dikawal Agar Bermanfaat Bagi Masyarakat Sumbawa,netral,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+1163,2026-11-09,"IHSG Dibuka Menguat 0,84% ke 5.092, Saham BBCA, BMRI hingga AMMN Melaju",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1164,2026-11-10,"Dampak Politik AS ke Saham DCII Hingga AMMN CS, Emiten Pusat Data dan Komoditas RI",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1165,2026-11-10,"Jelang Pengumuman MSCI, IHSG Dibuka Hijau Disokong Saham BMRI hingga AMMN",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1166,2026-11-10,"IHSG Ditutup Menguat 1,02% ke 5.125, Saham AMMN, ASII dan BYAN Melaju",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1167,2026-11-10,"IHSG Menguat 1,02% ke Level 5.125,73, Saham ASII hingga AMMN Topang Penguatan Pasar",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1168,2026-11-11,"Didepak MSCI & Bukan HSC, Fundamental AMMN Ditopang Glencore dan ANTAM",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+1169,2026-11-11,"Hanya Berhenti di MoU, Karyawan AMMAN Tak Kunjung MCU di RSUD Asy-Syifa’, Bupati Diminta Tegas",negatif,Lingkungan & Sosial,latih,negatif,Lingkungan & Sosial
+1170,2026-11-11,"Blok Elang Butuh 20.000 Tenaga Kerja, Disnakertrans Siapkan SDM Lokal",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+1171,2026-11-11,"IHSG Bakal Menguat di Tanggal Cantik 11-11, PGEO hingga AMMN Masuk Radar",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+1172,2026-11-11,"IHSG Diprediksi Uji 5.235 di Tanggal Cantik 11-11, PGEO hingga AMMN Masuk Radar",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+1173,2026-11-12,DPRD NTB: Investasi AMNT Rp90 triliun harus sejahterakan warga Sumbawa,netral,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+1174,2026-11-13,"IHSG Melonjak 2,66%, MNC Sekuritas Rekomendasikan AMMN hingga LSIP",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1175,2026-11-13,"IHSG Dibuka Turun ke 5.218, Top Losers LQ45: BRPT, AMMN, MDKA, Jumat (13/11)",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1176,2026-11-13,AMNT akan Investasikan Rp80 Triliun untuk Pengembangan Tambang di Sumbawa,positif,Produksi & Operasi,latih,positif,Lingkungan & Sosial
+1177,2026-11-13,"Olah 158 Ton Sampah Organik, Program AMMAN Libatkan 2.491 Pelajar di Sumbawa Barat",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1178,2026-11-16,"Adu AMMN dan MDKA Saat Harga Tembaga Jeblok, Siapa yang Sudah Diskon Besar?",negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1179,2026-11-16,"Deretan Saham dengan Laba Tumbuh tapi Harga Masih Diskon, Ada AMMN hingga ANTM",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1180,2026-11-17,IHSG Turun ke 5305 Setelah Saham BBCA dan AMMN Melemah,negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1181,2026-11-17,"Mayoritas Sahamnya Memerah Saat RUPS, Ini Rekomendasi AMMN, VIVA, MDIA, dan SMAR",negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1182,2026-11-17,Bupati Tanggapi Soal MCU Karyawan AMMAN di RSUD Asy-Syifa’ yang Tak Kunjung Terealisasi,negatif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+1183,2026-11-17,"IHSG Ditutup Melemah 0,30% ke 5.304, Terganjal BBCA hingga AMMN Cs",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1184,2026-11-17,"IHSG Terkoreksi 0,30% ke 5.304 pada Selasa (17/11), BRPT, ESSA, AMMN Top Losers LQ45",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1185,2026-11-17,"Emiten AMMN SMAR dan MDIA Gelar RUPS, Saham Melemah",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1186,2026-11-18,Kemenhub Terbitkan Izin Sementara Bandara AMMAN di Sumbawa Barat,positif,Lainnya,latih,positif,Lainnya
+1187,2026-11-18,"Saham BBRI, ASII hingga AMMN Jadi Pemberat Utama IHSG Hari Ini",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1188,2026-11-19,"Harga Emas dan Logam Industri Loyo, Bagaimana Nasib Saham AMMN-MDKA Cs?",negatif,Keuangan & Saham,latih,netral,Keuangan & Saham
+1189,2026-11-19,"Jadi Tersangka Korupsi, Teguh Pamudji Resmi Diberhentikan dari Komisaris AMMN",negatif,Lainnya,latih,negatif,Lainnya
+1190,2026-11-19,"RUPSLB AMMN Sepakat Ganti Komisaris, Teguh Pamuji Resmi Mundur",netral,Lainnya,latih,negatif,Lainnya
+1191,2026-11-19,Abdul Hadi Sambut Baik Terbitnya Kepmen Penggunaan Bandara Khusus Amman Mineral Poto Tano untuk Kepentingan Umum,positif,Lainnya,uji,positif,Lainnya
+1192,2026-11-19,Teguh Pamuji Mundur dari Kursi Komisaris Amman Mineral (AMMN),netral,Lainnya,uji,negatif,Lainnya
+1193,2026-11-20,"Analisis Saham BBRI, BBNI, ASII, dan AMMN",netral,Keuangan & Saham,uji,positif,Keuangan & Saham
+1194,2026-11-20,"IHSG Dibuka Melemah 1,11% ke 5.136, Terseret Koreksi BBCA, BBRI, dan AMMN",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1195,2026-11-20,"IHSG Hari Ini Anjlok 1,5%, Asing Borong AMMN Rp25 M",positif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1196,2026-11-20,"Wacana 70 Persen Hasil Tambang untuk Negara, Bagaimana Saham MDKA hingga AMMN?",negatif,Regulasi & Ekspor,latih,netral,Keuangan & Saham
+1197,2026-11-20,"IHSG Sesi I Jumat Turun 1,50% ke 5.116,30, Asing Jual Bersih Rp398,3 Miliar: BBCA Paling Banyak Dilepas, AMMN Paling Banyak Dibeli",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1198,2026-11-20,"Jadi Tersangka Korupsi Nikel, Teguh Pamudji Resmi Dicopot dari Komisaris AMMN",negatif,Lainnya,latih,negatif,Lainnya
+1199,2026-11-20,"Imbas kasus korupsi nikel, AMMN copot M. Teguh Pamuji",negatif,Lainnya,latih,negatif,Lainnya
+1200,2026-11-20,"Perluas Akses Pendidikan, UNAIR Jalin Kerja Sama Beasiswa PT Amman Mineral Nusa Tenggara bagi Mahasiswa Sumbawa Barat",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1201,2026-11-20,"Terseret Kasus Korupsi Nikel, Teguh Pamuji Dicopot dari Komisaris AMMN",negatif,Lainnya,latih,negatif,Lainnya
+1202,2026-11-22,"Apa itu Saham AMMN? Profil, Sektor Usaha & Sejarah Emiten",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1203,2026-11-22,"IHSG Babak Belur, AMMN hingga BRMS Jadi Biang Kerok Pelemahan Indeks",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1204,2026-11-24,"IHSG Melonjak 1,5% ke 5.295,2 di Pagi Ini (24/11), Top Gainers LQ45: ISAT, AMMN, MDKA",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1205,2026-11-25,Sekda Sumbawa Dorong Pengusaha Lokal Masuk Rantai Pasok PT AMNT,netral,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1206,2026-11-25,"Harga Tembaga dan Emas Melemah, AMMN dan MDKA Dinilai Punya Daya Tahan Berbeda",netral,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1207,2026-11-26,"IHSG Ditutup Melemah 0,84% Ke 5.197, Saham BBRI, DCII & AMMN Kompak Merah",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1208,2026-11-26,"IHSG Dibuka Menguat 0,57% ke 5.227 Ditopang Laju BMRI dan AMMN Cs",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1209,2026-11-27,"AMMN di Harga Rp3.220, Valuasi Murah atau Value Trap?",netral,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1210,2026-11-27,"Waspada Pasar Masih Fluktuatif, Analis Sarankan Trading di Saham Ini: EMAS, DSSA, AMMN, INDY, ADMR, dan NCKL",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+1211,2026-11-27,"Rekomendasi Saham 27 November 2026: EMAS, DSSA, AMMN, INDY, ADMR, NCKL",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1212,2026-11-28,Fantastis! Investasi Tambang Emas Blok Elang Sumbawa Rp90 Triliun,positif,Produksi & Operasi,latih,netral,Produksi & Operasi
+1213,2026-11-29,"IHSG Hari Ini Diproyeksi Menguat, Investor Bisa Cermati Saham MEDC, BUMI, AMMN",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1214,2026-11-30,"Kans Rebound Masih Berlanjut, Berikut Spec Buy Enam Saham Hari Ini: BBRI, BUMI, BRMS, DEWA, BUVA, AMMN",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1215,2026-11-30,"IHSG Bertengger di Zona Hijau Hari Ini (30/11), Saham BMRI, AMMN hingga TINS Dongkrak Indeks",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1216,2026-11-30,"Rekomendasi Saham 30 November 2026: BBRI, BUMI, BRMS, DEWA, BUVA, AMMN",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1217,2026-11-30,"Saham AMMN melonjak 5,34% ke Rp3.550, kenaikan terbesar sejak 5 November",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1218,2026-11-30,"IHSG Ditutup Naik 1,05%, Saham BREN, AMMN hingga MDKA Naik ke Zona Hijau",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1219,2026-11-30,"AMMN Anggota Baru di 3 Indeks Syariah BEI, Berlaku Efektif 1 Desember",positif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1220,2026-11-30,Kode Keras Saham Tambang ANTM & AMMN Cs Hadapi Harga Komoditas 2027,netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1221,2026-11-30,"Menilik Peluang Cuan Senin, 30 November 2026: Saham MEDC, BUMI, AMMN",netral,Keuangan & Saham,latih,positif,Keuangan & Saham
+1222,2026-11-30,"Harga Emas dan Tembaga Rebound, Cermati Prospek Saham ARCI, AMMN, ANTM, dan MDKA",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1223,2026-11-30,"IHSG Ditutup Hijau di Sesi I, Ditopang Saham MDKA, TLKM, hingga AMMN",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1224,2026-12-01,Prospek Amman Mineral (AMMN) Resmi Jadi Penghuni Tiga Indeks Syariah,positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1225,2026-12-01,"Laba MEDC Melesat 392%, 3 Klien Kakap & AMMN Jadi Mesin Cuan",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1226,2026-12-01,"IHSG Sesi I Naik 0,82% ke Level 5.438,791 Berkat 400 Saham Menguat, Ada BUMI, DEWA dan AMMN",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1227,2026-12-01,"Saham AMMN melonjak 3,10% ke Rp3.660, naik empat sesi beruntun",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1228,2026-12-02,AMMAN Perkuat Kemandirian Energi Tambang Batu Hijau melalui PLTS dan PLTGU,positif,Produksi & Operasi,uji,positif,Produksi & Operasi
+1229,2026-12-02,Dari Panel Surya hingga Gas Alam: Cara AMMAN Bangun Kemandirian Energi Bersih di Sumbawa Barat,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1230,2026-12-02,"Dari Panel Surya hingga PLTGU 450 MW, Ini Jurus AMMAN Mengamankan Energi Tambang",positif,Produksi & Operasi,latih,positif,Produksi & Operasi
+1231,2026-12-02,"AMMN saham turun 1,92% ke Rp3.580 pada Rabu pagi",negatif,Keuangan & Saham,latih,negatif,Keuangan & Saham
+1232,2026-12-02,"IHSG Ditutup Turun 0,76 Persen, Saham AMMN-BRMS dkk Jadi Pemberat",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1233,2026-12-02,AMMN Paling Terdampak Pelemahan Harga Tembaga hingga 2027,negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1234,2026-12-03,Harga Tembaga Melemah Tekan Prospek AMMN ANTM dan MDKA,negatif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1235,2026-12-03,Upaya Amman Pulihkan Lahan,positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+1236,2026-12-03,"Ekspektasi The Fed Lebih Hawkish Tekan Rupiah, Cek Saham AMMN, ENRG, dan JSMR Hari Ini",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1237,2026-12-03,Pengembangan Blok Elang PT AMNT Telan Investasi Rp 90 Triliun,netral,Produksi & Operasi,latih,netral,Produksi & Operasi
+1238,2026-12-03,"Tak Menunggu Tambang Berakhir, Amman Mineral Kebut Reklamasi Lahan Batu Hijau",positif,Lingkungan & Sosial,uji,positif,Lingkungan & Sosial
+1239,2026-12-03,"BPN NTB Ekspose Hasil Pengukuran Lahan PT AMNT, Perkuat Kepastian Hukum SHGB",positif,Regulasi & Ekspor,latih,netral,Regulasi & Ekspor
+1240,2026-12-04,"IHSG Sesi I Turun 0,32%, Saham BUMI, AMMN dan BRMS Ramai Dijual Asing",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1241,2026-12-04,"IHSG Sesi I Ditutup Turun, Dibebani Saham AMMN Hingga AADI",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1242,2026-12-04,"Asing Ramai-ramai Jual Saham BUMI, AMMN, dan BRMS di Sesi I",negatif,Keuangan & Saham,uji,negatif,Keuangan & Saham
+1243,2026-12-04,"Saham-saham Pilihan 3 Sekuritas untuk Trading Hari Ini, Ada AMMN, BRPT hingga BRMS",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1244,2026-12-04,Izin Penerbangan Umum Bandara AMMAN Tingkatkan Optimisme Investor,positif,Lainnya,latih,positif,Lainnya
+1245,2026-12-04,"Amman Mineral Kebut Reklamasi Lahan Batu Hijau di Sumbawa Barat, NTB",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1246,2026-12-04,"Bandara Amman Mineral Kiantar Buka untuk Penerbangan Umum, Investor Mulai Realisasikan Proyek Pariwisata di Sumbawa Barat",positif,Lainnya,latih,positif,Lainnya
+1247,2026-12-04,"Daftar Saham LQ45 PER Terendah Tertinggi (3 Desember 2026), AMMN dan GGRM Menguat",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1248,2026-12-05,"IHSG Menguat 1,35 Persen Ditopang Saham AMMN dan BBCA",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1249,2026-12-07,Peruntungan Emiten Emas AMMN & BRMS Cs,netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1250,2026-12-08,"AMMN Naik 5,4% dalam Lima Sesi: Saham Menguat 3,03% (7 Desember 2026)",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1251,2026-12-08,"Reklamasi dan Revegetasi AMMAN Raih Predikat ""Kinerja Terbaik"" dari Kementerian Kehutanan, Ini Alasannya..",positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1252,2026-12-09,"Rekomendasi Saham 9 Desember 2026: BUMI, BRPT, PWON, INDY, AMMN,BUVA",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1253,2026-12-10,"IHSG Menguat pada Perdagangan Kamis (10/12) Pagi, DEWA, HRTA, AMMN Top Gainers LQ45",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1254,2026-12-10,"Rekomendasi Saham Tim Analis Bareksa: HMSP, UNTR & AMMN",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1255,2026-12-10,"Kecenderuangan Pasar bakal Melemah, Analis: Ketahui Speculative Buy Saham AMMN, INDF, ISAT dan KLBF",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1256,2026-12-10,"IHSG Menguat di Awal Perdagangan Kamis, DEWA, HRTA, dan AMMN Memimpin LQ45",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1257,2026-12-12,AMMAN Dukung 55 Motif Kere Alang Masuk Muatan Lokal dan Produk Kreatif,positif,Lingkungan & Sosial,latih,positif,Lingkungan & Sosial
+1258,2026-12-13,"Selamatkan Habitat Penyu Talonang, Yayasan Care Peduli, Pemkab KSB, dan AMMAN Sepakati Tata Kelola Konservasi Terpadu",positif,Lingkungan & Sosial,latih,netral,Lingkungan & Sosial
+1259,2026-12-14,"Paket Diskon Saham ANTM, TINS, hingga AMMN",netral,Keuangan & Saham,uji,netral,Keuangan & Saham
+1260,2026-12-14,"Bukan INCO atau AMMN, Saham ANTM Justru Jadi Jagoan Analis untuk 2027",netral,Keuangan & Saham,latih,netral,Keuangan & Saham
+1261,2026-12-14,"IHSG Dibuka Menguat 0,62% ke 5.259 Senin (14/12), Saham AMMN hingga PGAS Ngegas",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1262,2026-12-14,"IHSG Menguat 0,75% ke 5.233,5 di Pagi Ini (14/12), Top Gainers LQ45: TLKM, AMMN, PWON",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1263,2026-12-15,"Laba Medco Meroket AMMN Sumbang 66% pada Kuartal III-2026, Begini Prospek Saham MEDC",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1264,2026-12-16,"Investasi NTB Perlu Digenjot, Ekspansi Tambang Amman Diproyeksikan Capai Rp90T",positif,Produksi & Operasi,latih,netral,Produksi & Operasi
+1265,2026-12-17,"IHSG Dibuka Menguat 0,34%, Saham GOTO, AMMN & ISAT Melaju",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
+1266,2026-12-17,"Buka Bandara Amman untuk Umum, Gubernur NTB Perkuat Konektivitas Lombok-Sumbawa",positif,Lainnya,latih,positif,Lainnya
+1267,2026-12-17,"Bandara Amman Buka Penerbangan Umum, Bidik Rute Denpasar dan Surabaya",positif,Lainnya,latih,positif,Lainnya
+1268,2026-12-17,RESMI DIBUKA UNTUK PENERBANGAN KOMERSIAL! Bandara Amman Mineral Poto Tano Jadi Gerbang Baru Konektivitas Udara Sumbawa Barat,positif,Lainnya,latih,positif,Lainnya
+1269,2026-12-17,Bandara Amman Mineral Poto Tano Resmi Dibuka untuk Umum,positif,Lainnya,latih,positif,Lainnya
+1270,2026-12-17,Bandara Amman Poto Tano Resmi Buka untuk Umum -,positif,Lainnya,latih,positif,Lainnya
+1271,2026-12-17,"Bandara Amman Mineral Resmi Jadi Bandara Umum, Bidik Rute Bali-Surabaya",positif,Lainnya,latih,netral,Lainnya
+1272,2026-12-18,Bandara Amman Mineral Poto Tano Buka Akses Penerbangan Umum,positif,Lainnya,latih,positif,Lainnya
+1273,2026-12-18,Bandara Amman Mineral Poto Tano Resmi Jadi Bandara Umum,positif,Lainnya,latih,positif,Lainnya
+1274,2026-12-18,Bandara Amman Mineral Masuk Ekosistem Transportasi Terintegrasi NTB,positif,Lainnya,uji,positif,Lainnya
+1275,2026-12-18,Bandara Amman Mineral Poto Tano Layani Penerbangan Umum,positif,Lainnya,latih,positif,Lainnya
+1276,2026-12-18,Bandara Amman Mineral Poto Tano Dibuka untuk Penerbangan Komersial,positif,Lainnya,latih,positif,Lainnya
+1277,2026-12-18,"Sambirang Ahmadi Dorong Penguatan Iklim Investasi NTB, Rp90 Triliun Investasi Amman Mineral Mulai Bergulir 2027",positif,Produksi & Operasi,latih,netral,Produksi & Operasi
+1278,2026-12-18,Amman Resmikan Bandara Khusus Poto Tano di Sumbawa Barat,positif,Lainnya,uji,positif,Lainnya
+1279,2026-12-18,"Tren Masih Lanjutkan Pelemahan, Analis Rekomendasikan Speculative Buy Saham Ini: AMMN, ASII, INCO, IATA",positif,Keuangan & Saham,uji,positif,Keuangan & Saham
+1280,2026-12-18,AMMAN Buka Akses Bandara Poto Tano untuk Penerbangan Komersial,positif,Lainnya,latih,positif,Lainnya
+1281,2026-12-18,Bandara Khusus Amman Mineral Buka Akses Penerbangan Umum,positif,Lainnya,latih,positif,Lainnya
+1282,2026-12-18,Bandara Amman Mineral (AMMN) Resmi Dibuka untuk Penerbangan Komersial,positif,Lainnya,latih,positif,Lainnya
+1283,2026-12-18,"Bandara Amman Mineral Poto Tano, Gerbang Baru Pertumbuhan Ekonomi Sumbawa Barat",positif,Lainnya,uji,positif,Lainnya
+1284,2026-12-18,Bandara Amman Mineral Buka Penerbangan Komersial di Sumbawa Barat,positif,Lainnya,latih,positif,Lainnya
+1285,2026-12-18,Bandara Milik Amman Mineral di Sumbawa Barat Kini Dibuka untuk Penerbangan Komersial,positif,Lainnya,latih,positif,Lainnya
+1286,2026-12-18,Foto : Bandara Milik Amman Mineral di Sumbawa Barat Kini Dibuka untuk Penerbangan Komersial Halaman 1,positif,Lainnya,latih,positif,Lainnya
+1287,2026-12-18,"Saham LQ45 17 Desember 2026: MBMA Melesat 4,74%, AMMN Menguat, SMGR PBV 0,22x",positif,Keuangan & Saham,latih,positif,Keuangan & Saham
