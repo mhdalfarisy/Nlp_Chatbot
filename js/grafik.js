@@ -154,7 +154,7 @@ export function dotInterval(host, rows, { min = 0, max = 1, highlight }) {
     el('circle', { cx: x(r.v), cy, r: 5, fill: on ? 'var(--pos)' : 'var(--ink-2)', stroke: 'var(--surface)', 'stroke-width': 2 }, g)
     el('text', { x: width - m.r + 8, y: cy + 4, class: 'tick strong' }, g).textContent = fmt(r.v, 3)
     const hit = el('rect', { x: 0, y: cy - rowH / 2, width, height: rowH, fill: 'transparent' }, g)
-    hit.addEventListener('pointerenter', () => tip.show(`<b>${r.name}</b><span>Macro-F1 ${fmt(r.v, 3)}</span><span>Rentang 95%: ${fmt(r.lo, 3)} – ${fmt(r.hi, 3)}</span>${r.extra ?? ''}`, x(r.v), cy - 6))
+    hit.addEventListener('pointerenter', () => tip.show(`<b>${r.name}</b><span>Macro-F1 ${fmt(r.v, 3)}</span><span>CI 95%: ${fmt(r.lo, 3)} – ${fmt(r.hi, 3)}</span>${r.extra ?? ''}`, x(r.v), cy - 6))
     hit.addEventListener('pointerleave', () => tip.hide())
   })
 }

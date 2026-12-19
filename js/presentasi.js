@@ -17,13 +17,13 @@ let modelP
 const muatModel = () => (modelP ??= fetch('aset/model.json').then((r) => r.json()).then((j) => new Model(j)))
 
 const CARA = {
-  'Lexicon InSet': ['Jumlah bobot kata dari kamus sentimen Twitter', 'Ambang saja'],
-  'TF-IDF + LogReg': ['Bobot kata dan potongan huruf, lalu regresi logistik', 'Ya'],
-  'Embedding multilingual + LogReg': ['Vektor makna kalimat MiniLM, lalu regresi logistik', 'Ya'],
-  'RoBERTa sentimen Indonesia (w11wo) (tanpa latih)': ['Dilatih pada ulasan produk, dipakai apa adanya', 'Tidak'],
-  'IndoBERT fine-tune': ['BERT bahasa Indonesia yang dilatih ulang, 3 seed', 'Ya'],
+  'Lexicon InSet': ['Lexicon-based: jumlah bobot polaritas kata (lexicon InSet)', 'Ambang saja'],
+  'TF-IDF + LogReg': ['Fitur TF-IDF n-gram kata dan karakter + regresi logistik', 'Ya'],
+  'Embedding multilingual + LogReg': ['Sentence embedding MiniLM multilingual + regresi logistik', 'Ya'],
+  'RoBERTa sentimen Indonesia (w11wo) (tanpa latih)': ['Model pra-latih (korpus ulasan produk) tanpa fine-tuning', 'Tidak'],
+  'IndoBERT fine-tune': ['Fine-tuning IndoBERT-base, 3 seed', 'Ya'],
 }
-const namaPendek = (n) => n.replace(' (w11wo) (tanpa latih)', ' siap pakai')
+const namaPendek = (n) => n.replace(' (w11wo) (tanpa latih)', ' pra-latih')
 
 /** Garis harga mingguan AMMN. Garis memakai SVG yang direntang, titik sentimen memakai HTML supaya tetap bulat. */
 function hargaHtml(rows) {
@@ -99,7 +99,7 @@ function buatSlide(S) {
       judul: 'Latar belakang',
       html: `${kepala('Latar belakang', 'Pemberitaan AMMAN sejak IPO', 'AMMAN mengoperasikan Batu Hijau, tambang tembaga dan emas terbesar kedua di Indonesia, dan diberitakan hampir setiap hari sejak melantai di bursa pada Juli 2023.')}
         <ol class="s-cards s-cards--3">
-          <li><b>Metode terbaik</b><span>Perbandingan kamus sentimen, pembelajaran mesin klasik, model siap pakai, dan transformer yang dilatih ulang.</span></li>
+          <li><b>Metode terbaik</b><span>Perbandingan lexicon-based, machine learning klasik, model pra-latih tanpa fine-tuning, dan transformer yang di-fine-tune.</span></li>
           <li><b>Aspek berita</b><span>Ketepatan model mengenali topik berita: keuangan, smelter, regulasi, lingkungan, dan K3.</span></li>
           <li><b>Sentimen dan saham</b><span>Hubungan sentimen berita dengan return saham AMMN, termasuk return hari berikutnya.</span></li>
         </ol>`,
@@ -111,52 +111,52 @@ function buatSlide(S) {
         <div class="s-stats">
           <div><b>${fmt(r.judul)}</b><span>judul berlabel</span></div>
           <div><b>${fmt(r.media)}</b><span>media daring</span></div>
-          <div><b>${fmt(r.peristiwa)}</b><span>peristiwa setelah judul kembar digabung</span></div>
+          <div><b>${fmt(r.peristiwa)}</b><span>peristiwa unik setelah deduplikasi</span></div>
           <div><b>${fmt(e.data.uji)}</b><span>judul uji (${fmt(e.data.latih)} judul latih)</span></div>
         </div>
         <div class="s-split-wrap"><p class="s-small">Sebaran sentimen, dinilai dari sudut pandang perusahaan</p>
           <div class="s-split">${['positif', 'netral', 'negatif'].map((k2) => `<i class="seg-${k2}" style="width:${(r.sentimen[k2] / total * 100).toFixed(2)}%">${k2} ${fmt(r.sentimen[k2])} (${Math.round(r.sentimen[k2] / total * 100)}%)</i>`).join('')}</div></div>`,
-      catatan: `Judul dikumpulkan per bulan dengan empat kata kunci supaya tidak terpotong batas 100 hasil. Judul kembar dari banyak media digabung jadi ${fmt(r.peristiwa)} peristiwa. Data uji dipisah per peristiwa supaya judul kembar tidak bocor ke data latih. Hampir separuh judul bernada positif.`,
+      catatan: `Judul dikumpulkan per bulan dengan empat kata kunci supaya tidak terpotong batas 100 hasil. Judul near-duplicate dari banyak media dikelompokkan menjadi ${fmt(r.peristiwa)} peristiwa. Data uji dipisah per peristiwa untuk mencegah data leakage. Hampir separuh judul berpolaritas positif.`,
     },
     {
       judul: 'Alur penelitian',
       html: `${kepala('Metodologi', 'Tujuh langkah penelitian')}
         <ol class="s-steps">
-          <li><b>Kumpulkan</b><span>Google News RSS, 4 kata kunci</span></li>
-          <li><b>Bersihkan</b><span>Buang yang tak relevan, gabung judul kembar</span></li>
-          <li><b>Label</b><span>Sentimen dan 7 aspek, pedoman tertulis</span></li>
-          <li><b>Bagi data</b><span>75% latih, 25% uji, per peristiwa</span></li>
-          <li><b>Latih</b><span>${sen.urutan.length} metode sentimen, ${asp.urutan.length} metode aspek</span></li>
-          <li><b>Ukur</b><span>Macro-F1, bootstrap 95%, McNemar</span></li>
-          <li><b>Uji saham</b><span>Spearman, Granger, studi peristiwa, koreksi IHSG</span></li>
+          <li><b>Pengumpulan</b><span>Google News RSS, 4 kata kunci</span></li>
+          <li><b>Pra-pemrosesan</b><span>Penyaringan relevansi, deduplikasi near-duplicate</span></li>
+          <li><b>Anotasi</b><span>Sentimen dan 7 aspek, pedoman anotasi</span></li>
+          <li><b>Pembagian</b><span>Group split per peristiwa, ±25% data uji</span></li>
+          <li><b>Pelatihan</b><span>${sen.urutan.length} metode sentimen, ${asp.urutan.length} metode aspek</span></li>
+          <li><b>Evaluasi</b><span>Macro-F1, CI 95% bootstrap, McNemar</span></li>
+          <li><b>Analisis saham</b><span>Spearman, Granger, event study, model pasar</span></li>
         </ol>
-        <p class="s-note">Label awal dibantu model bahasa besar. ${sudah ? 'Label data uji sudah diperiksa manusia satu per satu.' : 'Label data uji sedang diperiksa manusia satu per satu.'} Skor model hanya dihitung dari data uji.</p>`,
-      catatan: `Semua langkah adalah skrip di folder penelitian, jadi bisa dijalankan ulang. Catatan penting: label awal dibuat dengan bantuan model bahasa besar, lalu label data uji diperiksa manusia. Skor hanya dihitung dari data uji.`,
+        <p class="s-note">Anotasi awal dibantu large language model (LLM). ${sudah ? 'Label data uji sudah divalidasi manual satu per satu.' : 'Label data uji belum divalidasi manual.'} Seluruh metrik dihitung pada data uji hold-out.</p>`,
+      catatan: `Semua langkah adalah skrip di folder penelitian, jadi bisa dijalankan ulang. Catatan penting: anotasi awal dibuat dengan bantuan large language model, dan label data uji ${sudah ? 'sudah' : 'belum'} divalidasi manual. Seluruh metrik dihitung pada data uji hold-out.`,
     },
     {
       judul: 'Metode',
       html: `${kepala('Metode', `${sen.urutan.length} metode klasifikasi sentimen`)}
-        <table class="s-table"><thead><tr><th>Metode</th><th>Cara kerja</th><th>Dilatih dengan data AMMAN</th></tr></thead>
+        <table class="s-table"><thead><tr><th>Metode</th><th>Pendekatan</th><th>Dilatih pada data AMMAN</th></tr></thead>
         <tbody>${Object.keys(CARA).filter((n) => sen.metode[n]).map((n) => `<tr${n === b1 ? ' class="on"' : ''}><td>${esc(namaPendek(n))}</td><td>${CARA[n][0]}</td><td>${CARA[n][1]}</td></tr>`).join('')}</tbody></table>`,
-      catatan: `Lima metode dibandingkan dari yang paling sederhana. Kamus InSet menjumlahkan bobot kata. TF-IDF dan embedding diikuti regresi logistik. RoBERTa siap pakai dilatih pada ulasan produk dan tidak dilatih lagi. IndoBERT dilatih ulang dengan judul AMMAN, tiga kali dengan seed berbeda.`,
+      catatan: `Lima metode dibandingkan dari yang paling sederhana. Lexicon InSet menjumlahkan bobot polaritas kata. Fitur TF-IDF dan sentence embedding diklasifikasi dengan regresi logistik. RoBERTa pra-latih dilatih pada ulasan produk dan dipakai tanpa fine-tuning. IndoBERT di-fine-tune dengan judul AMMAN memakai tiga seed berbeda.`,
     },
     {
       judul: 'Hasil sentimen',
       html: `${kepala('Eksperimen 1 · Sentimen', `${esc(namaPendek(b1))} terbaik: <span class="nw">macro-F1 ${f3(m1.macro_f1)}</span>`)}
         ${dotChart}
-        <p class="s-note">Garis = rentang kepercayaan bootstrap 95% pada ${fmt(e.data.uji)} judul uji. Uji McNemar: ${mc.hanya_a_benar} judul hanya benar pada ${esc(namaPendek(mc.a))}, ${mc.hanya_b_benar} judul hanya benar pada ${esc(namaPendek(mc.b))}, ${pTxt(mc.p)}${mc.p < 0.05 ? ', selisihnya signifikan' : ', selisihnya tidak signifikan'}. Selisih terbesar ada di kelas negatif (F1 ${fmt(m1.f1_per_kelas.negatif, 3)} dan ${fmt(m2.f1_per_kelas.negatif, 3)}).</p>`,
+        <p class="s-note">Garis = interval kepercayaan 95% (bootstrap) pada ${fmt(e.data.uji)} judul uji. Uji McNemar: ${mc.hanya_a_benar} judul hanya benar pada ${esc(namaPendek(mc.a))}, ${mc.hanya_b_benar} judul hanya benar pada ${esc(namaPendek(mc.b))}, ${pTxt(mc.p)}${mc.p < 0.05 ? ', selisihnya signifikan' : ', selisihnya tidak signifikan'}. Selisih terbesar ada di kelas negatif (F1 ${fmt(m1.f1_per_kelas.negatif, 3)} dan ${fmt(m2.f1_per_kelas.negatif, 3)}).</p>`,
       catatan: `${namaPendek(b1)} mendapat macro-F1 ${f3(m1.macro_f1)}${m1.macro_f1_per_seed ? `, dengan tiga seed ${m1.macro_f1_per_seed.map(f3).join(', ')}` : ''}. Uji McNemar: ${mc.hanya_a_benar} judul hanya benar oleh ${namaPendek(mc.a)} dan ${mc.hanya_b_benar} hanya benar oleh ${namaPendek(mc.b)}, ${pTxt(mc.p)}. Dua metode terbawah dibahas di slide berikut.`,
     },
     {
-      judul: 'Kenapa kamus umum gagal',
-      html: `${kepala('Mengapa kamus umum gagal', 'Istilah pasar modal tidak dikenali kamus umum')}
+      judul: 'Pergeseran domain',
+      html: `${kepala('Pergeseran domain (domain shift)', 'Lexicon umum tidak mengenali istilah pasar modal')}
         <ul class="s-cards s-cards--3 s-cards--plain">
-          <li><b>“Borong saham saat harga turun”</b><span>Kamus memberi nilai negatif pada “turun”, padahal judul ini kabar baik: direksi membeli saham.</span></li>
-          <li><b>“Lepas saham”</b><span>Tidak memuat kata negatif, tetapi pemegang saham utama menjual sahamnya. Ini kabar buruk bagi investor.</span></li>
-          <li><b>“ARB”, “didepak MSCI”</b><span>Istilah khusus bursa yang tidak ada di kamus sentimen umum.</span></li>
+          <li><b>“Borong saham saat harga turun”</b><span>Lexicon memberi bobot negatif pada “turun”, padahal polaritas judul ini positif: direksi membeli saham.</span></li>
+          <li><b>“Lepas saham”</b><span>Tidak memuat kata negatif, tetapi pemegang saham utama menjual sahamnya, sehingga polaritasnya negatif.</span></li>
+          <li><b>“ARB”, “didepak MSCI”</b><span>Kosakata spesifik domain bursa yang tidak terdapat dalam lexicon sentimen umum.</span></li>
         </ul>
-        ${netralRoberta != null ? `<div class="s-big"><b>${fmt(netralRoberta)} / ${fmt(e.data.uji)}</b><span>judul uji diprediksi netral oleh RoBERTa siap pakai yang dilatih pada ulasan produk. Macro-F1-nya ${f3(sen.metode[roberta].macro_f1)}; kamus InSet ${f3(sen.metode['Lexicon InSet']?.macro_f1 ?? NaN)}.</span></div>` : ''}`,
-      catatan: `Kamus umum tidak paham konteks pasar modal. Model siap pakai dilatih pada ulasan produk, sehingga hampir semua judul berita ia anggap netral. Pelajarannya: model sentimen harus dilatih dengan data domainnya sendiri.`,
+        ${netralRoberta != null ? `<div class="s-big"><b>${fmt(netralRoberta)} / ${fmt(e.data.uji)}</b><span>judul uji diprediksi netral oleh RoBERTa pra-latih (korpus ulasan produk). Macro-F1-nya ${f3(sen.metode[roberta].macro_f1)}; lexicon InSet ${f3(sen.metode['Lexicon InSet']?.macro_f1 ?? NaN)}.</span></div>` : ''}`,
+      catatan: `Lexicon umum tidak menangkap konteks pasar modal. Model pra-latih dilatih pada ulasan produk, sehingga hampir semua judul berita diprediksi netral. Ini menunjukkan domain shift: model sentimen perlu di-fine-tune dengan data domainnya sendiri.`,
     },
     {
       judul: 'Hasil aspek',
@@ -168,7 +168,7 @@ function buatSlide(S) {
           </div>
           <div class="s-col s-col--wide"><p class="s-small">Sentimen per aspek, ${fmt(r.judul)} judul</p>${kunci}${barAspek}</div>
         </div>`,
-      catatan: `Untuk aspek, ${namaPendek(a1)} ${f3(asp.metode[a1].macro_f1)} dan ${namaPendek(a2)} ${f3(asp.metode[a2].macro_f1)}${mca.p >= 0.05 ? ', tidak berbeda signifikan' : ''}. Aspek dikenali dari kata kunci yang jelas seperti smelter, ekspor, atau laba. Keuangan & Saham adalah aspek terbesar dan penyumbang kabar negatif terbanyak. K3 & Insiden sangat sedikit, jadi skornya tidak stabil.`,
+      catatan: `Untuk aspek, ${namaPendek(a1)} ${f3(asp.metode[a1].macro_f1)} dan ${namaPendek(a2)} ${f3(asp.metode[a2].macro_f1)}${mca.p >= 0.05 ? ', tidak berbeda signifikan' : ''}. Aspek dikenali dari fitur leksikal yang eksplisit seperti smelter, ekspor, atau laba. Keuangan & Saham adalah aspek terbesar dengan frekuensi sentimen negatif tertinggi. Kelas K3 & Insiden sangat sedikit, sehingga estimasi F1-nya memiliki varians tinggi.`,
     },
     {
       judul: 'Sentimen dan saham',
@@ -185,7 +185,7 @@ function buatSlide(S) {
     },
     {
       judul: 'Coba langsung',
-      html: `${kepala('Implementasi', 'Demo model di browser', 'TF-IDF + Logistic Regression diekspor ke JavaScript, jadi tidak ada teks yang dikirim ke server.')}
+      html: `${kepala('Implementasi', 'Demo model di browser', 'Inferensi TF-IDF + Logistic Regression di sisi klien: bobot model diekspor ke JavaScript, tanpa pengiriman teks ke server.')}
         <div class="s-demo">
           <div class="s-demo-in">
             <label class="s-small" for="s-teks">Judul berita</label>
@@ -212,15 +212,15 @@ function buatSlide(S) {
         muatModel().then((m) => { model = m; btn.disabled = false; btn.textContent = 'Klasifikasi'; run() })
           .catch(() => { btn.textContent = 'Model gagal dimuat' })
       },
-      catatan: `Ini model yang sama dengan halaman Uji Model. Contohnya, judul tentang direktur yang memborong saham saat harga turun diprediksi positif, sedangkan kamus umum akan membacanya negatif. IndoBERT tidak dipakai di browser karena ukurannya sekitar 500 MB. Silakan ketik judul lain kalau penguji ingin mencoba.`,
+      catatan: `Ini model yang sama dengan halaman Uji Model. Contohnya, judul tentang direktur yang memborong saham saat harga turun diprediksi positif, sedangkan lexicon umum mengklasifikasikannya negatif. IndoBERT tidak dipakai di browser karena ukurannya sekitar 500 MB. Silakan ketik judul lain kalau penguji ingin mencoba.`,
     },
     {
       judul: 'Kesimpulan',
       html: `${kepala('Kesimpulan', 'Model perlu dilatih dengan data domainnya')}
         <ol class="s-concl">
-          <li><div><b>Sentimen.</b> ${esc(namaPendek(b1))} terbaik (${f3(m1.macro_f1)})${mc.p < 0.05 ? `, signifikan lebih tinggi dari ${esc(namaPendek(b2))} (${f3(m2.macro_f1)})` : ''}. Kamus umum dan model siap pakai dari domain lain gagal.</div></li>
-          <li><div><b>Aspek.</b> ${esc(namaPendek(a1))} (${f3(asp.metode[a1].macro_f1)}) dan ${esc(namaPendek(a2))} (${f3(asp.metode[a2].macro_f1)})${mca.p >= 0.05 ? ' setara, jadi model ringan cukup untuk website' : ''}.</div></li>
-          <li><div><b>Saham.</b> Sentimen hanya mencerminkan gerak harga hari itu dan tidak meramal return berikutnya, juga setelah dikoreksi IHSG.</div></li>
+          <li><div><b>Sentimen.</b> ${esc(namaPendek(b1))} terbaik (${f3(m1.macro_f1)})${mc.p < 0.05 ? `, signifikan lebih tinggi dari ${esc(namaPendek(b2))} (${f3(m2.macro_f1)})` : ''}. Lexicon umum dan model pra-latih dari domain lain gagal akibat domain shift.</div></li>
+          <li><div><b>Aspek.</b> ${esc(namaPendek(a1))} (${f3(asp.metode[a1].macro_f1)}) dan ${esc(namaPendek(a2))} (${f3(asp.metode[a2].macro_f1)})${mca.p >= 0.05 ? ' tidak berbeda signifikan, sehingga model yang lebih ringan cukup untuk deployment web' : ''}.</div></li>
+          <li><div><b>Saham.</b> Indeks sentimen berkorelasi dengan return hari yang sama akibat kausalitas terbalik, dan tidak memiliki daya prediksi terhadap return t+1, termasuk pada return abnormal.</div></li>
         </ol>`,
       catatan: `Tiga kesimpulan sesuai tiga rumusan masalah. Pesan utamanya: untuk berita keuangan, model perlu dilatih dengan data domainnya sendiri.`,
     },
@@ -229,18 +229,18 @@ function buatSlide(S) {
       html: `${kepala('Penutup', 'Keterbatasan penelitian')}
         <div class="s-two s-two--even">
           <div class="s-panel"><h3>Keterbatasan</h3><ul>
-            <li>Label awal dibantu model bahasa besar${sudah ? '' : '; pemeriksaan label uji belum selesai'}</li>
-            <li>Data uji ${fmt(e.data.uji)} judul; K3 &amp; Insiden hanya ${fmt(e.data.aspek_uji?.['K3 & Insiden'] ?? 0)} judul</li>
-            <li>Hanya judul, bukan isi artikel</li>
-            <li>Belum dikoreksi harga tembaga dan emas dunia</li></ul></div>
+            <li>Anotasi awal dibantu LLM${sudah ? '' : '; label uji belum divalidasi manual'}</li>
+            <li>Ukuran data uji kecil (n = ${fmt(e.data.uji)}); kelas K3 &amp; Insiden n = ${fmt(e.data.aspek_uji?.['K3 & Insiden'] ?? 0)}</li>
+            <li>Unit analisis hanya judul, tanpa isi artikel</li>
+            <li>Belum mengontrol harga tembaga dan emas (omitted variable)</li></ul></div>
           <div class="s-panel"><h3>Langkah lanjut</h3><ul>
-            <li>Dua pelabel manusia dan Cohen’s kappa</li>
-            <li>Analisis isi artikel</li>
-            <li>Harga komoditas di model pasar</li>
-            <li>IndoBERT ringkas agar jalan di browser</li></ul></div>
+            <li>Dua anotator manusia dan uji reliabilitas Cohen’s kappa</li>
+            <li>Klasifikasi teks lengkap artikel</li>
+            <li>Faktor harga komoditas dalam model multifaktor</li>
+            <li>Kompresi IndoBERT (distilasi atau kuantisasi) untuk inferensi di browser</li></ul></div>
         </div>
         <p class="s-thanks">Terima kasih. Website, kode, dan data dapat dicoba langsung.</p>`,
-      catatan: `Keterbatasan utama adalah pelabelan yang dibantu model bahasa besar dan data uji yang kecil. Pengaruh IHSG sudah dikoreksi, tetapi harga tembaga dan emas belum. Terima kasih, saya persilakan pertanyaan.`,
+      catatan: `Keterbatasan utama adalah anotasi yang dibantu large language model dan ukuran data uji yang kecil. Faktor pasar (IHSG) sudah dikontrol, tetapi harga tembaga dan emas belum. Terima kasih, saya persilakan pertanyaan.`,
     },
   ]
 }
